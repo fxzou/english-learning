@@ -37,3 +37,21 @@ test("saving unchanged progress does not queue a cloud sync", async () => {
   assert.match(body, /nextProgressJson/);
   assert.match(body, /previousProgressJson !== nextProgressJson/);
 });
+
+test("progress sync uses a 30 second debounce", async () => {
+  const source = await readAppScript();
+  const body = getFunctionBody(source, "queueProgressSync");
+
+  assert.match(source, /const progressSyncDelayMs = 30000;/);
+  assert.match(body, /progressSyncDelayMs/);
+});
+
+test("page hide events flush pending progress sync immediately", async () => {
+  const source = await readAppScript();
+  const body = getFunctionBody(source, "flushProgressSync");
+
+  assert.match(body, /window\.clearTimeout\(progressSyncTimer\)/);
+  assert.match(body, /syncProgressToCloud\(\)/);
+  assert.match(source, /document\.addEventListener\("visibilitychange"/);
+  assert.match(source, /window\.addEventListener\("pagehide", flushProgressSync\)/);
+});

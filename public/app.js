@@ -206,15 +206,25 @@ function mergeProgress(baseProgress, incomingProgress) {
 }
 
 let progressSyncTimer = null;
+let progressSyncPending = false;
+const progressSyncDelayMs = 30000;
 
 function queueProgressSync() {
+  progressSyncPending = true;
   window.clearTimeout(progressSyncTimer);
   progressSyncTimer = window.setTimeout(() => {
     syncProgressToCloud();
-  }, 350);
+  }, progressSyncDelayMs);
+}
+
+function flushProgressSync() {
+  if (!progressSyncPending) return;
+  window.clearTimeout(progressSyncTimer);
+  syncProgressToCloud();
 }
 
 async function syncProgressToCloud() {
+  progressSyncPending = false;
   try {
     await fetch("/api/progress", {
       method: "POST",
@@ -1560,6 +1570,10 @@ toggleVocabIndex.addEventListener("click", () => {
   setVocabularyIndexExpanded(!vocabIndexExpanded);
 });
 loopSpeech.addEventListener("click", toggleSpeechLoop);
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") flushProgressSync();
+});
+window.addEventListener("pagehide", flushProgressSync);
 
 setupStaticIconButtons();
 setupVoiceConfig();
