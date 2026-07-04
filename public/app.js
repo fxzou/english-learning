@@ -207,7 +207,7 @@ function mergeProgress(baseProgress, incomingProgress) {
 
 let progressSyncTimer = null;
 let progressSyncPending = false;
-const progressSyncDelayMs = 30000;
+const progressSyncDelayMs = 10000;
 
 function queueProgressSync() {
   progressSyncPending = true;

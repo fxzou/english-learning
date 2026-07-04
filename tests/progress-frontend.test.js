@@ -38,11 +38,11 @@ test("saving unchanged progress does not queue a cloud sync", async () => {
   assert.match(body, /previousProgressJson !== nextProgressJson/);
 });
 
-test("progress sync uses a 30 second debounce", async () => {
+test("progress sync uses a 10 second debounce", async () => {
   const source = await readAppScript();
   const body = getFunctionBody(source, "queueProgressSync");
 
-  assert.match(source, /const progressSyncDelayMs = 30000;/);
+  assert.match(source, /const progressSyncDelayMs = 10000;/);
   assert.match(body, /progressSyncDelayMs/);
 });
 
