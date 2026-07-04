@@ -66,6 +66,8 @@ const exerciseTemplate = document.getElementById("exerciseTemplate");
 let currentLesson = null;
 let currentDay = 1;
 let progress = JSON.parse(localStorage.getItem("salesCoachProgress") || "{}");
+const progressUserIdKey = "salesCoachProgressUserId";
+const progressUserId = resolveProgressUserId();
 const readyDays = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]);
 const ttsEndpoint = "https://tts-voice-magic-2.fxzouv.workers.dev/v1/audio/speech";
 const ttsModeKey = "salesCoachTtsMode";
@@ -173,8 +175,73 @@ const icons = {
   chevronUp: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 14 5-5 5 5z"></path></svg>',
 };
 
-function saveProgress() {
+function resolveProgressUserId() {
+  const params = new URLSearchParams(window.location.search);
+  const urlUserId = (params.get("userId") || params.get("user") || params.get("uid") || "").trim();
+  if (urlUserId) {
+    localStorage.setItem(progressUserIdKey, urlUserId);
+    return urlUserId;
+  }
+
+  const savedUserId = localStorage.getItem(progressUserIdKey);
+  if (savedUserId) return savedUserId;
+
+  const generatedUserId = window.crypto?.randomUUID
+    ? window.crypto.randomUUID()
+    : `user-${Date.now()}-${Math.random().toString(36).slice(2)}`;
+  localStorage.setItem(progressUserIdKey, generatedUserId);
+  return generatedUserId;
+}
+
+function mergeProgress(baseProgress, incomingProgress) {
+  const incoming = incomingProgress && typeof incomingProgress === "object" ? incomingProgress : {};
+  return {
+    ...baseProgress,
+    ...incoming,
+    completed: {
+      ...(baseProgress.completed || {}),
+      ...(incoming.completed || {}),
+    },
+  };
+}
+
+let progressSyncTimer = null;
+
+function queueProgressSync() {
+  window.clearTimeout(progressSyncTimer);
+  progressSyncTimer = window.setTimeout(() => {
+    syncProgressToCloud();
+  }, 350);
+}
+
+async function syncProgressToCloud() {
+  try {
+    await fetch("/api/progress", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ userId: progressUserId, progress }),
+    });
+  } catch (_error) {
+    // Browser progress stays available when cloud sync is offline.
+  }
+}
+
+async function loadCloudProgress() {
+  try {
+    const response = await fetch(`/api/progress?userId=${encodeURIComponent(progressUserId)}`);
+    if (!response.ok) return;
+    const data = await response.json();
+    progress = mergeProgress(progress, data.progress);
+    saveProgress({ sync: false });
+    queueProgressSync();
+  } catch (_error) {
+    // Local progress is enough to keep the lesson usable offline.
+  }
+}
+
+function saveProgress(options = {}) {
   localStorage.setItem("salesCoachProgress", JSON.stringify(progress));
+  if (options.sync !== false) queueProgressSync();
 }
 
 function getCompletedDays() {
@@ -1094,16 +1161,6 @@ function renderExercises(items) {
       result.className = `exercise-result ${correct ? "ok" : "no"}`;
       progress[key] = { answer: value, correct };
       saveProgress();
-      await fetch("/api/progress", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          day: currentDay,
-          answers: { [item.id || key]: { answer: value, correct } },
-          score: countCorrect(items),
-          total: items.length,
-        }),
-      });
       setFeedback(correct ? "答案已提交，判定正确。" : "答案已提交，可以再练一次。");
       updateStatus();
     });
@@ -1429,15 +1486,6 @@ markDone.addEventListener("click", async () => {
     wordTotal: state.totalWords,
   };
   saveProgress();
-  try {
-    await fetch("/api/progress", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ day: currentDay, score: state.score, total: state.totalExercises }),
-    });
-  } catch (_error) {
-    // Local progress is the source of truth; the server endpoint is best effort.
-  }
   buildDayButtons(currentDay);
   updateStatus();
   setFeedback(`Day ${String(currentDay).padStart(2, "0")} 已标记完成。`);
@@ -1512,7 +1560,13 @@ loopSpeech.addEventListener("click", toggleSpeechLoop);
 
 setupStaticIconButtons();
 setupVoiceConfig();
-const initialDay = getFirstIncompleteDay();
-buildDayButtons(initialDay);
-loadVocabularyIndex();
-loadLesson(initialDay);
+
+async function initializeApp() {
+  await loadCloudProgress();
+  const initialDay = getFirstIncompleteDay();
+  buildDayButtons(initialDay);
+  await loadVocabularyIndex();
+  await loadLesson(initialDay);
+}
+
+initializeApp();

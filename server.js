@@ -2,6 +2,7 @@ import http from "node:http";
 import { readFile, writeFile, mkdir, stat } from "node:fs/promises";
 import path from "node:path";
 import os from "node:os";
+import progressHandler from "./api/progress.js";
 import ttsHandler from "./api/tts.js";
 import ttsCombineHandler from "./api/tts-combine.js";
 
@@ -98,6 +99,12 @@ async function serveStatic(req, res) {
 }
 
 async function handleApi(req, res, url) {
+  if (url.pathname === "/api/progress") {
+    req.query = Object.fromEntries(url.searchParams);
+    await progressHandler(req, createApiResponse(res));
+    return;
+  }
+
   if (req.method === "POST" && url.pathname === "/api/tts") {
     await ttsHandler(req, createApiResponse(res));
     return;
