@@ -46,12 +46,14 @@ test("progress sync uses a 10 second debounce", async () => {
   assert.match(body, /progressSyncDelayMs/);
 });
 
-test("page hide events flush pending progress sync immediately", async () => {
+test("page hide events flush pending progress sync with unload-safe transport", async () => {
   const source = await readAppScript();
   const body = getFunctionBody(source, "flushProgressSync");
 
   assert.match(body, /window\.clearTimeout\(progressSyncTimer\)/);
-  assert.match(body, /syncProgressToCloud\(\)/);
+  assert.match(body, /navigator\.sendBeacon/);
+  assert.match(body, /new Blob/);
+  assert.match(body, /keepalive: true/);
   assert.match(source, /document\.addEventListener\("visibilitychange"/);
   assert.match(source, /window\.addEventListener\("pagehide", flushProgressSync\)/);
 });

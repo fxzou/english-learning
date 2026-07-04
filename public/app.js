@@ -220,7 +220,22 @@ function queueProgressSync() {
 function flushProgressSync() {
   if (!progressSyncPending) return;
   window.clearTimeout(progressSyncTimer);
-  syncProgressToCloud();
+  progressSyncPending = false;
+  const body = JSON.stringify({ userId: progressUserId, progress });
+  const beaconSent = navigator.sendBeacon?.(
+    "/api/progress",
+    new Blob([body], { type: "application/json" })
+  );
+  if (beaconSent) return;
+
+  fetch("/api/progress", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body,
+    keepalive: true,
+  }).catch(() => {
+    // The page is unloading; local progress is already saved.
+  });
 }
 
 async function syncProgressToCloud() {
