@@ -233,15 +233,18 @@ async function loadCloudProgress() {
     const data = await response.json();
     progress = mergeProgress(progress, data.progress);
     saveProgress({ sync: false });
-    queueProgressSync();
   } catch (_error) {
     // Local progress is enough to keep the lesson usable offline.
   }
 }
 
 function saveProgress(options = {}) {
-  localStorage.setItem("salesCoachProgress", JSON.stringify(progress));
-  if (options.sync !== false) queueProgressSync();
+  const previousProgressJson = localStorage.getItem("salesCoachProgress") || "{}";
+  const nextProgressJson = JSON.stringify(progress);
+  localStorage.setItem("salesCoachProgress", nextProgressJson);
+  if (options.sync !== false && previousProgressJson !== nextProgressJson) {
+    queueProgressSync();
+  }
 }
 
 function getCompletedDays() {
