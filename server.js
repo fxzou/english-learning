@@ -19,6 +19,9 @@ const mimeTypes = {
   ".json": "application/json; charset=utf-8",
   ".svg": "image/svg+xml; charset=utf-8",
   ".png": "image/png",
+  ".mp3": "audio/mpeg",
+  ".wav": "audio/wav",
+  ".opus": "audio/ogg",
   ".ico": "image/x-icon",
 };
 

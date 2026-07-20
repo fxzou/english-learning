@@ -103,6 +103,7 @@ let activeTtsRequest = null;
 let activeDialogueSession = null;
 let activePlaybackButton = null;
 let vocabularyIndex = null;
+let dialogueAudioManifest = null;
 let ttsMode = localStorage.getItem(ttsModeKey) === ttsModes.proxy ? ttsModes.proxy : ttsModes.direct;
 let vocabIndexExpanded = false;
 let speechLoopEnabled = localStorage.getItem(speechLoopKey) === "true";
@@ -407,7 +408,7 @@ function createDialogueSpeakButton(item) {
   button.type = "button";
   setButtonIcon(button, "play", "朗读对话");
   button.addEventListener("click", () => {
-    playDialogueSpeech(item, button);
+    playDialogueSpeech(item, item.__audioUrl, button);
   });
   return button;
 }
@@ -683,6 +684,14 @@ async function requestSpeechBlob(input, voice, signal) {
   });
 }
 
+async function requestPreGeneratedSpeechBlob(audioUrl, signal) {
+  return getCachedTtsBlob(JSON.stringify({ kind: "pre-generated", audioUrl }), async () => {
+    const response = await fetch(audioUrl, { signal });
+    if (!response.ok) throw new Error(`预生成音频加载失败：${response.status}`);
+    return response.blob();
+  });
+}
+
 async function requestCombinedSpeechBlob(speechItems, signal) {
   const items = speechItems
     .map((item) => ({
@@ -769,7 +778,17 @@ async function preloadSpeechItems(session, speechItems, concurrency = 4) {
       const controller = new AbortController();
       session.controllers.add(controller);
       try {
-        const blob = await requestSpeechBlob(input, speechItem.voice, controller.signal);
+        let blob;
+        if (speechItem.audioUrl) {
+          try {
+            blob = await requestPreGeneratedSpeechBlob(speechItem.audioUrl, controller.signal);
+          } catch (error) {
+            if (error.name === "AbortError") throw error;
+            blob = await requestSpeechBlob(input, speechItem.voice, controller.signal);
+          }
+        } else {
+          blob = await requestSpeechBlob(input, speechItem.voice, controller.signal);
+        }
         const url = URL.createObjectURL(blob);
         session.urls.add(url);
         session.items[index] = { url };
@@ -807,7 +826,7 @@ async function playSpeechItems(speechItems, labels, triggerButton = null) {
     return;
   }
 
-  if (ttsMode === ttsModes.proxy) {
+  if (ttsMode === ttsModes.proxy && !playableItems.some((item) => item.audioUrl)) {
     await playCombinedSpeechItems(playableItems, labels, triggerButton);
     return;
   }
@@ -904,12 +923,22 @@ async function playCombinedSpeechItems(speechItems, labels, triggerButton = null
   }
 }
 
-function playDialogueSpeech(dialogue, triggerButton = null) {
+function playDialogueSpeech(dialogue, audioUrl = null, triggerButton = null) {
   const speechItems = (dialogue.lines || []).map((line) => ({
     text: line.text,
     voice: getVoiceForSpeaker(line.speaker),
     label: line.speaker,
   }));
+  if (audioUrl) {
+    const text = dialogue.lines.map((line) => line.text).join("\n");
+    playSpeechItems([{ text, audioUrl, label: dialogue.title }], {
+      generating: "正在加载预生成对话音频",
+      complete: "对话朗读完成。",
+      stopped: "已停止对话朗读。",
+      failed: "预生成对话音频播放失败",
+    }, triggerButton);
+    return;
+  }
   playSpeechItems(speechItems, {
     generating: "正在生成分角色对话音频",
     complete: "对话朗读完成。",
@@ -1112,9 +1141,14 @@ function renderAnalysis(items) {
   });
 }
 
-function renderDialoguesInto(container, items) {
+function getDialogueAudio(kind, index) {
+  return dialogueAudioManifest?.chapters?.[String(currentDay).padStart(2, "0")]?.[kind]?.[index]?.url || null;
+}
+
+function renderDialoguesInto(container, items, kind) {
   container.innerHTML = "";
-  items.forEach((item) => {
+  items.forEach((item, index) => {
+    item.__audioUrl = getDialogueAudio(kind, index);
     const node = dialogueTemplate.content.cloneNode(true);
     node.querySelector("h3").textContent = item.title;
     const body = item.lines.map((line) => `${line.speaker}: ${line.text}`).join("\n");
@@ -1130,11 +1164,11 @@ function renderDialoguesInto(container, items) {
 }
 
 function renderDialogues(items) {
-  renderDialoguesInto(dialogueList, items);
+  renderDialoguesInto(dialogueList, items, "dialogues");
 }
 
 function renderLongDialogues(items) {
-  renderDialoguesInto(longDialogueList, items);
+  renderDialoguesInto(longDialogueList, items, "longDialogues");
 }
 
 function evaluateExercise(exercise, input) {
@@ -1427,9 +1461,18 @@ function buildAnalysisSpeechItems() {
   });
 }
 
-function buildDialogueSectionSpeechItems(dialogues) {
+function buildDialogueSectionSpeechItems(dialogues, kind) {
   const items = [];
   (dialogues || []).forEach((dialogue, index) => {
+    const audioUrl = getDialogueAudio(kind, index);
+    if (audioUrl) {
+      items.push({
+        text: dialogue.lines.map((line) => line.text).join("\n"),
+        audioUrl,
+        label: dialogue.title,
+      });
+      return;
+    }
     items.push(createLessonHeading(`Dialogue ${index + 1}`));
     dialogue.lines.forEach((line) => {
       items.push({
@@ -1440,6 +1483,15 @@ function buildDialogueSectionSpeechItems(dialogues) {
     });
   });
   return items;
+}
+
+async function loadDialogueAudioManifest() {
+  try {
+    const response = await fetch("/audio/dialogues-manifest.json", { cache: "no-store" });
+    if (response.ok) dialogueAudioManifest = await response.json();
+  } catch (_error) {
+    dialogueAudioManifest = null;
+  }
 }
 
 function playSectionSpeech(sectionName, speechItems, triggerButton = null) {
@@ -1552,11 +1604,11 @@ speakAnalysisSection.addEventListener("click", () => {
 });
 
 speakDialogueSection.addEventListener("click", () => {
-  playSectionSpeech("模拟对话整节", buildDialogueSectionSpeechItems(currentLesson?.dialogues || []), speakDialogueSection);
+  playSectionSpeech("模拟对话整节", buildDialogueSectionSpeechItems(currentLesson?.dialogues || [], "dialogues"), speakDialogueSection);
 });
 
 speakLongDialogueSection.addEventListener("click", () => {
-  playSectionSpeech("长对话整节", buildDialogueSectionSpeechItems(currentLesson?.longDialogues || []), speakLongDialogueSection);
+  playSectionSpeech("长对话整节", buildDialogueSectionSpeechItems(currentLesson?.longDialogues || [], "longDialogues"), speakLongDialogueSection);
 });
 
 pauseSpeech.addEventListener("click", async () => {
@@ -1598,6 +1650,7 @@ async function initializeApp() {
   const initialDay = getFirstIncompleteDay();
   buildDayButtons(initialDay);
   await loadVocabularyIndex();
+  await loadDialogueAudioManifest();
   await loadLesson(initialDay);
 }
 

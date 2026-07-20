@@ -49,6 +49,7 @@ The app can be deployed as a static frontend with Vercel serverless API routes:
 - `api/progress.js`: returns success for progress saves; browser progress is kept in localStorage
 - `api/tts.js`: optional TTS proxy for single audio requests
 - `api/tts-combine.js`: optional lightweight TTS concatenation endpoint for multi-line playback
+- `scripts/generate-fish-dialogues.mjs`: pre-generate chapter dialogue audio with Fish Audio
 
 Import this GitHub repo in Vercel and deploy with the default settings. No build command is required.
 
@@ -58,6 +59,20 @@ The frontend includes a TTS mode toggle in the voice settings area:
 - Backend mode: the browser calls Vercel API routes; multi-line playback is lightly concatenated into one audio response. This avoids heavy ffmpeg processing, but very long readings may take longer to start.
 - TTS audio is cached locally in the browser to avoid repeated requests for the same text and voice.
 - The floating playback controls include a repeat toggle for single-play or loop playback.
+
+### Pre-generate Fish Audio dialogues
+
+The dialogue player automatically uses `public/audio/dialogues-manifest.json` when it exists, and falls back to the current online TTS path when it does not. Generate one MP3 per short/extended dialogue with the free Fish model like this:
+
+```bash
+# Optional: omit FISH_VOICE_IDS to discover available voice models automatically.
+FISH_API_KEY=... \
+FISH_VOICE_IDS=voice-model-id-1,voice-model-id-2,voice-model-id-3,voice-model-id-4 \
+FISH_MODEL=s2.1-pro-free \
+npm run audio:fish
+```
+
+Use `--day 7` to generate one chapter or `--force` to regenerate existing files. The script selects two different voice model IDs per chapter with a stable random seed (`FISH_VOICE_SEED`), so rerunning the same build keeps a chapter's Customer/Sales voices consistent while different chapters sound different. Fish Audio voice IDs are model IDs from your Fish account; they are not the Microsoft voice names in the browser voice settings.
 
 ## Privacy
 

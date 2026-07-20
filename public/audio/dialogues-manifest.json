@@ -1,0 +1,1027 @@
+{
+  "version": 1,
+  "model": "s2.1-pro-free",
+  "generatedAt": "2026-07-18T08:45:22.274Z",
+  "chapters": {
+    "10": {
+      "voices": {
+        "Customer": "802e3bc2b27e49c2995d23ef70e6ac89",
+        "Sales": "d13f84b987ad4f22b56d2b47f4eb838e"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户反馈划痕",
+          "url": "/audio/dialogues/day-10/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户反馈少件",
+          "url": "/audio/dialogues/day-10/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户要求马上赔偿",
+          "url": "/audio/dialogues/day-10/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户投诉质量问题并要求解决方案",
+          "url": "/audio/dialogues/day-10/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "11": {
+      "voices": {
+        "Customer": "5b67899dc9a34685ae09c94c890a606f",
+        "Sales": "90e65eaaf50e4470b8e6d43ee6afd7d5"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户问为什么更贵",
+          "url": "/audio/dialogues/day-11/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户要求折扣",
+          "url": "/audio/dialogues/day-11/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户拿竞争对手压价",
+          "url": "/audio/dialogues/day-11/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：解释涨价、询问目标价并争取订单",
+          "url": "/audio/dialogues/day-11/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "12": {
+      "voices": {
+        "Customer": "d13f84b987ad4f22b56d2b47f4eb838e",
+        "Sales": "90e65eaaf50e4470b8e6d43ee6afd7d5"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：说明为什么需要模具费",
+          "url": "/audio/dialogues/day-12/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：确认开模时间",
+          "url": "/audio/dialogues/day-12/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户问模具归属",
+          "url": "/audio/dialogues/day-12/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：从模具费到开模、样品和模具归属",
+          "url": "/audio/dialogues/day-12/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "13": {
+      "voices": {
+        "Customer": "5b67899dc9a34685ae09c94c890a606f",
+        "Sales": "2a1036d645634680b3cc69aeeb60375b"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：请求样品反馈",
+          "url": "/audio/dialogues/day-13/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户批准样品",
+          "url": "/audio/dialogues/day-13/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户要求修改样品",
+          "url": "/audio/dialogues/day-13/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：从样品反馈到修改和大货批准",
+          "url": "/audio/dialogues/day-13/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "14": {
+      "voices": {
+        "Customer": "dfa5b230c8054f429e434f4a6e9bbdec",
+        "Sales": "5b67899dc9a34685ae09c94c890a606f"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：确认哑光还是亮面",
+          "url": "/audio/dialogues/day-14/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：确认 Logo 印刷或雕刻",
+          "url": "/audio/dialogues/day-14/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户担心颜色不准",
+          "url": "/audio/dialogues/day-14/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：确认表面处理、Logo 工艺和品牌色",
+          "url": "/audio/dialogues/day-14/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "15": {
+      "voices": {
+        "Customer": "90e65eaaf50e4470b8e6d43ee6afd7d5",
+        "Sales": "52e0660e03fe4f9a8d2336f67cab5440"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户数量低于 MOQ",
+          "url": "/audio/dialogues/day-15/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：说明小单价格更高",
+          "url": "/audio/dialogues/day-15/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：推荐库存和混款方案",
+          "url": "/audio/dialogues/day-15/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户要求低数量试单并争取更低价格",
+          "url": "/audio/dialogues/day-15/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "16": {
+      "voices": {
+        "Customer": "dfa5b230c8054f429e434f4a6e9bbdec",
+        "Sales": "2a1036d645634680b3cc69aeeb60375b"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：发送订单汇总",
+          "url": "/audio/dialogues/day-16/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：确认图稿和包装",
+          "url": "/audio/dialogues/day-16/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户临时想改细节",
+          "url": "/audio/dialogues/day-16/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：开产前逐项确认订单细节",
+          "url": "/audio/dialogues/day-16/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "17": {
+      "voices": {
+        "Customer": "5b67899dc9a34685ae09c94c890a606f",
+        "Sales": "d13f84b987ad4f22b56d2b47f4eb838e"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户要求尽快确认时间",
+          "url": "/audio/dialogues/day-17/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：推动工厂但不乱承诺",
+          "url": "/audio/dialogues/day-17/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：解释加急风险",
+          "url": "/audio/dialogues/day-17/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户催单、要求提前并追问最快排期",
+          "url": "/audio/dialogues/day-17/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "18": {
+      "voices": {
+        "Customer": "802e3bc2b27e49c2995d23ef70e6ac89",
+        "Sales": "90e65eaaf50e4470b8e6d43ee6afd7d5"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：解释材料延误",
+          "url": "/audio/dialogues/day-18/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：机器问题和补救",
+          "url": "/audio/dialogues/day-18/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：质量返工导致延误",
+          "url": "/audio/dialogues/day-18/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：解释延误原因、影响和补救计划",
+          "url": "/audio/dialogues/day-18/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "19": {
+      "voices": {
+        "Customer": "52e0660e03fe4f9a8d2336f67cab5440",
+        "Sales": "5b67899dc9a34685ae09c94c890a606f"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：说明返工和复检",
+          "url": "/audio/dialogues/day-19/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：筛选不合格品",
+          "url": "/audio/dialogues/day-19/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户担心质量标准",
+          "url": "/audio/dialogues/day-19/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：发现不合格品后的返工、筛选和复检沟通",
+          "url": "/audio/dialogues/day-19/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "20": {
+      "voices": {
+        "Customer": "5b67899dc9a34685ae09c94c890a606f",
+        "Sales": "52e0660e03fe4f9a8d2336f67cab5440"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：发送出货前照片",
+          "url": "/audio/dialogues/day-20/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：验货报告和视频确认",
+          "url": "/audio/dialogues/day-20/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户发现外箱标签问题",
+          "url": "/audio/dialogues/day-20/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：出货前照片、验货报告和客户放行",
+          "url": "/audio/dialogues/day-20/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "21": {
+      "voices": {
+        "Customer": "2a1036d645634680b3cc69aeeb60375b",
+        "Sales": "90e65eaaf50e4470b8e6d43ee6afd7d5"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：索要付款凭证",
+          "url": "/audio/dialogues/day-21/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：银行审核中",
+          "url": "/audio/dialogues/day-21/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：到账金额少于 PI",
+          "url": "/audio/dialogues/day-21/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户付款后核对凭证、到账和手续费",
+          "url": "/audio/dialogues/day-21/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "22": {
+      "voices": {
+        "Customer": "90e65eaaf50e4470b8e6d43ee6afd7d5",
+        "Sales": "dfa5b230c8054f429e434f4a6e9bbdec"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：礼貌提醒尾款",
+          "url": "/audio/dialogues/day-22/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户要求先发货后付款",
+          "url": "/audio/dialogues/day-22/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：尾款逾期影响出货",
+          "url": "/audio/dialogues/day-22/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：货物已好，客户拖尾款并要求先发货",
+          "url": "/audio/dialogues/day-22/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "23": {
+      "voices": {
+        "Customer": "dfa5b230c8054f429e434f4a6e9bbdec",
+        "Sales": "90e65eaaf50e4470b8e6d43ee6afd7d5"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：货代索要发票和装箱单",
+          "url": "/audio/dialogues/day-23/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：确认收货人和产品描述",
+          "url": "/audio/dialogues/day-23/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户要求修改申报价值",
+          "url": "/audio/dialogues/day-23/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：货代要求清关文件并修改单据",
+          "url": "/audio/dialogues/day-23/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "24": {
+      "voices": {
+        "Customer": "90e65eaaf50e4470b8e6d43ee6afd7d5",
+        "Sales": "802e3bc2b27e49c2995d23ef70e6ac89"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：付款前核对账户",
+          "url": "/audio/dialogues/day-24/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户发现打错账户",
+          "url": "/audio/dialogues/day-24/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户要求退款",
+          "url": "/audio/dialogues/day-24/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：付款前核对、错付和退款处理",
+          "url": "/audio/dialogues/day-24/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "25": {
+      "voices": {
+        "Customer": "0a690dbeb3984a9f88cd39353880775f",
+        "Sales": "d8a1340984ee4b63ad1ffae27a6a4339"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：货代到工厂提货",
+          "url": "/audio/dialogues/day-25/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：送到指定仓库",
+          "url": "/audio/dialogues/day-25/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：赶截仓时间",
+          "url": "/audio/dialogues/day-25/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：协调货代提货、送仓和截仓时间",
+          "url": "/audio/dialogues/day-25/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "26": {
+      "voices": {
+        "Customer": "d8a1340984ee4b63ad1ffae27a6a4339",
+        "Sales": "8d2c17a9b26d4d83888ea67a1ee565b2"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户问货在哪里",
+          "url": "/audio/dialogues/day-26/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：清关卡住",
+          "url": "/audio/dialogues/day-26/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：派送异常",
+          "url": "/audio/dialogues/day-26/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：物流延误、清关卡住和跟踪更新",
+          "url": "/audio/dialogues/day-26/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "27": {
+      "voices": {
+        "Customer": "802e3bc2b27e49c2995d23ef70e6ac89",
+        "Sales": "52e0660e03fe4f9a8d2336f67cab5440"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户反馈破损",
+          "url": "/audio/dialogues/day-27/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：缺少物品",
+          "url": "/audio/dialogues/day-27/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户要求马上赔偿",
+          "url": "/audio/dialogues/day-27/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：到货后破损、缺件和售后补救",
+          "url": "/audio/dialogues/day-27/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "28": {
+      "voices": {
+        "Customer": "52e0660e03fe4f9a8d2336f67cab5440",
+        "Sales": "dfa5b230c8054f429e434f4a6e9bbdec"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户要求最低价",
+          "url": "/audio/dialogues/day-28/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户拿竞争对手压价",
+          "url": "/audio/dialogues/day-28/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户要求免费样品和分摊运费",
+          "url": "/audio/dialogues/day-28/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户压价、要求对标竞争对手和免费样品",
+          "url": "/audio/dialogues/day-28/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "29": {
+      "voices": {
+        "Customer": "802e3bc2b27e49c2995d23ef70e6ac89",
+        "Sales": "52e0660e03fe4f9a8d2336f67cab5440"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：报价后跟进",
+          "url": "/audio/dialogues/day-29/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：样品后跟进",
+          "url": "/audio/dialogues/day-29/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户沉默后重新联系",
+          "url": "/audio/dialogues/day-29/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：报价后、样品后和沉默客户的订单推进",
+          "url": "/audio/dialogues/day-29/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "30": {
+      "voices": {
+        "Customer": "802e3bc2b27e49c2995d23ef70e6ac89",
+        "Sales": "52e0660e03fe4f9a8d2336f67cab5440"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：整理需求",
+          "url": "/audio/dialogues/day-30/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：确认商务条款",
+          "url": "/audio/dialogues/day-30/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：订单结束后复盘",
+          "url": "/audio/dialogues/day-30/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：从询价到售后的一条完整订单",
+          "url": "/audio/dialogues/day-30/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "01": {
+      "voices": {
+        "Customer": "d13f84b987ad4f22b56d2b47f4eb838e",
+        "Sales": "802e3bc2b27e49c2995d23ef70e6ac89"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户让你检查 PI",
+          "url": "/audio/dialogues/day-01/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户催确认",
+          "url": "/audio/dialogues/day-01/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户着急",
+          "url": "/audio/dialogues/day-01/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户催确认 PI、数量和发货安排",
+          "url": "/audio/dialogues/day-01/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "02": {
+      "voices": {
+        "Customer": "5b67899dc9a34685ae09c94c890a606f",
+        "Sales": "dfa5b230c8054f429e434f4a6e9bbdec"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：确认数量和颜色",
+          "url": "/audio/dialogues/day-02/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：确认规格后报价",
+          "url": "/audio/dialogues/day-02/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户想马上要价格",
+          "url": "/audio/dialogues/day-02/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户询价但信息不完整",
+          "url": "/audio/dialogues/day-02/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "03": {
+      "voices": {
+        "Customer": "802e3bc2b27e49c2995d23ef70e6ac89",
+        "Sales": "52e0660e03fe4f9a8d2336f67cab5440"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户问 MOQ",
+          "url": "/audio/dialogues/day-03/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户问样品和运费",
+          "url": "/audio/dialogues/day-03/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户催交期",
+          "url": "/audio/dialogues/day-03/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：从 MOQ 到样品、交期和付款前确认",
+          "url": "/audio/dialogues/day-03/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "04": {
+      "voices": {
+        "Customer": "90e65eaaf50e4470b8e6d43ee6afd7d5",
+        "Sales": "802e3bc2b27e49c2995d23ef70e6ac89"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：发送正式报价",
+          "url": "/audio/dialogues/day-04/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：说明付款方式",
+          "url": "/audio/dialogues/day-04/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户要求价格保持不变",
+          "url": "/audio/dialogues/day-04/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：从正式报价到 PI 和付款安排",
+          "url": "/audio/dialogues/day-04/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "05": {
+      "voices": {
+        "Customer": "0a690dbeb3984a9f88cd39353880775f",
+        "Sales": "dfa5b230c8054f429e434f4a6e9bbdec"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：确认标准包装",
+          "url": "/audio/dialogues/day-05/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户要求定制标签",
+          "url": "/audio/dialogues/day-05/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户临时修改唛头",
+          "url": "/audio/dialogues/day-05/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：从包装确认到唛头、箱规和标签",
+          "url": "/audio/dialogues/day-05/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "06": {
+      "voices": {
+        "Customer": "90e65eaaf50e4470b8e6d43ee6afd7d5",
+        "Sales": "dfa5b230c8054f429e434f4a6e9bbdec"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：确认快递地址",
+          "url": "/audio/dialogues/day-06/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：比较空运和海运",
+          "url": "/audio/dialogues/day-06/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户指定货代",
+          "url": "/audio/dialogues/day-06/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：从物流方式到运费、货代和跟踪单号",
+          "url": "/audio/dialogues/day-06/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "07": {
+      "voices": {
+        "Customer": "d13f84b987ad4f22b56d2b47f4eb838e",
+        "Sales": "dfa5b230c8054f429e434f4a6e9bbdec"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户询问生产进度",
+          "url": "/audio/dialogues/day-07/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：出货前验货",
+          "url": "/audio/dialogues/day-07/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户担心延误",
+          "url": "/audio/dialogues/day-07/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户催生产进度、验货和出货时间",
+          "url": "/audio/dialogues/day-07/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "08": {
+      "voices": {
+        "Customer": "8d2c17a9b26d4d83888ea67a1ee565b2",
+        "Sales": "2a1036d645634680b3cc69aeeb60375b"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：说明暂时缺货",
+          "url": "/audio/dialogues/day-08/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：推荐替代方案",
+          "url": "/audio/dialogues/day-08/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户不想等补货",
+          "url": "/audio/dialogues/day-08/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：缺货后推荐替代方案和补货安排",
+          "url": "/audio/dialogues/day-08/longDialogues-01.mp3"
+        }
+      ]
+    },
+    "09": {
+      "voices": {
+        "Customer": "2a1036d645634680b3cc69aeeb60375b",
+        "Sales": "52e0660e03fe4f9a8d2336f67cab5440"
+      },
+      "dialogues": [
+        {
+          "kind": "dialogues",
+          "index": 0,
+          "title": "慢速基础版：客户修改数量",
+          "url": "/audio/dialogues/day-09/dialogues-01.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 1,
+          "title": "正常商务版：客户修改包装",
+          "url": "/audio/dialogues/day-09/dialogues-02.mp3"
+        },
+        {
+          "kind": "dialogues",
+          "index": 2,
+          "title": "压力场景版：客户生产前临时改规格",
+          "url": "/audio/dialogues/day-09/dialogues-03.mp3"
+        }
+      ],
+      "longDialogues": [
+        {
+          "kind": "longDialogues",
+          "index": 0,
+          "title": "长对话实战：客户连续修改数量、包装和 PI",
+          "url": "/audio/dialogues/day-09/longDialogues-01.mp3"
+        }
+      ]
+    }
+  }
+}
