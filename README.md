@@ -50,6 +50,8 @@ The app can be deployed as a static frontend with Vercel serverless API routes:
 - `api/tts.js`: optional TTS proxy for single audio requests
 - `api/tts-combine.js`: optional lightweight TTS concatenation endpoint for multi-line playback
 - `scripts/generate-fish-dialogues.mjs`: pre-generate chapter dialogue audio with Fish Audio
+- `scripts/build-podcast-courses.mjs`: build the sales and daily English podcast scripts
+- `scripts/generate-fish-podcasts.mjs`: generate and validate long-form Fish Audio podcast MP3s
 
 Import this GitHub repo in Vercel and deploy with the default settings. No build command is required.
 
@@ -73,6 +75,24 @@ npm run audio:fish
 ```
 
 Use `--day 7` to generate one chapter or `--force` to regenerate existing files. The script selects two different voice model IDs per chapter with a stable random seed (`FISH_VOICE_SEED`), so rerunning the same build keeps a chapter's Customer/Sales voices consistent while different chapters sound different. Fish Audio voice IDs are model IDs from your Fish account; they are not the Microsoft voice names in the browser voice settings.
+
+### Podcast course library
+
+Open `/podcasts` from the site's module switcher for 24 long-form podcast courses: 15 sales communication episodes based on the existing 30-day curriculum, plus 9 daily high-frequency communication episodes. Every episode includes six core phrases, a role play, breakdown, shadowing, speaking quiz, transcript, playback speed controls, and local listening progress.
+
+Rebuild the course scripts and catalog:
+
+```bash
+npm run podcasts:build
+```
+
+Generate missing podcast audio with Fish Audio:
+
+```bash
+FISH_API_KEY=... npm run audio:podcasts
+```
+
+Use `--episode sales-01-inquiry-details` to generate one episode or `--force` to replace existing audio. The generator reuses the known-good voice IDs from `dialogues-manifest.json`, assigns a stable voice pair per episode, writes progress after every completed episode, and rejects generated files shorter than five minutes. `ffprobe` is required for duration validation.
 
 ## Privacy
 

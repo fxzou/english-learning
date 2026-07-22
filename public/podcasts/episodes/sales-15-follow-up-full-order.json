@@ -1,0 +1,552 @@
+{
+  "id": "sales-15-follow-up-full-order",
+  "number": 15,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "Long-term Follow-up and the Complete Order Journey",
+  "shortContext": "长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单",
+  "situation": "你已经给客户发过报价、样品或最终方案，但客户暂时没有回复。你需要礼貌跟进，确认客户是否需要更多资料、内部决策时间、下一步安排或订单推进计划。 Then, 客户从第一次询价开始，逐步确认规格、数量、价格、样品、PI、付款、生产、物流和售后问题。你需要像真实外贸销售一样，逐步确认信息、推进订单、处理异常并做最终复盘。",
+  "sourceDays": [
+    29,
+    30
+  ],
+  "phrases": [
+    {
+      "text": "I just wanted to make a quick follow-up on the quotation and check if you have any questions about the price, quantity, or delivery time.",
+      "basic": "Any update for quotation?",
+      "use": "Use this expression when you need to communicate about 报价后跟进.",
+      "example": "I just wanted to make a quick follow-up on the quotation.",
+      "prompt": "you need to handle 报价后跟进 clearly and professionally"
+    },
+    {
+      "text": "May I know if you have any sample feedback after testing, or if there is anything we should adjust before the order confirmation?",
+      "basic": "Sample okay?",
+      "use": "Use this expression when you need to communicate about 样品后跟进.",
+      "example": "May I know if you have any sample feedback after testing?",
+      "prompt": "you need to handle 样品后跟进 clearly and professionally"
+    },
+    {
+      "text": "Could you share your decision timeline for this project so we can plan production capacity and material preparation accordingly?",
+      "basic": "When you decide?",
+      "use": "Use this expression when you need to communicate about 询问决策时间.",
+      "example": "Could you share your decision timeline for this project?",
+      "prompt": "you need to handle 询问决策时间 clearly and professionally"
+    },
+    {
+      "text": "This final lesson reviews the full order lifecycle, including inquiry, quotation, sample approval, PI, payment, production, shipment follow-through, and after-sales handling.",
+      "basic": "We finish all order process.",
+      "use": "Use this expression when you need to communicate about 总结完整订单流程.",
+      "example": "This lesson reviews the full order lifecycle from inquiry to after-sales support.",
+      "prompt": "you need to handle 总结完整订单流程 clearly and professionally"
+    },
+    {
+      "text": "Here is the requirement summary for your confirmation, including quantity, color, material, packing, delivery time, and shipping method.",
+      "basic": "I write your details.",
+      "use": "Use this expression when you need to communicate about 整理客户需求.",
+      "example": "Here is the requirement summary for your confirmation.",
+      "prompt": "you need to handle 整理客户需求 clearly and professionally"
+    },
+    {
+      "text": "Please review the commercial terms, including unit price, payment terms, lead time, validity, and shipping arrangement before we prepare the PI.",
+      "basic": "Please check price and payment.",
+      "use": "Use this expression when you need to communicate about 确认商务条款.",
+      "example": "Please review the commercial terms before we prepare the PI.",
+      "prompt": "you need to handle 确认商务条款 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Sales",
+      "Hi, I just wanted to make a quick follow-up on the quotation we sent last week."
+    ],
+    [
+      "Customer",
+      "Thanks for checking. We are still reviewing it with our team."
+    ],
+    [
+      "Sales",
+      "No problem. Do you have any questions about the price, quantity, or delivery time?"
+    ],
+    [
+      "Customer",
+      "The price is acceptable, but we are comparing the delivery time with another supplier."
+    ],
+    [
+      "Sales",
+      "Understood. Could you share your decision timeline for this project?"
+    ],
+    [
+      "Customer",
+      "We hope to decide by next Friday."
+    ],
+    [
+      "Customer",
+      "Hi, we are looking for a new product for our next promotion."
+    ],
+    [
+      "Sales",
+      "Sure. Could you please share the product size, material, quantity, target delivery time, and destination country?"
+    ],
+    [
+      "Customer",
+      "We need five thousand pieces, matte finish, custom logo, and delivery to Los Angeles."
+    ],
+    [
+      "Sales",
+      "Thank you. Let me prepare a requirement summary so we are aligned on all details."
+    ],
+    [
+      "Customer",
+      "Please also include the packaging details."
+    ],
+    [
+      "Sales",
+      "Of course. The requirement summary will include quantity, color, material, logo, packing, delivery time, and shipping method."
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Long-term Follow-up and the Complete Order Journey. 你已经给客户发过报价、样品或最终方案，但客户暂时没有回复。你需要礼貌跟进，确认客户是否需要更多资料、内部决策时间、下一步安排或订单推进计划。 Then, 客户从第一次询价开始，逐步确认规格、数量、价格、样品、PI、付款、生产、物流和售后问题。你需要像真实外贸销售一样，逐步确认信息、推进订单、处理异常并做最终复盘。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 你已经给客户发过报价、样品或最终方案，但客户暂时没有回复。你需要礼貌跟进，确认客户是否需要更多资料、内部决策时间、下一步安排或订单推进计划。 Then, 客户从第一次询价开始，逐步确认规格、数量、价格、样品、PI、付款、生产、物流和售后问题。你需要像真实外贸销售一样，逐步确认信息、推进订单、处理异常并做最终复盘。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: I just wanted to make a quick follow-up on the quotation and check if you have any questions about the price, quantity, or delivery time."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 报价后跟进. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Any update for quotation? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: I just wanted to make a quick follow-up on the quotation."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单 is: I just wanted to make a quick follow-up on the quotation and check if you have any questions about the price, quantity, or delivery time."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: May I know if you have any sample feedback after testing, or if there is anything we should adjust before the order confirmation?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 样品后跟进. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Sample okay? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: May I know if you have any sample feedback after testing?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单 is: May I know if you have any sample feedback after testing, or if there is anything we should adjust before the order confirmation?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: Could you share your decision timeline for this project so we can plan production capacity and material preparation accordingly?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 询问决策时间. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: When you decide? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Could you share your decision timeline for this project?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单 is: Could you share your decision timeline for this project so we can plan production capacity and material preparation accordingly?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: This final lesson reviews the full order lifecycle, including inquiry, quotation, sample approval, PI, payment, production, shipment follow-through, and after-sales handling."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 总结完整订单流程. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: We finish all order process. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: This lesson reviews the full order lifecycle from inquiry to after-sales support."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单 is: This final lesson reviews the full order lifecycle, including inquiry, quotation, sample approval, PI, payment, production, shipment follow-through, and after-sales handling."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: Here is the requirement summary for your confirmation, including quantity, color, material, packing, delivery time, and shipping method."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 整理客户需求. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: I write your details. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Here is the requirement summary for your confirmation."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单 is: Here is the requirement summary for your confirmation, including quantity, color, material, packing, delivery time, and shipping method."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: Please review the commercial terms, including unit price, payment terms, lead time, validity, and shipping arrangement before we prepare the PI."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认商务条款. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Please check price and payment. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please review the commercial terms before we prepare the PI."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单 is: Please review the commercial terms, including unit price, payment terms, lead time, validity, and shipping arrangement before we prepare the PI."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Hi, I just wanted to make a quick follow-up on the quotation we sent last week."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Thanks for checking. We are still reviewing it with our team."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "No problem. Do you have any questions about the price, quantity, or delivery time?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "The price is acceptable, but we are comparing the delivery time with another supplier."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Understood. Could you share your decision timeline for this project?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "We hope to decide by next Friday."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, we are looking for a new product for our next promotion."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. Could you please share the product size, material, quantity, target delivery time, and destination country?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "We need five thousand pieces, matte finish, custom logo, and delivery to Los Angeles."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Thank you. Let me prepare a requirement summary so we are aligned on all details."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Please also include the packaging details."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Of course. The requirement summary will include quantity, color, material, logo, packing, delivery time, and shipping method."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: I just wanted to make a quick follow-up on the quotation and check if you have any questions about the price, quantity, or delivery time. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: May I know if you have any sample feedback after testing, or if there is anything we should adjust before the order confirmation? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: Could you share your decision timeline for this project so we can plan production capacity and material preparation accordingly? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: This final lesson reviews the full order lifecycle, including inquiry, quotation, sample approval, PI, payment, production, shipment follow-through, and after-sales handling. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: Here is the requirement summary for your confirmation, including quantity, color, material, packing, delivery time, and shipping method. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: Please review the commercial terms, including unit price, payment terms, lead time, validity, and shipping arrangement before we prepare the PI. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: I just wanted to make a quick follow-up on the quotation and check if you have any questions about the price, quantity, or delivery time."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: I just wanted to make a quick follow-up on the quotation and check if you have any questions about the price, quantity, or delivery time."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: May I know if you have any sample feedback after testing, or if there is anything we should adjust before the order confirmation?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: May I know if you have any sample feedback after testing, or if there is anything we should adjust before the order confirmation?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could you share your decision timeline for this project so we can plan production capacity and material preparation accordingly?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could you share your decision timeline for this project so we can plan production capacity and material preparation accordingly?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: This final lesson reviews the full order lifecycle, including inquiry, quotation, sample approval, PI, payment, production, shipment follow-through, and after-sales handling."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: This final lesson reviews the full order lifecycle, including inquiry, quotation, sample approval, PI, payment, production, shipment follow-through, and after-sales handling."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Here is the requirement summary for your confirmation, including quantity, color, material, packing, delivery time, and shipping method."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Here is the requirement summary for your confirmation, including quantity, color, material, packing, delivery time, and shipping method."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Please review the commercial terms, including unit price, payment terms, lead time, validity, and shipping arrangement before we prepare the PI."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Please review the commercial terms, including unit price, payment terms, lead time, validity, and shipping arrangement before we prepare the PI."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 报价后跟进 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: I just wanted to make a quick follow-up on the quotation and check if you have any questions about the price, quantity, or delivery time."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 样品后跟进 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: May I know if you have any sample feedback after testing, or if there is anything we should adjust before the order confirmation?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 询问决策时间 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you share your decision timeline for this project so we can plan production capacity and material preparation accordingly?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 总结完整订单流程 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: This final lesson reviews the full order lifecycle, including inquiry, quotation, sample approval, PI, payment, production, shipment follow-through, and after-sales handling."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 整理客户需求 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Here is the requirement summary for your confirmation, including quantity, color, material, packing, delivery time, and shipping method."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 确认商务条款 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please review the commercial terms, including unit price, payment terms, lead time, validity, and shipping arrangement before we prepare the PI."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: I just wanted to make a quick follow-up on the quotation and check if you have any questions about the price, quantity, or delivery time. Next: May I know if you have any sample feedback after testing, or if there is anything we should adjust before the order confirmation? Next: Could you share your decision timeline for this project so we can plan production capacity and material preparation accordingly? Next: This final lesson reviews the full order lifecycle, including inquiry, quotation, sample approval, PI, payment, production, shipment follow-through, and after-sales handling. Next: Here is the requirement summary for your confirmation, including quantity, color, material, packing, delivery time, and shipping method. Next: Please review the commercial terms, including unit price, payment terms, lead time, validity, and shipping arrangement before we prepare the PI."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2417,
+  "estimatedMinutes": 17,
+  "audioUrl": "/audio/podcasts/sales-15-follow-up-full-order.mp3"
+}

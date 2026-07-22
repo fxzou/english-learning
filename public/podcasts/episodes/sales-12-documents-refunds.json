@@ -1,0 +1,552 @@
+{
+  "id": "sales-12-documents-refunds",
+  "number": 12,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "Shipping Documents, Bank Details, and Refunds",
+  "shortContext": "发票、装箱单和清关文件 and 银行信息、付款错误和退款路径",
+  "situation": "客户货代要求你提供商业发票、装箱单、HS code 和申报金额。客户可能要求修改收货人信息、产品描述或申报价值，你需要谨慎确认并避免不合规表达。 Then, 客户付款前要求确认收款账户；付款后发现打错账户、到账金额少、银行扣费，或要求退款。你需要准确说明下一步处理方式。",
+  "sourceDays": [
+    23,
+    24
+  ],
+  "phrases": [
+    {
+      "text": "I will send you the invoice, packing list, and other customs documents for your forwarder to review.",
+      "basic": "I send invoice and packing list.",
+      "use": "Use this expression when you need to communicate about 发送清关文件.",
+      "example": "I will send you the invoice and packing list.",
+      "prompt": "you need to handle 发送清关文件 clearly and professionally"
+    },
+    {
+      "text": "We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance.",
+      "basic": "HS code is this.",
+      "use": "Use this expression when you need to communicate about 确认 hs code.",
+      "example": "Please ask your customs broker to confirm the HS code.",
+      "prompt": "you need to handle 确认 hs code clearly and professionally"
+    },
+    {
+      "text": "Please confirm the declared value before we issue the invoice, as it should match the actual order information.",
+      "basic": "What value on invoice?",
+      "use": "Use this expression when you need to communicate about 确认申报金额.",
+      "example": "Please confirm the declared value for the invoice.",
+      "prompt": "you need to handle 确认申报金额 clearly and professionally"
+    },
+    {
+      "text": "Please make sure the beneficiary account, account name, and SWIFT code match the PI before arranging payment.",
+      "basic": "Check bank account.",
+      "use": "Use this expression when you need to communicate about 付款前核对账户.",
+      "example": "Please check the beneficiary account before arranging payment.",
+      "prompt": "you need to handle 付款前核对账户 clearly and professionally"
+    },
+    {
+      "text": "If it was a wrong payment or transfer mistake, please contact your bank immediately and send us the transaction record for checking.",
+      "basic": "You paid wrong.",
+      "use": "Use this expression when you need to communicate about 处理错误付款.",
+      "example": "If it was a wrong payment, please contact your bank immediately.",
+      "prompt": "you need to handle 处理错误付款 clearly and professionally"
+    },
+    {
+      "text": "The deduction may be caused by the intermediary bank charge, so please confirm the fee details with your bank.",
+      "basic": "Bank took money.",
+      "use": "Use this expression when you need to communicate about 解释银行扣款.",
+      "example": "The deduction may be caused by the bank charge.",
+      "prompt": "you need to handle 解释银行扣款 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Customer",
+      "Our forwarder is asking for the customs documents."
+    ],
+    [
+      "Sales",
+      "Sure. I will prepare the invoice, packing list, and other customs documents for your forwarder to review."
+    ],
+    [
+      "Customer",
+      "Please include the HS code on the invoice."
+    ],
+    [
+      "Sales",
+      "We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance."
+    ],
+    [
+      "Customer",
+      "Okay, I will check with the broker."
+    ],
+    [
+      "Sales",
+      "Thank you. Please also confirm the consignee information for the invoice."
+    ],
+    [
+      "Customer",
+      "Hi, our finance team is preparing the payment. Can you confirm the bank details again?"
+    ],
+    [
+      "Sales",
+      "Sure. Please make sure the beneficiary account, account name, and SWIFT code match the PI."
+    ],
+    [
+      "Customer",
+      "The account name is a little different from the company name on the invoice."
+    ],
+    [
+      "Sales",
+      "Please do not arrange payment yet. I will check the account name with our finance team first."
+    ],
+    [
+      "Customer",
+      "Okay, please confirm quickly."
+    ],
+    [
+      "Sales",
+      "I will confirm it now and send you the correct beneficiary account information again."
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Shipping Documents, Bank Details, and Refunds. 客户货代要求你提供商业发票、装箱单、HS code 和申报金额。客户可能要求修改收货人信息、产品描述或申报价值，你需要谨慎确认并避免不合规表达。 Then, 客户付款前要求确认收款账户；付款后发现打错账户、到账金额少、银行扣费，或要求退款。你需要准确说明下一步处理方式。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 客户货代要求你提供商业发票、装箱单、HS code 和申报金额。客户可能要求修改收货人信息、产品描述或申报价值，你需要谨慎确认并避免不合规表达。 Then, 客户付款前要求确认收款账户；付款后发现打错账户、到账金额少、银行扣费，或要求退款。你需要准确说明下一步处理方式。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: I will send you the invoice, packing list, and other customs documents for your forwarder to review."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 发送清关文件. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: I send invoice and packing list. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: I will send you the invoice and packing list."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 发票、装箱单和清关文件 and 银行信息、付款错误和退款路径 is: I will send you the invoice, packing list, and other customs documents for your forwarder to review."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认 hs code. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: HS code is this. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please ask your customs broker to confirm the HS code."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 发票、装箱单和清关文件 and 银行信息、付款错误和退款路径 is: We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: Please confirm the declared value before we issue the invoice, as it should match the actual order information."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认申报金额. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: What value on invoice? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please confirm the declared value for the invoice."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 发票、装箱单和清关文件 and 银行信息、付款错误和退款路径 is: Please confirm the declared value before we issue the invoice, as it should match the actual order information."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: Please make sure the beneficiary account, account name, and SWIFT code match the PI before arranging payment."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 付款前核对账户. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Check bank account. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please check the beneficiary account before arranging payment."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 发票、装箱单和清关文件 and 银行信息、付款错误和退款路径 is: Please make sure the beneficiary account, account name, and SWIFT code match the PI before arranging payment."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: If it was a wrong payment or transfer mistake, please contact your bank immediately and send us the transaction record for checking."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 处理错误付款. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: You paid wrong. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: If it was a wrong payment, please contact your bank immediately."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 发票、装箱单和清关文件 and 银行信息、付款错误和退款路径 is: If it was a wrong payment or transfer mistake, please contact your bank immediately and send us the transaction record for checking."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: The deduction may be caused by the intermediary bank charge, so please confirm the fee details with your bank."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 解释银行扣款. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Bank took money. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: The deduction may be caused by the bank charge."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 发票、装箱单和清关文件 and 银行信息、付款错误和退款路径 is: The deduction may be caused by the intermediary bank charge, so please confirm the fee details with your bank."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Our forwarder is asking for the customs documents."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. I will prepare the invoice, packing list, and other customs documents for your forwarder to review."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Please include the HS code on the invoice."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Okay, I will check with the broker."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Thank you. Please also confirm the consignee information for the invoice."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, our finance team is preparing the payment. Can you confirm the bank details again?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. Please make sure the beneficiary account, account name, and SWIFT code match the PI."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "The account name is a little different from the company name on the invoice."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Please do not arrange payment yet. I will check the account name with our finance team first."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Okay, please confirm quickly."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "I will confirm it now and send you the correct beneficiary account information again."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: I will send you the invoice, packing list, and other customs documents for your forwarder to review. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: Please confirm the declared value before we issue the invoice, as it should match the actual order information. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: Please make sure the beneficiary account, account name, and SWIFT code match the PI before arranging payment. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: If it was a wrong payment or transfer mistake, please contact your bank immediately and send us the transaction record for checking. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: The deduction may be caused by the intermediary bank charge, so please confirm the fee details with your bank. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: I will send you the invoice, packing list, and other customs documents for your forwarder to review."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: I will send you the invoice, packing list, and other customs documents for your forwarder to review."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Please confirm the declared value before we issue the invoice, as it should match the actual order information."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Please confirm the declared value before we issue the invoice, as it should match the actual order information."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Please make sure the beneficiary account, account name, and SWIFT code match the PI before arranging payment."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Please make sure the beneficiary account, account name, and SWIFT code match the PI before arranging payment."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: If it was a wrong payment or transfer mistake, please contact your bank immediately and send us the transaction record for checking."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: If it was a wrong payment or transfer mistake, please contact your bank immediately and send us the transaction record for checking."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: The deduction may be caused by the intermediary bank charge, so please confirm the fee details with your bank."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: The deduction may be caused by the intermediary bank charge, so please confirm the fee details with your bank."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 发送清关文件 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: I will send you the invoice, packing list, and other customs documents for your forwarder to review."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 确认 hs code clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 确认申报金额 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please confirm the declared value before we issue the invoice, as it should match the actual order information."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 付款前核对账户 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please make sure the beneficiary account, account name, and SWIFT code match the PI before arranging payment."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 处理错误付款 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: If it was a wrong payment or transfer mistake, please contact your bank immediately and send us the transaction record for checking."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 解释银行扣款 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: The deduction may be caused by the intermediary bank charge, so please confirm the fee details with your bank."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 发票、装箱单和清关文件 and 银行信息、付款错误和退款路径."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: I will send you the invoice, packing list, and other customs documents for your forwarder to review. Next: We can provide our suggested HS code, but please ask your customs broker to confirm the final HS code for import clearance. Next: Please confirm the declared value before we issue the invoice, as it should match the actual order information. Next: Please make sure the beneficiary account, account name, and SWIFT code match the PI before arranging payment. Next: If it was a wrong payment or transfer mistake, please contact your bank immediately and send us the transaction record for checking. Next: The deduction may be caused by the intermediary bank charge, so please confirm the fee details with your bank."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2334,
+  "estimatedMinutes": 17,
+  "audioUrl": "/audio/podcasts/sales-12-documents-refunds.mp3"
+}

@@ -6,7 +6,9 @@
   "scripts": {
     "start": "node server.js",
     "vocab:index": "node scripts/build-vocabulary-index.js",
+    "podcasts:build": "node scripts/build-podcast-courses.mjs",
     "audio:fish": "node scripts/generate-fish-dialogues.mjs",
+    "audio:podcasts": "node scripts/generate-fish-podcasts.mjs",
     "test": "node --test"
   }
 }

@@ -1,4 +1,5 @@
 import http from "node:http";
+import { createReadStream } from "node:fs";
 import { readFile, writeFile, mkdir, stat } from "node:fs/promises";
 import path from "node:path";
 import os from "node:os";
@@ -86,16 +87,50 @@ async function loadLesson(dayId) {
 
 async function serveStatic(req, res) {
   const url = new URL(req.url, `http://${req.headers.host}`);
-  const pathname = url.pathname === "/" ? "/index.html" : url.pathname;
+  const routeAliases = {
+    "/": "/index.html",
+    "/podcasts": "/podcasts.html",
+  };
+  const pathname = routeAliases[url.pathname] || url.pathname;
   const filePath = path.normalize(path.join(publicDir, pathname));
   if (!filePath.startsWith(publicDir)) {
     send(res, 403, "Forbidden");
     return;
   }
   try {
-    const file = await readFile(filePath);
     const ext = path.extname(filePath).toLowerCase();
-    send(res, 200, file, mimeTypes[ext] || "application/octet-stream");
+    const contentType = mimeTypes[ext] || "application/octet-stream";
+    const fileInfo = await stat(filePath);
+    const range = req.headers.range;
+    if (range && contentType.startsWith("audio/")) {
+      const match = /^bytes=(\d*)-(\d*)$/.exec(range);
+      if (!match) {
+        res.writeHead(416, { "Content-Range": `bytes */${fileInfo.size}` });
+        res.end();
+        return;
+      }
+      const start = match[1] ? Number(match[1]) : 0;
+      const end = Math.min(match[2] ? Number(match[2]) : fileInfo.size - 1, fileInfo.size - 1);
+      if (start > end || start >= fileInfo.size) {
+        res.writeHead(416, { "Content-Range": `bytes */${fileInfo.size}` });
+        res.end();
+        return;
+      }
+      res.writeHead(206, {
+        "Accept-Ranges": "bytes",
+        "Content-Range": `bytes ${start}-${end}/${fileInfo.size}`,
+        "Content-Length": end - start + 1,
+        "Content-Type": contentType,
+      });
+      createReadStream(filePath, { start, end }).pipe(res);
+      return;
+    }
+    res.writeHead(200, {
+      "Content-Type": contentType,
+      "Content-Length": fileInfo.size,
+      ...(contentType.startsWith("audio/") ? { "Accept-Ranges": "bytes" } : {}),
+    });
+    createReadStream(filePath).pipe(res);
   } catch {
     send(res, 404, "Not Found");
   }

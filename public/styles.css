@@ -50,6 +50,45 @@ body {
   margin-bottom: 24px;
 }
 
+.module-switcher {
+  margin: -8px 0 20px;
+  padding: 3px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3px;
+  background: #eef2f7;
+  border-radius: 6px;
+}
+
+.module-switcher a {
+  min-width: 0;
+  padding: 9px 8px;
+  display: grid;
+  gap: 3px;
+  color: var(--muted);
+  border-radius: 4px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.module-switcher a.active {
+  color: var(--ink);
+  background: var(--panel);
+  box-shadow: 0 1px 4px rgba(23, 32, 51, 0.12);
+}
+
+.module-switcher span {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.module-switcher small {
+  overflow: hidden;
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .brand-mark {
   width: 48px;
   height: 48px;

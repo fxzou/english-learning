@@ -1,0 +1,552 @@
+{
+  "id": "sales-08-trial-orders-confirmation",
+  "number": 8,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "Trial Orders and Final Production Confirmation",
+  "shortContext": "低数量、小订单和试单谈判 and 生产前最终确认",
+  "situation": "客户说第一次只想买 100 pcs，但你的 MOQ 是 1000 pcs。你需要判断是否有库存、能否混款、是否需要加价，并把客户引导到试单或后续复购。 Then, 客户已经确认价格并准备生产。你需要在开产前发一份 order summary，让客户确认数量、颜色、规格、Logo artwork、包装、唛头、付款和交期。",
+  "sourceDays": [
+    15,
+    16
+  ],
+  "phrases": [
+    {
+      "text": "This quantity is below our MOQ, but I can check if we have a flexible solution for your trial order.",
+      "basic": "This quantity is too low.",
+      "use": "Use this expression when you need to communicate about 礼貌说明低于 moq.",
+      "example": "This quantity is below our MOQ.",
+      "prompt": "you need to handle 礼貌说明低于 moq clearly and professionally"
+    },
+    {
+      "text": "For a small quantity, the unit price will be higher because the setup cost is shared by fewer pieces.",
+      "basic": "Small order price high.",
+      "use": "Use this expression when you need to communicate about 解释小单单价更高.",
+      "example": "For a small quantity, the unit price will be higher.",
+      "prompt": "you need to handle 解释小单单价更高 clearly and professionally"
+    },
+    {
+      "text": "If you can accept our stock option, we may be able to support a lower quantity and faster delivery.",
+      "basic": "You can choose stock.",
+      "use": "Use this expression when you need to communicate about 推荐库存方案.",
+      "example": "You can choose our stock option for a lower quantity.",
+      "prompt": "you need to handle 推荐库存方案 clearly and professionally"
+    },
+    {
+      "text": "Please check the order summary below for final confirmation before we arrange production start.",
+      "basic": "Please confirm all.",
+      "use": "Use this expression when you need to communicate about 发送最终确认.",
+      "example": "Please check the details below for final confirmation.",
+      "prompt": "you need to handle 发送最终确认 clearly and professionally"
+    },
+    {
+      "text": "Please confirm the production details, including quantity, color, size, logo, packing method, and shipping mark.",
+      "basic": "Check production details.",
+      "use": "Use this expression when you need to communicate about 确认生产细节.",
+      "example": "Please confirm the production details before we start.",
+      "prompt": "you need to handle 确认生产细节 clearly and professionally"
+    },
+    {
+      "text": "We will produce the logo based on the approved artwork, so please confirm if the file is final.",
+      "basic": "We use this artwork.",
+      "use": "Use this expression when you need to communicate about 按确认图稿生产.",
+      "example": "We will use the approved artwork for production.",
+      "prompt": "you need to handle 按确认图稿生产 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Customer",
+      "We like the sample, but we want to start with 100 pieces."
+    ],
+    [
+      "Sales",
+      "Thank you for your feedback. May I know if this is for a trial order?"
+    ],
+    [
+      "Customer",
+      "Yes, we want to test the market first."
+    ],
+    [
+      "Sales",
+      "Understood. Our normal MOQ is 1,000 pieces, so 100 pieces is below MOQ."
+    ],
+    [
+      "Customer",
+      "Can you make an exception for us?"
+    ],
+    [
+      "Sales",
+      "I can check it for you, but for a small quantity, the unit price will be higher."
+    ],
+    [
+      "Sales",
+      "Hi, before we arrange production start, I would like to confirm the order summary with you."
+    ],
+    [
+      "Customer",
+      "Okay, please send the details."
+    ],
+    [
+      "Sales",
+      "The order quantity is 1,000 pieces, matte black finish, with your logo by engraving. Is that correct?"
+    ],
+    [
+      "Customer",
+      "Yes, the quantity and finish are correct."
+    ],
+    [
+      "Sales",
+      "For the logo, we will produce based on the approved artwork you confirmed yesterday."
+    ],
+    [
+      "Customer",
+      "Can you send the artwork one more time?"
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Trial Orders and Final Production Confirmation. 客户说第一次只想买 100 pcs，但你的 MOQ 是 1000 pcs。你需要判断是否有库存、能否混款、是否需要加价，并把客户引导到试单或后续复购。 Then, 客户已经确认价格并准备生产。你需要在开产前发一份 order summary，让客户确认数量、颜色、规格、Logo artwork、包装、唛头、付款和交期。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 客户说第一次只想买 100 pcs，但你的 MOQ 是 1000 pcs。你需要判断是否有库存、能否混款、是否需要加价，并把客户引导到试单或后续复购。 Then, 客户已经确认价格并准备生产。你需要在开产前发一份 order summary，让客户确认数量、颜色、规格、Logo artwork、包装、唛头、付款和交期。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: This quantity is below our MOQ, but I can check if we have a flexible solution for your trial order."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 礼貌说明低于 moq. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: This quantity is too low. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: This quantity is below our MOQ."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 低数量、小订单和试单谈判 and 生产前最终确认 is: This quantity is below our MOQ, but I can check if we have a flexible solution for your trial order."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: For a small quantity, the unit price will be higher because the setup cost is shared by fewer pieces."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 解释小单单价更高. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Small order price high. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: For a small quantity, the unit price will be higher."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 低数量、小订单和试单谈判 and 生产前最终确认 is: For a small quantity, the unit price will be higher because the setup cost is shared by fewer pieces."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: If you can accept our stock option, we may be able to support a lower quantity and faster delivery."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 推荐库存方案. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: You can choose stock. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: You can choose our stock option for a lower quantity."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 低数量、小订单和试单谈判 and 生产前最终确认 is: If you can accept our stock option, we may be able to support a lower quantity and faster delivery."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: Please check the order summary below for final confirmation before we arrange production start."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 发送最终确认. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Please confirm all. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please check the details below for final confirmation."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 低数量、小订单和试单谈判 and 生产前最终确认 is: Please check the order summary below for final confirmation before we arrange production start."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: Please confirm the production details, including quantity, color, size, logo, packing method, and shipping mark."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认生产细节. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Check production details. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please confirm the production details before we start."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 低数量、小订单和试单谈判 and 生产前最终确认 is: Please confirm the production details, including quantity, color, size, logo, packing method, and shipping mark."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: We will produce the logo based on the approved artwork, so please confirm if the file is final."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 按确认图稿生产. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: We use this artwork. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: We will use the approved artwork for production."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 低数量、小订单和试单谈判 and 生产前最终确认 is: We will produce the logo based on the approved artwork, so please confirm if the file is final."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "We like the sample, but we want to start with 100 pieces."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Thank you for your feedback. May I know if this is for a trial order?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Yes, we want to test the market first."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Understood. Our normal MOQ is 1,000 pieces, so 100 pieces is below MOQ."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Can you make an exception for us?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "I can check it for you, but for a small quantity, the unit price will be higher."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Hi, before we arrange production start, I would like to confirm the order summary with you."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Okay, please send the details."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "The order quantity is 1,000 pieces, matte black finish, with your logo by engraving. Is that correct?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Yes, the quantity and finish are correct."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "For the logo, we will produce based on the approved artwork you confirmed yesterday."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Can you send the artwork one more time?"
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: This quantity is below our MOQ, but I can check if we have a flexible solution for your trial order. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: For a small quantity, the unit price will be higher because the setup cost is shared by fewer pieces. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: If you can accept our stock option, we may be able to support a lower quantity and faster delivery. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: Please check the order summary below for final confirmation before we arrange production start. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: Please confirm the production details, including quantity, color, size, logo, packing method, and shipping mark. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: We will produce the logo based on the approved artwork, so please confirm if the file is final. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: This quantity is below our MOQ, but I can check if we have a flexible solution for your trial order."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: This quantity is below our MOQ, but I can check if we have a flexible solution for your trial order."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: For a small quantity, the unit price will be higher because the setup cost is shared by fewer pieces."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: For a small quantity, the unit price will be higher because the setup cost is shared by fewer pieces."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: If you can accept our stock option, we may be able to support a lower quantity and faster delivery."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: If you can accept our stock option, we may be able to support a lower quantity and faster delivery."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Please check the order summary below for final confirmation before we arrange production start."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Please check the order summary below for final confirmation before we arrange production start."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Please confirm the production details, including quantity, color, size, logo, packing method, and shipping mark."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Please confirm the production details, including quantity, color, size, logo, packing method, and shipping mark."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: We will produce the logo based on the approved artwork, so please confirm if the file is final."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: We will produce the logo based on the approved artwork, so please confirm if the file is final."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 礼貌说明低于 moq clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: This quantity is below our MOQ, but I can check if we have a flexible solution for your trial order."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 解释小单单价更高 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: For a small quantity, the unit price will be higher because the setup cost is shared by fewer pieces."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 推荐库存方案 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: If you can accept our stock option, we may be able to support a lower quantity and faster delivery."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 发送最终确认 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please check the order summary below for final confirmation before we arrange production start."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 确认生产细节 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please confirm the production details, including quantity, color, size, logo, packing method, and shipping mark."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 按确认图稿生产 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: We will produce the logo based on the approved artwork, so please confirm if the file is final."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 低数量、小订单和试单谈判 and 生产前最终确认."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: This quantity is below our MOQ, but I can check if we have a flexible solution for your trial order. Next: For a small quantity, the unit price will be higher because the setup cost is shared by fewer pieces. Next: If you can accept our stock option, we may be able to support a lower quantity and faster delivery. Next: Please check the order summary below for final confirmation before we arrange production start. Next: Please confirm the production details, including quantity, color, size, logo, packing method, and shipping mark. Next: We will produce the logo based on the approved artwork, so please confirm if the file is final."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2258,
+  "estimatedMinutes": 16,
+  "audioUrl": "/audio/podcasts/sales-08-trial-orders-confirmation.mp3"
+}

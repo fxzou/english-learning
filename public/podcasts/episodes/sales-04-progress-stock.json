@@ -1,0 +1,552 @@
+{
+  "id": "sales-04-progress-stock",
+  "number": 4,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "Production Updates, Stock Problems, and Alternatives",
+  "shortContext": "更新生产进度和出货时间 and 处理缺货、替代方案和补货时间",
+  "situation": "客户已经下单付款，正在等待生产完成和出货，现在频繁询问生产进度、完成时间和是否会延误。 Then, 客户想下单某个颜色、尺寸或款式，但工厂暂时没有库存，或者原材料短缺，需要你解释并推荐替代方案。",
+  "sourceDays": [
+    7,
+    8
+  ],
+  "phrases": [
+    {
+      "text": "Production is still in progress, and I will update you again after checking with our factory.",
+      "basic": "Production not finished.",
+      "use": "Use this expression when you need to communicate about 更新进度.",
+      "example": "Production is not finished yet.",
+      "prompt": "you need to handle 更新进度 clearly and professionally"
+    },
+    {
+      "text": "I will confirm the ready date with our factory and update you today.",
+      "basic": "When ready, I tell you.",
+      "use": "Use this expression when you need to communicate about 确认完成时间.",
+      "example": "I will let you know when the goods are ready.",
+      "prompt": "you need to handle 确认完成时间 clearly and professionally"
+    },
+    {
+      "text": "There may be a short delay because the packaging material arrived late, but we are pushing the factory to finish as soon as possible.",
+      "basic": "It is delayed.",
+      "use": "Use this expression when you need to communicate about 解释延误.",
+      "example": "There may be a short delay.",
+      "prompt": "you need to handle 解释延误 clearly and professionally"
+    },
+    {
+      "text": "This item is currently out of stock, but I can check the restock time for you.",
+      "basic": "No stock.",
+      "use": "Use this expression when you need to communicate about 说明缺货.",
+      "example": "This item is out of stock now.",
+      "prompt": "you need to handle 说明缺货 clearly and professionally"
+    },
+    {
+      "text": "I can recommend an alternative color that is available now.",
+      "basic": "Use other color.",
+      "use": "Use this expression when you need to communicate about 推荐替代颜色.",
+      "example": "You can choose another color.",
+      "prompt": "you need to handle 推荐替代颜色 clearly and professionally"
+    },
+    {
+      "text": "This item is expected to be restocked next week, and I can reserve it for you if needed.",
+      "basic": "Stock next week.",
+      "use": "Use this expression when you need to communicate about 说明补货时间.",
+      "example": "This item will be restocked next week.",
+      "prompt": "you need to handle 说明补货时间 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Customer",
+      "Hi, can you update me on the production progress?"
+    ],
+    [
+      "Sales",
+      "Sure. Production is still in progress, and I am checking the latest status with our factory."
+    ],
+    [
+      "Customer",
+      "How much has been finished?"
+    ],
+    [
+      "Sales",
+      "About 60 percent has been finished, and the remaining quantity is still under production."
+    ],
+    [
+      "Customer",
+      "When will all goods be ready?"
+    ],
+    [
+      "Sales",
+      "I will confirm the ready date with our factory and update you today."
+    ],
+    [
+      "Customer",
+      "Hi, we want to order the white color again."
+    ],
+    [
+      "Sales",
+      "Thank you. Let me check the current stock for the white color first."
+    ],
+    [
+      "Customer",
+      "We need 2,000 pieces urgently."
+    ],
+    [
+      "Sales",
+      "I understand. I will check the available quantity and restock time for you."
+    ],
+    [
+      "Customer",
+      "Do you have enough stock now?"
+    ],
+    [
+      "Sales",
+      "The white color is currently out of stock."
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Production Updates, Stock Problems, and Alternatives. 客户已经下单付款，正在等待生产完成和出货，现在频繁询问生产进度、完成时间和是否会延误。 Then, 客户想下单某个颜色、尺寸或款式，但工厂暂时没有库存，或者原材料短缺，需要你解释并推荐替代方案。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 客户已经下单付款，正在等待生产完成和出货，现在频繁询问生产进度、完成时间和是否会延误。 Then, 客户想下单某个颜色、尺寸或款式，但工厂暂时没有库存，或者原材料短缺，需要你解释并推荐替代方案。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: Production is still in progress, and I will update you again after checking with our factory."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 更新进度. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Production not finished. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Production is not finished yet."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 更新生产进度和出货时间 and 处理缺货、替代方案和补货时间 is: Production is still in progress, and I will update you again after checking with our factory."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: I will confirm the ready date with our factory and update you today."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认完成时间. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: When ready, I tell you. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: I will let you know when the goods are ready."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 更新生产进度和出货时间 and 处理缺货、替代方案和补货时间 is: I will confirm the ready date with our factory and update you today."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: There may be a short delay because the packaging material arrived late, but we are pushing the factory to finish as soon as possible."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 解释延误. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: It is delayed. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: There may be a short delay."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 更新生产进度和出货时间 and 处理缺货、替代方案和补货时间 is: There may be a short delay because the packaging material arrived late, but we are pushing the factory to finish as soon as possible."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: This item is currently out of stock, but I can check the restock time for you."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明缺货. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: No stock. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: This item is out of stock now."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 更新生产进度和出货时间 and 处理缺货、替代方案和补货时间 is: This item is currently out of stock, but I can check the restock time for you."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: I can recommend an alternative color that is available now."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 推荐替代颜色. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Use other color. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: You can choose another color."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 更新生产进度和出货时间 and 处理缺货、替代方案和补货时间 is: I can recommend an alternative color that is available now."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: This item is expected to be restocked next week, and I can reserve it for you if needed."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明补货时间. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Stock next week. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: This item will be restocked next week."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 更新生产进度和出货时间 and 处理缺货、替代方案和补货时间 is: This item is expected to be restocked next week, and I can reserve it for you if needed."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, can you update me on the production progress?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. Production is still in progress, and I am checking the latest status with our factory."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "How much has been finished?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "About 60 percent has been finished, and the remaining quantity is still under production."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "When will all goods be ready?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "I will confirm the ready date with our factory and update you today."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, we want to order the white color again."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Thank you. Let me check the current stock for the white color first."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "We need 2,000 pieces urgently."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "I understand. I will check the available quantity and restock time for you."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Do you have enough stock now?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "The white color is currently out of stock."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: Production is still in progress, and I will update you again after checking with our factory. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: I will confirm the ready date with our factory and update you today. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: There may be a short delay because the packaging material arrived late, but we are pushing the factory to finish as soon as possible. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: This item is currently out of stock, but I can check the restock time for you. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: I can recommend an alternative color that is available now. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: This item is expected to be restocked next week, and I can reserve it for you if needed. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Production is still in progress, and I will update you again after checking with our factory."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Production is still in progress, and I will update you again after checking with our factory."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: I will confirm the ready date with our factory and update you today."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: I will confirm the ready date with our factory and update you today."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: There may be a short delay because the packaging material arrived late, but we are pushing the factory to finish as soon as possible."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: There may be a short delay because the packaging material arrived late, but we are pushing the factory to finish as soon as possible."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: This item is currently out of stock, but I can check the restock time for you."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: This item is currently out of stock, but I can check the restock time for you."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: I can recommend an alternative color that is available now."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: I can recommend an alternative color that is available now."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: This item is expected to be restocked next week, and I can reserve it for you if needed."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: This item is expected to be restocked next week, and I can reserve it for you if needed."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 更新进度 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Production is still in progress, and I will update you again after checking with our factory."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 确认完成时间 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: I will confirm the ready date with our factory and update you today."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 解释延误 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: There may be a short delay because the packaging material arrived late, but we are pushing the factory to finish as soon as possible."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 说明缺货 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: This item is currently out of stock, but I can check the restock time for you."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 推荐替代颜色 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: I can recommend an alternative color that is available now."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 说明补货时间 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: This item is expected to be restocked next week, and I can reserve it for you if needed."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 更新生产进度和出货时间 and 处理缺货、替代方案和补货时间."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: Production is still in progress, and I will update you again after checking with our factory. Next: I will confirm the ready date with our factory and update you today. Next: There may be a short delay because the packaging material arrived late, but we are pushing the factory to finish as soon as possible. Next: This item is currently out of stock, but I can check the restock time for you. Next: I can recommend an alternative color that is available now. Next: This item is expected to be restocked next week, and I can reserve it for you if needed."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2146,
+  "estimatedMinutes": 15,
+  "audioUrl": "/audio/podcasts/sales-04-progress-stock.mp3"
+}

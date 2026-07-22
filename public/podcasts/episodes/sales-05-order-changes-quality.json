@@ -1,0 +1,552 @@
+{
+  "id": "sales-05-order-changes-quality",
+  "number": 5,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "Order Changes, Complaints, and Quality Problems",
+  "shortContext": "处理客户修改规格、数量和包装 and 处理客户投诉和质量问题",
+  "situation": "客户已经拿到报价或订单已进入准备阶段，但突然要求修改数量、颜色、尺寸、包装、标签或交期。 Then, 客户收到样品或大货后反馈有划痕、破损、少件、颜色不对或质量不稳定，需要你稳住客户并推进内部调查。",
+  "sourceDays": [
+    9,
+    10
+  ],
+  "phrases": [
+    {
+      "text": "Could you please confirm the exact change request so we can update the order correctly?",
+      "basic": "You want change?",
+      "use": "Use this expression when you need to communicate about 确认修改要求.",
+      "example": "Do you want to change the order details?",
+      "prompt": "you need to handle 确认修改要求 clearly and professionally"
+    },
+    {
+      "text": "After you confirm the updated requirement, I will revise the PI and send it to you again.",
+      "basic": "I change PI.",
+      "use": "Use this expression when you need to communicate about 修改 pi.",
+      "example": "I will revise the PI.",
+      "prompt": "you need to handle 修改 pi clearly and professionally"
+    },
+    {
+      "text": "This adjustment may affect the price and lead time, so I need to check with our factory first.",
+      "basic": "Price may change.",
+      "use": "Use this expression when you need to communicate about 说明影响.",
+      "example": "This change may affect the price.",
+      "prompt": "you need to handle 说明影响 clearly and professionally"
+    },
+    {
+      "text": "We take your complaint seriously and will check this issue with our team right away.",
+      "basic": "We will check.",
+      "use": "Use this expression when you need to communicate about 重视投诉.",
+      "example": "We will check this issue right away.",
+      "prompt": "you need to handle 重视投诉 clearly and professionally"
+    },
+    {
+      "text": "Could you please send us clear photos or videos of the issue so we can investigate it properly?",
+      "basic": "Send photos.",
+      "use": "Use this expression when you need to communicate about 请求照片视频.",
+      "example": "Could you please send us photos of the issue?",
+      "prompt": "you need to handle 请求照片视频 clearly and professionally"
+    },
+    {
+      "text": "Could you please confirm the quantity of defective items and mark them clearly in the photos?",
+      "basic": "How many bad?",
+      "use": "Use this expression when you need to communicate about 确认缺陷数量.",
+      "example": "How many defective items did you receive?",
+      "prompt": "you need to handle 确认缺陷数量 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Customer",
+      "Hi, we need to change some order details."
+    ],
+    [
+      "Sales",
+      "Sure. Could you please confirm the exact change request?"
+    ],
+    [
+      "Customer",
+      "First, we want to change the quantity."
+    ],
+    [
+      "Sales",
+      "No problem. What is the new quantity you need?"
+    ],
+    [
+      "Customer",
+      "Please change it from 1,000 pieces to 2,000 pieces."
+    ],
+    [
+      "Sales",
+      "Got it. The original quantity was 1,000 pieces, and the new quantity is 2,000 pieces."
+    ],
+    [
+      "Customer",
+      "Hi, we received the goods, but there is a quality issue."
+    ],
+    [
+      "Sales",
+      "I am sorry to hear that. Could you please tell me what happened?"
+    ],
+    [
+      "Customer",
+      "Some items have scratches on the surface."
+    ],
+    [
+      "Sales",
+      "We take this complaint seriously. Could you please send us clear photos or videos of the issue?"
+    ],
+    [
+      "Customer",
+      "Yes, I will send the photos now."
+    ],
+    [
+      "Sales",
+      "Thank you. Please also mark the defective items clearly in the photos."
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Order Changes, Complaints, and Quality Problems. 客户已经拿到报价或订单已进入准备阶段，但突然要求修改数量、颜色、尺寸、包装、标签或交期。 Then, 客户收到样品或大货后反馈有划痕、破损、少件、颜色不对或质量不稳定，需要你稳住客户并推进内部调查。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 客户已经拿到报价或订单已进入准备阶段，但突然要求修改数量、颜色、尺寸、包装、标签或交期。 Then, 客户收到样品或大货后反馈有划痕、破损、少件、颜色不对或质量不稳定，需要你稳住客户并推进内部调查。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: Could you please confirm the exact change request so we can update the order correctly?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认修改要求. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: You want change? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Do you want to change the order details?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 处理客户修改规格、数量和包装 and 处理客户投诉和质量问题 is: Could you please confirm the exact change request so we can update the order correctly?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: After you confirm the updated requirement, I will revise the PI and send it to you again."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 修改 pi. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: I change PI. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: I will revise the PI."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 处理客户修改规格、数量和包装 and 处理客户投诉和质量问题 is: After you confirm the updated requirement, I will revise the PI and send it to you again."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: This adjustment may affect the price and lead time, so I need to check with our factory first."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明影响. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Price may change. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: This change may affect the price."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 处理客户修改规格、数量和包装 and 处理客户投诉和质量问题 is: This adjustment may affect the price and lead time, so I need to check with our factory first."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: We take your complaint seriously and will check this issue with our team right away."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 重视投诉. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: We will check. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: We will check this issue right away."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 处理客户修改规格、数量和包装 and 处理客户投诉和质量问题 is: We take your complaint seriously and will check this issue with our team right away."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: Could you please send us clear photos or videos of the issue so we can investigate it properly?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 请求照片视频. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Send photos. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Could you please send us photos of the issue?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 处理客户修改规格、数量和包装 and 处理客户投诉和质量问题 is: Could you please send us clear photos or videos of the issue so we can investigate it properly?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: Could you please confirm the quantity of defective items and mark them clearly in the photos?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认缺陷数量. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: How many bad? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: How many defective items did you receive?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 处理客户修改规格、数量和包装 and 处理客户投诉和质量问题 is: Could you please confirm the quantity of defective items and mark them clearly in the photos?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, we need to change some order details."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. Could you please confirm the exact change request?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "First, we want to change the quantity."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "No problem. What is the new quantity you need?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Please change it from 1,000 pieces to 2,000 pieces."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Got it. The original quantity was 1,000 pieces, and the new quantity is 2,000 pieces."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, we received the goods, but there is a quality issue."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "I am sorry to hear that. Could you please tell me what happened?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Some items have scratches on the surface."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "We take this complaint seriously. Could you please send us clear photos or videos of the issue?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Yes, I will send the photos now."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Thank you. Please also mark the defective items clearly in the photos."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: Could you please confirm the exact change request so we can update the order correctly? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: After you confirm the updated requirement, I will revise the PI and send it to you again. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: This adjustment may affect the price and lead time, so I need to check with our factory first. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: We take your complaint seriously and will check this issue with our team right away. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: Could you please send us clear photos or videos of the issue so we can investigate it properly? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: Could you please confirm the quantity of defective items and mark them clearly in the photos? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could you please confirm the exact change request so we can update the order correctly?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could you please confirm the exact change request so we can update the order correctly?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: After you confirm the updated requirement, I will revise the PI and send it to you again."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: After you confirm the updated requirement, I will revise the PI and send it to you again."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: This adjustment may affect the price and lead time, so I need to check with our factory first."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: This adjustment may affect the price and lead time, so I need to check with our factory first."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: We take your complaint seriously and will check this issue with our team right away."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: We take your complaint seriously and will check this issue with our team right away."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could you please send us clear photos or videos of the issue so we can investigate it properly?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could you please send us clear photos or videos of the issue so we can investigate it properly?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Could you please confirm the quantity of defective items and mark them clearly in the photos?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Could you please confirm the quantity of defective items and mark them clearly in the photos?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 确认修改要求 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you please confirm the exact change request so we can update the order correctly?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 修改 pi clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: After you confirm the updated requirement, I will revise the PI and send it to you again."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 说明影响 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: This adjustment may affect the price and lead time, so I need to check with our factory first."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 重视投诉 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: We take your complaint seriously and will check this issue with our team right away."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 请求照片视频 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you please send us clear photos or videos of the issue so we can investigate it properly?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 确认缺陷数量 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you please confirm the quantity of defective items and mark them clearly in the photos?"
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 处理客户修改规格、数量和包装 and 处理客户投诉和质量问题."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: Could you please confirm the exact change request so we can update the order correctly? Next: After you confirm the updated requirement, I will revise the PI and send it to you again. Next: This adjustment may affect the price and lead time, so I need to check with our factory first. Next: We take your complaint seriously and will check this issue with our team right away. Next: Could you please send us clear photos or videos of the issue so we can investigate it properly? Next: Could you please confirm the quantity of defective items and mark them clearly in the photos?"
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2169,
+  "estimatedMinutes": 15,
+  "audioUrl": "/audio/podcasts/sales-05-order-changes-quality.mp3"
+}

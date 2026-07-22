@@ -1,0 +1,552 @@
+{
+  "id": "sales-13-forwarders-delays",
+  "number": 13,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "Forwarders, Warehouse Cutoffs, and Customs Delays",
+  "shortContext": "货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新",
+  "situation": "客户的货代联系工厂提货，或客户要求把货送到指定仓库。你需要确认 pickup 时间、warehouse address、cut-off time、装货时间和仓库收货凭证。 Then, 客户问货物为什么还没到，跟踪信息没有更新，或者清关被卡住。你需要联系货代或承运商，解释当前状态，并给出下一步更新。",
+  "sourceDays": [
+    25,
+    26
+  ],
+  "phrases": [
+    {
+      "text": "Please ask your forwarder to contact us and arrange factory pickup after shipment release.",
+      "basic": "Your forwarder can pick up goods.",
+      "use": "Use this expression when you need to communicate about 安排货代提货.",
+      "example": "Please ask your forwarder to arrange pickup tomorrow.",
+      "prompt": "you need to handle 安排货代提货 clearly and professionally"
+    },
+    {
+      "text": "Please send us the warehouse address, contact person, phone number, and receiving time so we can arrange delivery.",
+      "basic": "Send warehouse address.",
+      "use": "Use this expression when you need to communicate about 确认仓库地址.",
+      "example": "Please send us the warehouse address and contact person.",
+      "prompt": "you need to handle 确认仓库地址 clearly and professionally"
+    },
+    {
+      "text": "Please confirm the warehouse cut-off time with your forwarder so we can arrange delivery without missing the schedule.",
+      "basic": "When warehouse close?",
+      "use": "Use this expression when you need to communicate about 确认截仓时间.",
+      "example": "Please confirm the cut-off time with your forwarder.",
+      "prompt": "you need to handle 确认截仓时间 clearly and professionally"
+    },
+    {
+      "text": "We are checking the reason for the delayed shipment with the carrier and will update you as soon as we receive the details.",
+      "basic": "Shipment delayed.",
+      "use": "Use this expression when you need to communicate about 解释运输延误.",
+      "example": "The shipment is delayed, and we are checking the reason.",
+      "prompt": "you need to handle 解释运输延误 clearly and professionally"
+    },
+    {
+      "text": "The shipment is currently under customs hold, and we are checking the clearance status with the forwarder.",
+      "basic": "Customs has problem.",
+      "use": "Use this expression when you need to communicate about 说明清关卡住.",
+      "example": "The shipment is currently under customs hold.",
+      "prompt": "you need to handle 说明清关卡住 clearly and professionally"
+    },
+    {
+      "text": "I will contact the carrier now and send you the latest tracking update once I receive it.",
+      "basic": "I update tracking later.",
+      "use": "Use this expression when you need to communicate about 提供物流更新.",
+      "example": "I will send you the tracking update once I receive it.",
+      "prompt": "you need to handle 提供物流更新 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Customer",
+      "Our forwarder will arrange pickup for this shipment."
+    ],
+    [
+      "Sales",
+      "Okay. Please ask your forwarder to contact us and confirm the factory pickup time."
+    ],
+    [
+      "Customer",
+      "Do they need an appointment?"
+    ],
+    [
+      "Sales",
+      "Yes, please ask them to confirm the loading time with us in advance."
+    ],
+    [
+      "Customer",
+      "What information do you need from the driver?"
+    ],
+    [
+      "Sales",
+      "We need the truck plate number, driver contact, and estimated arrival time."
+    ],
+    [
+      "Customer",
+      "Hi, the tracking has not updated for two days. Where is the shipment now?"
+    ],
+    [
+      "Sales",
+      "I understand your concern. Let me check the latest tracking update with the carrier."
+    ],
+    [
+      "Customer",
+      "The goods should have arrived already."
+    ],
+    [
+      "Sales",
+      "According to the last update, the goods are still in transit."
+    ],
+    [
+      "Customer",
+      "Why is the shipment delayed?"
+    ],
+    [
+      "Sales",
+      "We are checking the reason for the delayed shipment with the carrier."
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Forwarders, Warehouse Cutoffs, and Customs Delays. 客户的货代联系工厂提货，或客户要求把货送到指定仓库。你需要确认 pickup 时间、warehouse address、cut-off time、装货时间和仓库收货凭证。 Then, 客户问货物为什么还没到，跟踪信息没有更新，或者清关被卡住。你需要联系货代或承运商，解释当前状态，并给出下一步更新。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 客户的货代联系工厂提货，或客户要求把货送到指定仓库。你需要确认 pickup 时间、warehouse address、cut-off time、装货时间和仓库收货凭证。 Then, 客户问货物为什么还没到，跟踪信息没有更新，或者清关被卡住。你需要联系货代或承运商，解释当前状态，并给出下一步更新。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: Please ask your forwarder to contact us and arrange factory pickup after shipment release."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 安排货代提货. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Your forwarder can pick up goods. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please ask your forwarder to arrange pickup tomorrow."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新 is: Please ask your forwarder to contact us and arrange factory pickup after shipment release."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: Please send us the warehouse address, contact person, phone number, and receiving time so we can arrange delivery."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认仓库地址. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Send warehouse address. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please send us the warehouse address and contact person."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新 is: Please send us the warehouse address, contact person, phone number, and receiving time so we can arrange delivery."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: Please confirm the warehouse cut-off time with your forwarder so we can arrange delivery without missing the schedule."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认截仓时间. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: When warehouse close? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please confirm the cut-off time with your forwarder."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新 is: Please confirm the warehouse cut-off time with your forwarder so we can arrange delivery without missing the schedule."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: We are checking the reason for the delayed shipment with the carrier and will update you as soon as we receive the details."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 解释运输延误. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Shipment delayed. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: The shipment is delayed, and we are checking the reason."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新 is: We are checking the reason for the delayed shipment with the carrier and will update you as soon as we receive the details."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: The shipment is currently under customs hold, and we are checking the clearance status with the forwarder."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明清关卡住. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Customs has problem. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: The shipment is currently under customs hold."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新 is: The shipment is currently under customs hold, and we are checking the clearance status with the forwarder."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: I will contact the carrier now and send you the latest tracking update once I receive it."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 提供物流更新. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: I update tracking later. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: I will send you the tracking update once I receive it."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新 is: I will contact the carrier now and send you the latest tracking update once I receive it."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Our forwarder will arrange pickup for this shipment."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Okay. Please ask your forwarder to contact us and confirm the factory pickup time."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Do they need an appointment?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Yes, please ask them to confirm the loading time with us in advance."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "What information do you need from the driver?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "We need the truck plate number, driver contact, and estimated arrival time."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, the tracking has not updated for two days. Where is the shipment now?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "I understand your concern. Let me check the latest tracking update with the carrier."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "The goods should have arrived already."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "According to the last update, the goods are still in transit."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Why is the shipment delayed?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "We are checking the reason for the delayed shipment with the carrier."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: Please ask your forwarder to contact us and arrange factory pickup after shipment release. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: Please send us the warehouse address, contact person, phone number, and receiving time so we can arrange delivery. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: Please confirm the warehouse cut-off time with your forwarder so we can arrange delivery without missing the schedule. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: We are checking the reason for the delayed shipment with the carrier and will update you as soon as we receive the details. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: The shipment is currently under customs hold, and we are checking the clearance status with the forwarder. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: I will contact the carrier now and send you the latest tracking update once I receive it. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Please ask your forwarder to contact us and arrange factory pickup after shipment release."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Please ask your forwarder to contact us and arrange factory pickup after shipment release."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Please send us the warehouse address, contact person, phone number, and receiving time so we can arrange delivery."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Please send us the warehouse address, contact person, phone number, and receiving time so we can arrange delivery."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Please confirm the warehouse cut-off time with your forwarder so we can arrange delivery without missing the schedule."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Please confirm the warehouse cut-off time with your forwarder so we can arrange delivery without missing the schedule."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: We are checking the reason for the delayed shipment with the carrier and will update you as soon as we receive the details."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: We are checking the reason for the delayed shipment with the carrier and will update you as soon as we receive the details."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: The shipment is currently under customs hold, and we are checking the clearance status with the forwarder."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: The shipment is currently under customs hold, and we are checking the clearance status with the forwarder."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: I will contact the carrier now and send you the latest tracking update once I receive it."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: I will contact the carrier now and send you the latest tracking update once I receive it."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 安排货代提货 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please ask your forwarder to contact us and arrange factory pickup after shipment release."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 确认仓库地址 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please send us the warehouse address, contact person, phone number, and receiving time so we can arrange delivery."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 确认截仓时间 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please confirm the warehouse cut-off time with your forwarder so we can arrange delivery without missing the schedule."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 解释运输延误 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: We are checking the reason for the delayed shipment with the carrier and will update you as soon as we receive the details."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 说明清关卡住 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: The shipment is currently under customs hold, and we are checking the clearance status with the forwarder."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 提供物流更新 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: I will contact the carrier now and send you the latest tracking update once I receive it."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: Please ask your forwarder to contact us and arrange factory pickup after shipment release. Next: Please send us the warehouse address, contact person, phone number, and receiving time so we can arrange delivery. Next: Please confirm the warehouse cut-off time with your forwarder so we can arrange delivery without missing the schedule. Next: We are checking the reason for the delayed shipment with the carrier and will update you as soon as we receive the details. Next: The shipment is currently under customs hold, and we are checking the clearance status with the forwarder. Next: I will contact the carrier now and send you the latest tracking update once I receive it."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2244,
+  "estimatedMinutes": 16,
+  "audioUrl": "/audio/podcasts/sales-13-forwarders-delays.mp3"
+}

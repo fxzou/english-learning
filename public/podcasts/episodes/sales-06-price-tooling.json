@@ -1,0 +1,552 @@
+{
+  "id": "sales-06-price-tooling",
+  "number": 6,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "Price Changes, Tooling Fees, and Mold Ownership",
+  "shortContext": "解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属",
+  "situation": "客户对报价不满意，质疑价格比上次高、比竞争对手高，或者要求保持旧价格。 Then, 客户需要一个新尺寸、新结构或定制 logo 位置，工厂需要开模；客户会问模具费为什么要收、模具是否属于他们、后续订单能不能退模具费。",
+  "sourceDays": [
+    11,
+    12
+  ],
+  "phrases": [
+    {
+      "text": "The price difference is mainly caused by the lower quantity and updated packaging requirement.",
+      "basic": "Price different because quantity.",
+      "use": "Use this expression when you need to communicate about 解释价格差异.",
+      "example": "The price is different because the quantity is different.",
+      "prompt": "you need to handle 解释价格差异 clearly and professionally"
+    },
+    {
+      "text": "The raw material cost has increased recently, so the unit price is slightly higher than before.",
+      "basic": "Material cost up.",
+      "use": "Use this expression when you need to communicate about 说明原材料上涨.",
+      "example": "The material cost has increased recently.",
+      "prompt": "you need to handle 说明原材料上涨 clearly and professionally"
+    },
+    {
+      "text": "Could you please share your target price so I can check if there is any room to adjust?",
+      "basic": "What price you want?",
+      "use": "Use this expression when you need to communicate about 询问目标价.",
+      "example": "What is your target price?",
+      "prompt": "you need to handle 询问目标价 clearly and professionally"
+    },
+    {
+      "text": "This design requires a new mold because the size and structure are different from our existing models.",
+      "basic": "Need new mold.",
+      "use": "Use this expression when you need to communicate about 说明需要开模.",
+      "example": "This design needs a new mold.",
+      "prompt": "you need to handle 说明需要开模 clearly and professionally"
+    },
+    {
+      "text": "The mold cost is 800 dollars, and it needs to be paid before mold making.",
+      "basic": "Mold cost is 800 dollars.",
+      "use": "Use this expression when you need to communicate about 说明模具费.",
+      "example": "The mold cost is 800 dollars.",
+      "prompt": "you need to handle 说明模具费 clearly and professionally"
+    },
+    {
+      "text": "Mold making will take about 20 days after payment and final drawing approval.",
+      "basic": "Mold takes 20 days.",
+      "use": "Use this expression when you need to communicate about 说明开模时间.",
+      "example": "Mold making will take about 20 days.",
+      "prompt": "you need to handle 说明开模时间 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Customer",
+      "Hi, your new price is higher than last time."
+    ],
+    [
+      "Sales",
+      "Thank you for your feedback. Let me explain the price difference clearly."
+    ],
+    [
+      "Customer",
+      "Please explain. We expected the old price."
+    ],
+    [
+      "Sales",
+      "The raw material cost has increased recently, and the exchange rate has also changed."
+    ],
+    [
+      "Customer",
+      "But the product looks the same."
+    ],
+    [
+      "Sales",
+      "Yes, the product looks the same, but the production cost is higher than before."
+    ],
+    [
+      "Customer",
+      "Hi, we want to make a new size for this product."
+    ],
+    [
+      "Sales",
+      "Sure. Please send us the drawing or detailed size requirement first."
+    ],
+    [
+      "Customer",
+      "If we change the size, do we need a new mold?"
+    ],
+    [
+      "Sales",
+      "Yes, this design requires a new mold because the size is different from our existing models."
+    ],
+    [
+      "Customer",
+      "How much is the mold cost?"
+    ],
+    [
+      "Sales",
+      "The estimated mold cost is 800 dollars, but I need to confirm it after checking the final drawing."
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Price Changes, Tooling Fees, and Mold Ownership. 客户对报价不满意，质疑价格比上次高、比竞争对手高，或者要求保持旧价格。 Then, 客户需要一个新尺寸、新结构或定制 logo 位置，工厂需要开模；客户会问模具费为什么要收、模具是否属于他们、后续订单能不能退模具费。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 客户对报价不满意，质疑价格比上次高、比竞争对手高，或者要求保持旧价格。 Then, 客户需要一个新尺寸、新结构或定制 logo 位置，工厂需要开模；客户会问模具费为什么要收、模具是否属于他们、后续订单能不能退模具费。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: The price difference is mainly caused by the lower quantity and updated packaging requirement."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 解释价格差异. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Price different because quantity. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: The price is different because the quantity is different."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属 is: The price difference is mainly caused by the lower quantity and updated packaging requirement."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: The raw material cost has increased recently, so the unit price is slightly higher than before."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明原材料上涨. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Material cost up. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: The material cost has increased recently."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属 is: The raw material cost has increased recently, so the unit price is slightly higher than before."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: Could you please share your target price so I can check if there is any room to adjust?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 询问目标价. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: What price you want? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: What is your target price?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属 is: Could you please share your target price so I can check if there is any room to adjust?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: This design requires a new mold because the size and structure are different from our existing models."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明需要开模. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Need new mold. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: This design needs a new mold."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属 is: This design requires a new mold because the size and structure are different from our existing models."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: The mold cost is 800 dollars, and it needs to be paid before mold making."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明模具费. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Mold cost is 800 dollars. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: The mold cost is 800 dollars."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属 is: The mold cost is 800 dollars, and it needs to be paid before mold making."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: Mold making will take about 20 days after payment and final drawing approval."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明开模时间. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Mold takes 20 days. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Mold making will take about 20 days."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属 is: Mold making will take about 20 days after payment and final drawing approval."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, your new price is higher than last time."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Thank you for your feedback. Let me explain the price difference clearly."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Please explain. We expected the old price."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "The raw material cost has increased recently, and the exchange rate has also changed."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "But the product looks the same."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Yes, the product looks the same, but the production cost is higher than before."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, we want to make a new size for this product."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. Please send us the drawing or detailed size requirement first."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "If we change the size, do we need a new mold?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Yes, this design requires a new mold because the size is different from our existing models."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "How much is the mold cost?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "The estimated mold cost is 800 dollars, but I need to confirm it after checking the final drawing."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: The price difference is mainly caused by the lower quantity and updated packaging requirement. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: The raw material cost has increased recently, so the unit price is slightly higher than before. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: Could you please share your target price so I can check if there is any room to adjust? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: This design requires a new mold because the size and structure are different from our existing models. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: The mold cost is 800 dollars, and it needs to be paid before mold making. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: Mold making will take about 20 days after payment and final drawing approval. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: The price difference is mainly caused by the lower quantity and updated packaging requirement."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: The price difference is mainly caused by the lower quantity and updated packaging requirement."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: The raw material cost has increased recently, so the unit price is slightly higher than before."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: The raw material cost has increased recently, so the unit price is slightly higher than before."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could you please share your target price so I can check if there is any room to adjust?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could you please share your target price so I can check if there is any room to adjust?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: This design requires a new mold because the size and structure are different from our existing models."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: This design requires a new mold because the size and structure are different from our existing models."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: The mold cost is 800 dollars, and it needs to be paid before mold making."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: The mold cost is 800 dollars, and it needs to be paid before mold making."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Mold making will take about 20 days after payment and final drawing approval."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Mold making will take about 20 days after payment and final drawing approval."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 解释价格差异 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: The price difference is mainly caused by the lower quantity and updated packaging requirement."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 说明原材料上涨 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: The raw material cost has increased recently, so the unit price is slightly higher than before."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 询问目标价 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you please share your target price so I can check if there is any room to adjust?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 说明需要开模 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: This design requires a new mold because the size and structure are different from our existing models."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 说明模具费 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: The mold cost is 800 dollars, and it needs to be paid before mold making."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 说明开模时间 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Mold making will take about 20 days after payment and final drawing approval."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: The price difference is mainly caused by the lower quantity and updated packaging requirement. Next: The raw material cost has increased recently, so the unit price is slightly higher than before. Next: Could you please share your target price so I can check if there is any room to adjust? Next: This design requires a new mold because the size and structure are different from our existing models. Next: The mold cost is 800 dollars, and it needs to be paid before mold making. Next: Mold making will take about 20 days after payment and final drawing approval."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2144,
+  "estimatedMinutes": 15,
+  "audioUrl": "/audio/podcasts/sales-06-price-tooling.mp3"
+}

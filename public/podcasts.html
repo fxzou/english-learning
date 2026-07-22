@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>English Podcast Courses</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/podcasts.css" />
+  </head>
+  <body>
+    <header class="podcast-topbar">
+      <a class="podcast-brand" href="/">
+        <span class="podcast-brand-mark">SE</span>
+        <span>
+          <strong>Sales English Coach</strong>
+          <small>Podcast courses</small>
+        </span>
+      </a>
+      <nav class="podcast-module-nav" aria-label="学习模块">
+        <a href="/">每日课程</a>
+        <a class="active" href="/podcasts">英语播客</a>
+      </nav>
+    </header>
+
+    <main class="podcast-layout">
+      <aside class="podcast-sidebar" aria-label="播客课程列表">
+        <div class="library-heading">
+          <div>
+            <span class="eyebrow">Podcast library</span>
+            <h1>英语实战播客</h1>
+          </div>
+          <strong id="libraryProgress">0 / 24</strong>
+        </div>
+
+        <div class="filter-bar">
+          <div class="segment-control" role="group" aria-label="课程分类">
+            <button class="segment active" type="button" data-filter="all">全部</button>
+            <button class="segment" type="button" data-filter="sales">销售</button>
+            <button class="segment" type="button" data-filter="daily">日常</button>
+          </div>
+          <label class="search-field">
+            <span class="sr-only">搜索课程</span>
+            <input id="episodeSearch" type="search" placeholder="搜索主题或表达" />
+          </label>
+        </div>
+
+        <div id="episodeList" class="episode-list" aria-live="polite"></div>
+      </aside>
+
+      <article class="podcast-detail" aria-live="polite">
+        <div id="podcastEmpty" class="podcast-empty">正在加载播客课程...</div>
+        <div id="podcastContent" hidden>
+          <header class="episode-header">
+            <div class="episode-kicker">
+              <span id="episodeNumber">Episode 01</span>
+              <span id="episodeCategory">Sales communication</span>
+              <span id="episodeDuration">-- min</span>
+            </div>
+            <h2 id="episodeTitle"></h2>
+            <p id="episodeSituation"></p>
+          </header>
+
+          <section class="audio-workspace" aria-label="播客播放器">
+            <audio id="podcastAudio" controls preload="metadata"></audio>
+            <div class="player-options">
+              <label>
+                <span>播放速度</span>
+                <select id="playbackRate">
+                  <option value="0.8">0.8x</option>
+                  <option value="1" selected>1.0x</option>
+                  <option value="1.2">1.2x</option>
+                  <option value="1.5">1.5x</option>
+                </select>
+              </label>
+              <button id="markListened" type="button">标记已听完</button>
+            </div>
+          </section>
+
+          <section class="phrase-section">
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">Core language</span>
+                <h3>本集核心表达</h3>
+              </div>
+              <span id="episodeWordCount"></span>
+            </div>
+            <ol id="phraseList" class="phrase-list"></ol>
+          </section>
+
+          <section class="transcript-section">
+            <div class="section-heading">
+              <div>
+                <span class="eyebrow">Full transcript</span>
+                <h3>完整课程文本</h3>
+              </div>
+              <select id="sectionFilter" aria-label="筛选文本章节">
+                <option value="all">全部章节</option>
+                <option value="intro">场景导入</option>
+                <option value="phrases">核心表达</option>
+                <option value="dialogue">完整对话</option>
+                <option value="breakdown">对话拆解</option>
+                <option value="shadowing">跟读练习</option>
+                <option value="quiz">口语测验</option>
+                <option value="recap">课程复盘</option>
+              </select>
+            </div>
+            <div id="transcript" class="transcript"></div>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <script src="/podcasts.js" type="module"></script>
+  </body>
+</html>

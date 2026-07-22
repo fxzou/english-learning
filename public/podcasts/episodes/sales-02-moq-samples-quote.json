@@ -1,0 +1,552 @@
+{
+  "id": "sales-02-moq-samples-quote",
+  "number": 2,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "MOQ, Samples, Quotations, and the PI",
+  "shortContext": "回复 MOQ、样品和交期 and 发送报价、付款方式和 PI",
+  "situation": "客户已经提供基本规格，现在开始追问最小起订量、样品费用、样品时间和大货交期。 Then, 客户已经确认数量、规格、样品或交期，现在要求正式报价，并询问付款方式和 PI。",
+  "sourceDays": [
+    3,
+    4
+  ],
+  "phrases": [
+    {
+      "text": "For this item, our MOQ is 1,000 pieces because the factory needs to arrange production materials.",
+      "basic": "MOQ is 1,000 pieces.",
+      "use": "Use this expression when you need to communicate about 说明 moq.",
+      "example": "Our MOQ for this item is 1,000 pieces.",
+      "prompt": "you need to handle 说明 moq clearly and professionally"
+    },
+    {
+      "text": "A smaller quantity may be difficult for production, but I can check if we have any available stock for you.",
+      "basic": "Small quantity no.",
+      "use": "Use this expression when you need to communicate about 客户想少量.",
+      "example": "A smaller quantity may be difficult for production.",
+      "prompt": "you need to handle 客户想少量 clearly and professionally"
+    },
+    {
+      "text": "The sample cost is 50 dollars, excluding shipping cost. I can check the shipping cost after you confirm the delivery address.",
+      "basic": "Sample cost 50 dollars.",
+      "use": "Use this expression when you need to communicate about 说明样品费.",
+      "example": "The sample cost is 50 dollars.",
+      "prompt": "you need to handle 说明样品费 clearly and professionally"
+    },
+    {
+      "text": "I will prepare the quotation and send it to you today.",
+      "basic": "I send price.",
+      "use": "Use this expression when you need to communicate about 发送报价.",
+      "example": "I will send you the price.",
+      "prompt": "you need to handle 发送报价 clearly and professionally"
+    },
+    {
+      "text": "The unit price is 2.5 dollars based on 1,000 pieces and standard packaging.",
+      "basic": "Price is 2.5 dollars.",
+      "use": "Use this expression when you need to communicate about 说明单价.",
+      "example": "The unit price is 2.5 dollars.",
+      "prompt": "you need to handle 说明单价 clearly and professionally"
+    },
+    {
+      "text": "Our payment terms are 30 percent deposit before production and 70 percent balance before shipment.",
+      "basic": "Payment is 30 and 70.",
+      "use": "Use this expression when you need to communicate about 说明付款方式.",
+      "example": "Our payment terms are 30 percent deposit and 70 percent balance.",
+      "prompt": "you need to handle 说明付款方式 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Customer",
+      "Hi, we like this product. What is the MOQ?"
+    ],
+    [
+      "Sales",
+      "For this item, our MOQ is 1,000 pieces."
+    ],
+    [
+      "Customer",
+      "Can we order 500 pieces for the first order?"
+    ],
+    [
+      "Sales",
+      "A smaller quantity may be difficult for production, but I can check available stock for you."
+    ],
+    [
+      "Customer",
+      "If you have stock, can we use our logo?"
+    ],
+    [
+      "Sales",
+      "If it is stock, the logo option may be limited. For customized logo, the MOQ may be higher."
+    ],
+    [
+      "Customer",
+      "Hi, we confirmed the quantity and logo details."
+    ],
+    [
+      "Sales",
+      "Thank you. I will prepare the quotation based on the confirmed details."
+    ],
+    [
+      "Customer",
+      "Please include the unit price and total amount."
+    ],
+    [
+      "Sales",
+      "Sure. I will include the unit price, total amount, packaging, lead time, and shipping cost."
+    ],
+    [
+      "Customer",
+      "What is the unit price for 1,000 pieces?"
+    ],
+    [
+      "Sales",
+      "The unit price is 2.5 dollars based on 1,000 pieces and standard packaging."
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is MOQ, Samples, Quotations, and the PI. 客户已经提供基本规格，现在开始追问最小起订量、样品费用、样品时间和大货交期。 Then, 客户已经确认数量、规格、样品或交期，现在要求正式报价，并询问付款方式和 PI。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 客户已经提供基本规格，现在开始追问最小起订量、样品费用、样品时间和大货交期。 Then, 客户已经确认数量、规格、样品或交期，现在要求正式报价，并询问付款方式和 PI。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: For this item, our MOQ is 1,000 pieces because the factory needs to arrange production materials."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明 moq. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: MOQ is 1,000 pieces. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Our MOQ for this item is 1,000 pieces."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 回复 MOQ、样品和交期 and 发送报价、付款方式和 PI is: For this item, our MOQ is 1,000 pieces because the factory needs to arrange production materials."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: A smaller quantity may be difficult for production, but I can check if we have any available stock for you."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 客户想少量. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Small quantity no. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: A smaller quantity may be difficult for production."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 回复 MOQ、样品和交期 and 发送报价、付款方式和 PI is: A smaller quantity may be difficult for production, but I can check if we have any available stock for you."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: The sample cost is 50 dollars, excluding shipping cost. I can check the shipping cost after you confirm the delivery address."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明样品费. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Sample cost 50 dollars. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: The sample cost is 50 dollars."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 回复 MOQ、样品和交期 and 发送报价、付款方式和 PI is: The sample cost is 50 dollars, excluding shipping cost. I can check the shipping cost after you confirm the delivery address."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: I will prepare the quotation and send it to you today."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 发送报价. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: I send price. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: I will send you the price."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 回复 MOQ、样品和交期 and 发送报价、付款方式和 PI is: I will prepare the quotation and send it to you today."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: The unit price is 2.5 dollars based on 1,000 pieces and standard packaging."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明单价. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Price is 2.5 dollars. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: The unit price is 2.5 dollars."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 回复 MOQ、样品和交期 and 发送报价、付款方式和 PI is: The unit price is 2.5 dollars based on 1,000 pieces and standard packaging."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: Our payment terms are 30 percent deposit before production and 70 percent balance before shipment."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明付款方式. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Payment is 30 and 70. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Our payment terms are 30 percent deposit and 70 percent balance."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 回复 MOQ、样品和交期 and 发送报价、付款方式和 PI is: Our payment terms are 30 percent deposit before production and 70 percent balance before shipment."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, we like this product. What is the MOQ?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "For this item, our MOQ is 1,000 pieces."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Can we order 500 pieces for the first order?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "A smaller quantity may be difficult for production, but I can check available stock for you."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "If you have stock, can we use our logo?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "If it is stock, the logo option may be limited. For customized logo, the MOQ may be higher."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, we confirmed the quantity and logo details."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Thank you. I will prepare the quotation based on the confirmed details."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Please include the unit price and total amount."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. I will include the unit price, total amount, packaging, lead time, and shipping cost."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "What is the unit price for 1,000 pieces?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "The unit price is 2.5 dollars based on 1,000 pieces and standard packaging."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: For this item, our MOQ is 1,000 pieces because the factory needs to arrange production materials. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: A smaller quantity may be difficult for production, but I can check if we have any available stock for you. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: The sample cost is 50 dollars, excluding shipping cost. I can check the shipping cost after you confirm the delivery address. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: I will prepare the quotation and send it to you today. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: The unit price is 2.5 dollars based on 1,000 pieces and standard packaging. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: Our payment terms are 30 percent deposit before production and 70 percent balance before shipment. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: For this item, our MOQ is 1,000 pieces because the factory needs to arrange production materials."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: For this item, our MOQ is 1,000 pieces because the factory needs to arrange production materials."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: A smaller quantity may be difficult for production, but I can check if we have any available stock for you."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: A smaller quantity may be difficult for production, but I can check if we have any available stock for you."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: The sample cost is 50 dollars, excluding shipping cost. I can check the shipping cost after you confirm the delivery address."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: The sample cost is 50 dollars, excluding shipping cost. I can check the shipping cost after you confirm the delivery address."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: I will prepare the quotation and send it to you today."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: I will prepare the quotation and send it to you today."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: The unit price is 2.5 dollars based on 1,000 pieces and standard packaging."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: The unit price is 2.5 dollars based on 1,000 pieces and standard packaging."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Our payment terms are 30 percent deposit before production and 70 percent balance before shipment."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Our payment terms are 30 percent deposit before production and 70 percent balance before shipment."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 说明 moq clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: For this item, our MOQ is 1,000 pieces because the factory needs to arrange production materials."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 客户想少量 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: A smaller quantity may be difficult for production, but I can check if we have any available stock for you."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 说明样品费 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: The sample cost is 50 dollars, excluding shipping cost. I can check the shipping cost after you confirm the delivery address."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 发送报价 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: I will prepare the quotation and send it to you today."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 说明单价 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: The unit price is 2.5 dollars based on 1,000 pieces and standard packaging."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 说明付款方式 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Our payment terms are 30 percent deposit before production and 70 percent balance before shipment."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 回复 MOQ、样品和交期 and 发送报价、付款方式和 PI."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: For this item, our MOQ is 1,000 pieces because the factory needs to arrange production materials. Next: A smaller quantity may be difficult for production, but I can check if we have any available stock for you. Next: The sample cost is 50 dollars, excluding shipping cost. I can check the shipping cost after you confirm the delivery address. Next: I will prepare the quotation and send it to you today. Next: The unit price is 2.5 dollars based on 1,000 pieces and standard packaging. Next: Our payment terms are 30 percent deposit before production and 70 percent balance before shipment."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2182,
+  "estimatedMinutes": 16,
+  "audioUrl": "/audio/podcasts/sales-02-moq-samples-quote.mp3"
+}

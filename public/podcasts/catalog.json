@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-22T00:35:57.437Z",
+  "minimumDurationSeconds": 300,
+  "episodes": [
+    {
+      "id": "sales-01-inquiry-details",
+      "number": 1,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "From First Inquiry to Clear Requirements",
+      "shortContext": "把生硬回复改自然 and 确认数量、颜色和规格",
+      "situation": "客户要求你检查报价、确认图片、等待工厂回复。 Then, 客户问价格或想下单，但没有说清楚数量、颜色、尺寸和材料。",
+      "sourceDays": [
+        1,
+        2
+      ],
+      "wordCount": 1888,
+      "estimatedMinutes": 14,
+      "audioUrl": "/audio/podcasts/sales-01-inquiry-details.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-01-inquiry-details.json"
+    },
+    {
+      "id": "sales-02-moq-samples-quote",
+      "number": 2,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "MOQ, Samples, Quotations, and the PI",
+      "shortContext": "回复 MOQ、样品和交期 and 发送报价、付款方式和 PI",
+      "situation": "客户已经提供基本规格，现在开始追问最小起订量、样品费用、样品时间和大货交期。 Then, 客户已经确认数量、规格、样品或交期，现在要求正式报价，并询问付款方式和 PI。",
+      "sourceDays": [
+        3,
+        4
+      ],
+      "wordCount": 2182,
+      "estimatedMinutes": 16,
+      "audioUrl": "/audio/podcasts/sales-02-moq-samples-quote.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-02-moq-samples-quote.json"
+    },
+    {
+      "id": "sales-03-packaging-shipping",
+      "number": 3,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Packaging, Shipping Methods, and Freight",
+      "shortContext": "确认包装、唛头和出货方式 and 确认物流方式和运费",
+      "situation": "客户确认报价和 PI 后，开始询问包装方式、纸箱尺寸、重量、唛头和标签要求。 Then, 客户已经确认包装和订单细节，现在询问用快递、空运还是海运，以及运费、运输时间和跟踪信息。",
+      "sourceDays": [
+        5,
+        6
+      ],
+      "wordCount": 2098,
+      "estimatedMinutes": 15,
+      "audioUrl": "/audio/podcasts/sales-03-packaging-shipping.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-03-packaging-shipping.json"
+    },
+    {
+      "id": "sales-04-progress-stock",
+      "number": 4,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Production Updates, Stock Problems, and Alternatives",
+      "shortContext": "更新生产进度和出货时间 and 处理缺货、替代方案和补货时间",
+      "situation": "客户已经下单付款，正在等待生产完成和出货，现在频繁询问生产进度、完成时间和是否会延误。 Then, 客户想下单某个颜色、尺寸或款式，但工厂暂时没有库存，或者原材料短缺，需要你解释并推荐替代方案。",
+      "sourceDays": [
+        7,
+        8
+      ],
+      "wordCount": 2146,
+      "estimatedMinutes": 15,
+      "audioUrl": "/audio/podcasts/sales-04-progress-stock.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-04-progress-stock.json"
+    },
+    {
+      "id": "sales-05-order-changes-quality",
+      "number": 5,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Order Changes, Complaints, and Quality Problems",
+      "shortContext": "处理客户修改规格、数量和包装 and 处理客户投诉和质量问题",
+      "situation": "客户已经拿到报价或订单已进入准备阶段，但突然要求修改数量、颜色、尺寸、包装、标签或交期。 Then, 客户收到样品或大货后反馈有划痕、破损、少件、颜色不对或质量不稳定，需要你稳住客户并推进内部调查。",
+      "sourceDays": [
+        9,
+        10
+      ],
+      "wordCount": 2169,
+      "estimatedMinutes": 15,
+      "audioUrl": "/audio/podcasts/sales-05-order-changes-quality.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-05-order-changes-quality.json"
+    },
+    {
+      "id": "sales-06-price-tooling",
+      "number": 6,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Price Changes, Tooling Fees, and Mold Ownership",
+      "shortContext": "解释价格差异和涨价原因 and 说明模具费、开模时间和模具归属",
+      "situation": "客户对报价不满意，质疑价格比上次高、比竞争对手高，或者要求保持旧价格。 Then, 客户需要一个新尺寸、新结构或定制 logo 位置，工厂需要开模；客户会问模具费为什么要收、模具是否属于他们、后续订单能不能退模具费。",
+      "sourceDays": [
+        11,
+        12
+      ],
+      "wordCount": 2144,
+      "estimatedMinutes": 15,
+      "audioUrl": "/audio/podcasts/sales-06-price-tooling.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-06-price-tooling.json"
+    },
+    {
+      "id": "sales-07-samples-finishes",
+      "number": 7,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Sample Approval, Finishes, Logos, and Colors",
+      "shortContext": "样品确认、修改和大货前批准 and 表面处理、Logo 工艺和颜色确认",
+      "situation": "模具或样品完成后，你需要把样品发给客户确认；客户可能批准、要求修改，或只说 looks good 但没有明确批准大货。 Then, 客户对产品外观要求更细：要 matte finish、亮面效果、logo engraving、指定 Pantone 色号，或要求你寄色卡确认。",
+      "sourceDays": [
+        13,
+        14
+      ],
+      "wordCount": 2151,
+      "estimatedMinutes": 15,
+      "audioUrl": "/audio/podcasts/sales-07-samples-finishes.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-07-samples-finishes.json"
+    },
+    {
+      "id": "sales-08-trial-orders-confirmation",
+      "number": 8,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Trial Orders and Final Production Confirmation",
+      "shortContext": "低数量、小订单和试单谈判 and 生产前最终确认",
+      "situation": "客户说第一次只想买 100 pcs，但你的 MOQ 是 1000 pcs。你需要判断是否有库存、能否混款、是否需要加价，并把客户引导到试单或后续复购。 Then, 客户已经确认价格并准备生产。你需要在开产前发一份 order summary，让客户确认数量、颜色、规格、Logo artwork、包装、唛头、付款和交期。",
+      "sourceDays": [
+        15,
+        16
+      ],
+      "wordCount": 2258,
+      "estimatedMinutes": 16,
+      "audioUrl": "/audio/podcasts/sales-08-trial-orders-confirmation.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-08-trial-orders-confirmation.json"
+    },
+    {
+      "id": "sales-09-urgent-orders-delays",
+      "number": 9,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Urgent Orders and Professional Delay Updates",
+      "shortContext": "客户催单和紧急订单 and 生产延误的专业解释",
+      "situation": "客户说订单很急，希望提前出货或马上确认最快生产排期。你需要稳住客户，同时和工厂核实能否加急、是否能优先处理、最快什么时候能给准确回复。 Then, 订单生产中出现材料到货晚、机器故障或质量返工。客户催问为什么没按计划完成，你需要解释事实、承担沟通责任，并给出新的可执行时间线。",
+      "sourceDays": [
+        17,
+        18
+      ],
+      "wordCount": 2251,
+      "estimatedMinutes": 16,
+      "audioUrl": "/audio/podcasts/sales-09-urgent-orders-delays.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-09-urgent-orders-delays.json"
+    },
+    {
+      "id": "sales-10-rework-inspection",
+      "number": 10,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Rework, Reinspection, Photos, and Release Approval",
+      "shortContext": "返工、重做和质量复检 and 出货前照片、视频和验货报告",
+      "situation": "工厂发现一部分产品不符合要求，需要筛选、返工、重做或复检。客户担心大货质量，你需要专业解释处理流程，并承诺复检结果会更新给客户。 Then, 货物完成生产和复检后，你需要发送产品照片、包装照片、外箱唛头、视频和验货报告。客户可能要求补拍、修改标签或确认后放行出货。",
+      "sourceDays": [
+        19,
+        20
+      ],
+      "wordCount": 2159,
+      "estimatedMinutes": 15,
+      "audioUrl": "/audio/podcasts/sales-10-rework-inspection.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-10-rework-inspection.json"
+    },
+    {
+      "id": "sales-11-payment-balance",
+      "number": 11,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Payment Proof, Balance Payments, and Reminders",
+      "shortContext": "付款凭证、到账和财务审核 and 尾款、发货前付款和付款提醒",
+      "situation": "客户说已经付款，并发来截图。你需要确认付款凭证是否清晰、银行是否到账、财务是否审核完成，以及到账金额是否和 PI 一致。 Then, 货物已经通过出货前确认，但客户还没付尾款，或者要求先发货后付款。你需要提醒客户付款、说明公司付款条款，并在客户付款后推进放行出货。",
+      "sourceDays": [
+        21,
+        22
+      ],
+      "wordCount": 2295,
+      "estimatedMinutes": 16,
+      "audioUrl": "/audio/podcasts/sales-11-payment-balance.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-11-payment-balance.json"
+    },
+    {
+      "id": "sales-12-documents-refunds",
+      "number": 12,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Shipping Documents, Bank Details, and Refunds",
+      "shortContext": "发票、装箱单和清关文件 and 银行信息、付款错误和退款路径",
+      "situation": "客户货代要求你提供商业发票、装箱单、HS code 和申报金额。客户可能要求修改收货人信息、产品描述或申报价值，你需要谨慎确认并避免不合规表达。 Then, 客户付款前要求确认收款账户；付款后发现打错账户、到账金额少、银行扣费，或要求退款。你需要准确说明下一步处理方式。",
+      "sourceDays": [
+        23,
+        24
+      ],
+      "wordCount": 2334,
+      "estimatedMinutes": 17,
+      "audioUrl": "/audio/podcasts/sales-12-documents-refunds.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-12-documents-refunds.json"
+    },
+    {
+      "id": "sales-13-forwarders-delays",
+      "number": 13,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Forwarders, Warehouse Cutoffs, and Customs Delays",
+      "shortContext": "货代仓库、提货和截仓时间 and 物流延误、清关问题和跟踪更新",
+      "situation": "客户的货代联系工厂提货，或客户要求把货送到指定仓库。你需要确认 pickup 时间、warehouse address、cut-off time、装货时间和仓库收货凭证。 Then, 客户问货物为什么还没到，跟踪信息没有更新，或者清关被卡住。你需要联系货代或承运商，解释当前状态，并给出下一步更新。",
+      "sourceDays": [
+        25,
+        26
+      ],
+      "wordCount": 2244,
+      "estimatedMinutes": 16,
+      "audioUrl": "/audio/podcasts/sales-13-forwarders-delays.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-13-forwarders-delays.json"
+    },
+    {
+      "id": "sales-14-after-sales-negotiation",
+      "number": 14,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "After-sales Problems and Price Negotiation",
+      "shortContext": "到货后反馈、破损和缺件处理 and 价格谈判和让步边界",
+      "situation": "客户收到货后说部分产品破损、数量不对或少了配件。你需要先表达重视，然后要求照片、视频、数量和外箱情况，再提出补发、抵扣或赔偿方案。 Then, 客户说价格太高、别人更便宜、要求免费样品或分摊运费。你需要守住底线，同时给出可执行的条件和替代方案。",
+      "sourceDays": [
+        27,
+        28
+      ],
+      "wordCount": 2393,
+      "estimatedMinutes": 17,
+      "audioUrl": "/audio/podcasts/sales-14-after-sales-negotiation.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-14-after-sales-negotiation.json"
+    },
+    {
+      "id": "sales-15-follow-up-full-order",
+      "number": 15,
+      "category": "sales",
+      "categoryLabel": "Sales communication",
+      "title": "Long-term Follow-up and the Complete Order Journey",
+      "shortContext": "长期客户跟进和订单推进 and 综合实战复盘：从询价到售后完整订单",
+      "situation": "你已经给客户发过报价、样品或最终方案，但客户暂时没有回复。你需要礼貌跟进，确认客户是否需要更多资料、内部决策时间、下一步安排或订单推进计划。 Then, 客户从第一次询价开始，逐步确认规格、数量、价格、样品、PI、付款、生产、物流和售后问题。你需要像真实外贸销售一样，逐步确认信息、推进订单、处理异常并做最终复盘。",
+      "sourceDays": [
+        29,
+        30
+      ],
+      "wordCount": 2417,
+      "estimatedMinutes": 17,
+      "audioUrl": "/audio/podcasts/sales-15-follow-up-full-order.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/sales-15-follow-up-full-order.json"
+    },
+    {
+      "id": "daily-01-greetings-small-talk",
+      "title": "Greetings and Small Talk That Feel Natural",
+      "situation": "You meet a customer, colleague, or new contact and want to sound friendly without forcing the conversation.",
+      "number": 16,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "greetings and small talk that feel natural",
+      "sourceDays": [],
+      "wordCount": 1694,
+      "estimatedMinutes": 12,
+      "audioUrl": "/audio/podcasts/daily-01-greetings-small-talk.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-01-greetings-small-talk.json"
+    },
+    {
+      "id": "daily-02-schedules-appointments",
+      "title": "Scheduling, Rescheduling, and Confirming Plans",
+      "situation": "You need to arrange a meeting, move an appointment, or confirm a time across a busy workday.",
+      "number": 17,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "scheduling, rescheduling, and confirming plans",
+      "sourceDays": [],
+      "wordCount": 1677,
+      "estimatedMinutes": 12,
+      "audioUrl": "/audio/podcasts/daily-02-schedules-appointments.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-02-schedules-appointments.json"
+    },
+    {
+      "id": "daily-03-clarification-understanding",
+      "title": "Clarifying Information Without Feeling Awkward",
+      "situation": "You did not hear, understand, or fully follow an explanation and need to check the meaning confidently.",
+      "number": 18,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "clarifying information without feeling awkward",
+      "sourceDays": [],
+      "wordCount": 1597,
+      "estimatedMinutes": 12,
+      "audioUrl": "/audio/podcasts/daily-03-clarification-understanding.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-03-clarification-understanding.json"
+    },
+    {
+      "id": "daily-04-calls-video-meetings",
+      "title": "Phone Calls and Video Meetings",
+      "situation": "You join a call, handle technical problems, manage turn-taking, and finish with clear next steps.",
+      "number": 19,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "phone calls and video meetings",
+      "sourceDays": [],
+      "wordCount": 1627,
+      "estimatedMinutes": 12,
+      "audioUrl": "/audio/podcasts/daily-04-calls-video-meetings.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-04-calls-video-meetings.json"
+    },
+    {
+      "id": "daily-05-requests-help",
+      "title": "Making Requests and Offering Help",
+      "situation": "You need help, want someone to take action, or notice that another person could use support.",
+      "number": 20,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "making requests and offering help",
+      "sourceDays": [],
+      "wordCount": 1647,
+      "estimatedMinutes": 12,
+      "audioUrl": "/audio/podcasts/daily-05-requests-help.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-05-requests-help.json"
+    },
+    {
+      "id": "daily-06-polite-disagreement",
+      "title": "Agreeing and Disagreeing Politely",
+      "situation": "You want to share a different view, raise a concern, or find common ground without creating tension.",
+      "number": 21,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "agreeing and disagreeing politely",
+      "sourceDays": [],
+      "wordCount": 1605,
+      "estimatedMinutes": 12,
+      "audioUrl": "/audio/podcasts/daily-06-polite-disagreement.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-06-polite-disagreement.json"
+    },
+    {
+      "id": "daily-07-travel-transport",
+      "title": "Airports, Hotels, Taxis, and Business Travel",
+      "situation": "You travel for work and need to handle check-in, transportation, hotel requests, and unexpected delays.",
+      "number": 22,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "airports, hotels, taxis, and business travel",
+      "sourceDays": [],
+      "wordCount": 1687,
+      "estimatedMinutes": 12,
+      "audioUrl": "/audio/podcasts/daily-07-travel-transport.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-07-travel-transport.json"
+    },
+    {
+      "id": "daily-08-food-restaurants",
+      "title": "Restaurants, Coffee, and Food Preferences",
+      "situation": "You order food, ask about ingredients, handle dietary needs, and make polite requests in a restaurant.",
+      "number": 23,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "restaurants, coffee, and food preferences",
+      "sourceDays": [],
+      "wordCount": 1566,
+      "estimatedMinutes": 11,
+      "audioUrl": "/audio/podcasts/daily-08-food-restaurants.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-08-food-restaurants.json"
+    },
+    {
+      "id": "daily-09-shopping-directions",
+      "title": "Shopping, Prices, Returns, and Directions",
+      "situation": "You need to find a place, compare options, ask about a product, or return something that is not right.",
+      "number": 24,
+      "category": "daily",
+      "categoryLabel": "Daily communication",
+      "shortContext": "shopping, prices, returns, and directions",
+      "sourceDays": [],
+      "wordCount": 1624,
+      "estimatedMinutes": 12,
+      "audioUrl": "/audio/podcasts/daily-09-shopping-directions.mp3",
+      "phraseCount": 6,
+      "transcriptUrl": "/podcasts/episodes/daily-09-shopping-directions.json"
+    }
+  ]
+}

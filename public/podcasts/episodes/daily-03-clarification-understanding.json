@@ -1,0 +1,513 @@
+{
+  "id": "daily-03-clarification-understanding",
+  "title": "Clarifying Information Without Feeling Awkward",
+  "situation": "You did not hear, understand, or fully follow an explanation and need to check the meaning confidently.",
+  "phrases": [
+    {
+      "text": "Could you say that again more slowly?",
+      "use": "Ask for a slower repetition.",
+      "example": "Could you say that again more slowly, please?",
+      "prompt": "you want to ask for a slower repetition"
+    },
+    {
+      "text": "What do you mean by that?",
+      "use": "Ask about the meaning of a word or idea.",
+      "example": "What do you mean by final approval?",
+      "prompt": "you want to ask about the meaning of a word or idea"
+    },
+    {
+      "text": "Just to make sure I understand,",
+      "use": "Introduce your own summary before checking it.",
+      "example": "Just to make sure I understand, you need the revised file today.",
+      "prompt": "you want to introduce your own summary before checking it"
+    },
+    {
+      "text": "Are you saying that...?",
+      "use": "Confirm a specific interpretation.",
+      "example": "Are you saying that the meeting has been canceled?",
+      "prompt": "you want to confirm a specific interpretation"
+    },
+    {
+      "text": "Could you give me an example?",
+      "use": "Ask for a concrete example when an idea is abstract.",
+      "example": "Could you give me an example of the format you prefer?",
+      "prompt": "you want to ask for a concrete example when an idea is abstract"
+    },
+    {
+      "text": "Thanks for clearing that up.",
+      "use": "Acknowledge that the explanation helped.",
+      "example": "Thanks for clearing that up. I understand the next step now.",
+      "prompt": "you want to acknowledge that the explanation helped"
+    }
+  ],
+  "dialogue": [
+    [
+      "Guest",
+      "We need to roll the changes into the next release window."
+    ],
+    [
+      "Host",
+      "Sorry, could you say that again more slowly?"
+    ],
+    [
+      "Guest",
+      "We need to include the changes in our next scheduled release."
+    ],
+    [
+      "Host",
+      "What do you mean by release window?"
+    ],
+    [
+      "Guest",
+      "It is the period when our team can publish an update."
+    ],
+    [
+      "Host",
+      "Could you give me an example?"
+    ],
+    [
+      "Guest",
+      "For example, our next release window is Friday afternoon."
+    ],
+    [
+      "Host",
+      "Just to make sure I understand, the changes must be ready before Friday afternoon."
+    ],
+    [
+      "Guest",
+      "Exactly."
+    ],
+    [
+      "Host",
+      "Are you saying that anything finished later must wait until next week?"
+    ],
+    [
+      "Guest",
+      "Yes, that is correct."
+    ],
+    [
+      "Host",
+      "Thanks for clearing that up."
+    ]
+  ],
+  "number": 18,
+  "category": "daily",
+  "categoryLabel": "Daily communication",
+  "shortContext": "clarifying information without feeling awkward",
+  "sourceDays": [],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Clarifying Information Without Feeling Awkward. You did not hear, understand, or fully follow an explanation and need to check the meaning confidently."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: You did not hear, understand, or fully follow an explanation and need to check the meaning confidently."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: Could you say that again more slowly?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Ask for a slower repetition. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Could you say that again more slowly, please?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for clarifying information without feeling awkward is: Could you say that again more slowly?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: What do you mean by that?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Ask about the meaning of a word or idea. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: What do you mean by final approval?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for clarifying information without feeling awkward is: What do you mean by that?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: Just to make sure I understand,"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Introduce your own summary before checking it. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Just to make sure I understand, you need the revised file today."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for clarifying information without feeling awkward is: Just to make sure I understand,"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: Are you saying that...?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Confirm a specific interpretation. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Are you saying that the meeting has been canceled?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for clarifying information without feeling awkward is: Are you saying that...?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: Could you give me an example?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Ask for a concrete example when an idea is abstract. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Could you give me an example of the format you prefer?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for clarifying information without feeling awkward is: Could you give me an example?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: Thanks for clearing that up."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Acknowledge that the explanation helped. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Thanks for clearing that up. I understand the next step now."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for clarifying information without feeling awkward is: Thanks for clearing that up."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "We need to roll the changes into the next release window."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sorry, could you say that again more slowly?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "We need to include the changes in our next scheduled release."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "What do you mean by release window?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "It is the period when our team can publish an update."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Could you give me an example?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "For example, our next release window is Friday afternoon."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Just to make sure I understand, the changes must be ready before Friday afternoon."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Exactly."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Are you saying that anything finished later must wait until next week?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Yes, that is correct."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Thanks for clearing that up."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: Could you say that again more slowly? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: What do you mean by that? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: Just to make sure I understand, The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: Are you saying that...? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: Could you give me an example? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: Thanks for clearing that up. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could you say that again more slowly?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could you say that again more slowly?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: What do you mean by that?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: What do you mean by that?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Just to make sure I understand,"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Just to make sure I understand,"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Are you saying that...?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Are you saying that...?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could you give me an example?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could you give me an example?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Thanks for clearing that up."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Thanks for clearing that up."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you want to ask for a slower repetition"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you say that again more slowly?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you want to ask about the meaning of a word or idea"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: What do you mean by that?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you want to introduce your own summary before checking it"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Just to make sure I understand,"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you want to confirm a specific interpretation"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Are you saying that...?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you want to ask for a concrete example when an idea is abstract"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you give me an example?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you want to acknowledge that the explanation helped"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Thanks for clearing that up."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for clarifying information without feeling awkward."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: Could you say that again more slowly? Next: What do you mean by that? Next: Just to make sure I understand, Next: Are you saying that...? Next: Could you give me an example? Next: Thanks for clearing that up."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 1597,
+  "estimatedMinutes": 12,
+  "audioUrl": "/audio/podcasts/daily-03-clarification-understanding.mp3"
+}

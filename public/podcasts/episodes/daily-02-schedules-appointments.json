@@ -1,0 +1,513 @@
+{
+  "id": "daily-02-schedules-appointments",
+  "title": "Scheduling, Rescheduling, and Confirming Plans",
+  "situation": "You need to arrange a meeting, move an appointment, or confirm a time across a busy workday.",
+  "phrases": [
+    {
+      "text": "What time works best for you?",
+      "use": "Let the other person suggest a convenient time.",
+      "example": "What time works best for you on Thursday?",
+      "prompt": "you want to let the other person suggest a convenient time"
+    },
+    {
+      "text": "Would three o'clock work on your side?",
+      "use": "Offer a time while leaving room to change it.",
+      "example": "Would three o'clock work on your side for a quick call?",
+      "prompt": "you want to offer a time while leaving room to change it"
+    },
+    {
+      "text": "Could we move it to Friday morning?",
+      "use": "Reschedule directly but politely.",
+      "example": "Could we move it to Friday morning instead?",
+      "prompt": "you want to reschedule directly but politely"
+    },
+    {
+      "text": "I have a conflict at that time.",
+      "use": "Explain that another commitment overlaps.",
+      "example": "I have a conflict at that time, but I am free after four.",
+      "prompt": "you want to explain that another commitment overlaps"
+    },
+    {
+      "text": "Let me check my calendar and get back to you.",
+      "use": "Avoid agreeing before checking your schedule.",
+      "example": "Let me check my calendar and get back to you this afternoon.",
+      "prompt": "you want to avoid agreeing before checking your schedule"
+    },
+    {
+      "text": "I am writing to confirm our meeting.",
+      "use": "Confirm the final time in a clear message.",
+      "example": "I am writing to confirm our meeting at ten tomorrow morning.",
+      "prompt": "you want to confirm the final time in a clear message"
+    }
+  ],
+  "dialogue": [
+    [
+      "Guest",
+      "Can we arrange a call to review the plan?"
+    ],
+    [
+      "Host",
+      "Sure. What time works best for you?"
+    ],
+    [
+      "Guest",
+      "Would three o'clock work on your side?"
+    ],
+    [
+      "Host",
+      "I have a conflict at that time. Could we move it to Friday morning?"
+    ],
+    [
+      "Guest",
+      "Friday should be fine, but let me check my calendar and get back to you."
+    ],
+    [
+      "Host",
+      "No problem. I am available between nine and eleven."
+    ],
+    [
+      "Guest",
+      "Ten o'clock works for me."
+    ],
+    [
+      "Host",
+      "Perfect. I will send a calendar invitation."
+    ],
+    [
+      "Guest",
+      "Thanks. Please include the agenda as well."
+    ],
+    [
+      "Host",
+      "I will. I am writing to confirm our meeting at ten on Friday morning."
+    ],
+    [
+      "Guest",
+      "Confirmed. Speak to you then."
+    ],
+    [
+      "Host",
+      "Great. Have a good afternoon."
+    ]
+  ],
+  "number": 17,
+  "category": "daily",
+  "categoryLabel": "Daily communication",
+  "shortContext": "scheduling, rescheduling, and confirming plans",
+  "sourceDays": [],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Scheduling, Rescheduling, and Confirming Plans. You need to arrange a meeting, move an appointment, or confirm a time across a busy workday."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: You need to arrange a meeting, move an appointment, or confirm a time across a busy workday."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: What time works best for you?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Let the other person suggest a convenient time. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: What time works best for you on Thursday?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for scheduling, rescheduling, and confirming plans is: What time works best for you?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: Would three o'clock work on your side?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Offer a time while leaving room to change it. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Would three o'clock work on your side for a quick call?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for scheduling, rescheduling, and confirming plans is: Would three o'clock work on your side?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: Could we move it to Friday morning?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Reschedule directly but politely. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Could we move it to Friday morning instead?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for scheduling, rescheduling, and confirming plans is: Could we move it to Friday morning?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: I have a conflict at that time."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Explain that another commitment overlaps. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: I have a conflict at that time, but I am free after four."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for scheduling, rescheduling, and confirming plans is: I have a conflict at that time."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: Let me check my calendar and get back to you."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Avoid agreeing before checking your schedule. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Let me check my calendar and get back to you this afternoon."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for scheduling, rescheduling, and confirming plans is: Let me check my calendar and get back to you."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: I am writing to confirm our meeting."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Confirm the final time in a clear message. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: I am writing to confirm our meeting at ten tomorrow morning."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for scheduling, rescheduling, and confirming plans is: I am writing to confirm our meeting."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Can we arrange a call to review the plan?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. What time works best for you?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Would three o'clock work on your side?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "I have a conflict at that time. Could we move it to Friday morning?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Friday should be fine, but let me check my calendar and get back to you."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "No problem. I am available between nine and eleven."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Ten o'clock works for me."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Perfect. I will send a calendar invitation."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Thanks. Please include the agenda as well."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "I will. I am writing to confirm our meeting at ten on Friday morning."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Confirmed. Speak to you then."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Great. Have a good afternoon."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: What time works best for you? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: Would three o'clock work on your side? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: Could we move it to Friday morning? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: I have a conflict at that time. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: Let me check my calendar and get back to you. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: I am writing to confirm our meeting. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: What time works best for you?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: What time works best for you?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Would three o'clock work on your side?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Would three o'clock work on your side?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could we move it to Friday morning?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could we move it to Friday morning?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: I have a conflict at that time."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: I have a conflict at that time."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Let me check my calendar and get back to you."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Let me check my calendar and get back to you."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: I am writing to confirm our meeting."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: I am writing to confirm our meeting."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you want to let the other person suggest a convenient time"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: What time works best for you?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you want to offer a time while leaving room to change it"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Would three o'clock work on your side?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you want to reschedule directly but politely"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could we move it to Friday morning?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you want to explain that another commitment overlaps"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: I have a conflict at that time."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you want to avoid agreeing before checking your schedule"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Let me check my calendar and get back to you."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you want to confirm the final time in a clear message"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: I am writing to confirm our meeting."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for scheduling, rescheduling, and confirming plans."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: What time works best for you? Next: Would three o'clock work on your side? Next: Could we move it to Friday morning? Next: I have a conflict at that time. Next: Let me check my calendar and get back to you. Next: I am writing to confirm our meeting."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 1677,
+  "estimatedMinutes": 12,
+  "audioUrl": "/audio/podcasts/daily-02-schedules-appointments.mp3"
+}

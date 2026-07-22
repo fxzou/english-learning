@@ -1,0 +1,552 @@
+{
+  "id": "sales-03-packaging-shipping",
+  "number": 3,
+  "category": "sales",
+  "categoryLabel": "Sales communication",
+  "title": "Packaging, Shipping Methods, and Freight",
+  "shortContext": "确认包装、唛头和出货方式 and 确认物流方式和运费",
+  "situation": "客户确认报价和 PI 后，开始询问包装方式、纸箱尺寸、重量、唛头和标签要求。 Then, 客户已经确认包装和订单细节，现在询问用快递、空运还是海运，以及运费、运输时间和跟踪信息。",
+  "sourceDays": [
+    5,
+    6
+  ],
+  "phrases": [
+    {
+      "text": "Could you please confirm if you need standard packaging or customized packaging?",
+      "basic": "What packaging?",
+      "use": "Use this expression when you need to communicate about 确认包装.",
+      "example": "What packaging do you need?",
+      "prompt": "you need to handle 确认包装 clearly and professionally"
+    },
+    {
+      "text": "For this item, our standard packaging is one piece in one inner box and 50 pieces in one carton.",
+      "basic": "We use normal box.",
+      "use": "Use this expression when you need to communicate about 说明标准包装.",
+      "example": "We use standard packaging for this item.",
+      "prompt": "you need to handle 说明标准包装 clearly and professionally"
+    },
+    {
+      "text": "Please send us your shipping mark before production so we can print it on the cartons correctly.",
+      "basic": "Send shipping mark.",
+      "use": "Use this expression when you need to communicate about 确认唛头.",
+      "example": "Please send us your shipping mark.",
+      "prompt": "you need to handle 确认唛头 clearly and professionally"
+    },
+    {
+      "text": "Could you please confirm if you prefer courier, air freight, or sea freight?",
+      "basic": "How ship?",
+      "use": "Use this expression when you need to communicate about 询问物流方式.",
+      "example": "Which shipping method do you prefer?",
+      "prompt": "you need to handle 询问物流方式 clearly and professionally"
+    },
+    {
+      "text": "Please send us your delivery address so we can check the courier cost for you.",
+      "basic": "Send address.",
+      "use": "Use this expression when you need to communicate about 确认快递地址.",
+      "example": "Please send us your delivery address.",
+      "prompt": "you need to handle 确认快递地址 clearly and professionally"
+    },
+    {
+      "text": "Air freight is faster than sea freight, but the shipping cost will be higher.",
+      "basic": "Air is fast.",
+      "use": "Use this expression when you need to communicate about 说明空运.",
+      "example": "Air freight is faster, but the cost is higher.",
+      "prompt": "you need to handle 说明空运 clearly and professionally"
+    }
+  ],
+  "dialogue": [
+    [
+      "Customer",
+      "Hi, before we confirm the order, please tell me your standard packaging."
+    ],
+    [
+      "Sales",
+      "Sure. Our standard packaging is one piece in one inner box and 50 pieces in one carton."
+    ],
+    [
+      "Customer",
+      "Can we use our own color box?"
+    ],
+    [
+      "Sales",
+      "Yes, customized packaging is possible, but it may affect the price and lead time."
+    ],
+    [
+      "Customer",
+      "What file do you need for the color box?"
+    ],
+    [
+      "Sales",
+      "Please send us the artwork file in AI or PDF format if possible."
+    ],
+    [
+      "Customer",
+      "Hi, can you help us check the shipping cost?"
+    ],
+    [
+      "Sales",
+      "Sure. Could you please confirm the shipping method you prefer?"
+    ],
+    [
+      "Customer",
+      "What options do we have?"
+    ],
+    [
+      "Sales",
+      "You can choose courier, air freight, or sea freight."
+    ],
+    [
+      "Customer",
+      "Which one is best for samples?"
+    ],
+    [
+      "Sales",
+      "For samples, courier is usually faster and easier."
+    ]
+  ],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Packaging, Shipping Methods, and Freight. 客户确认报价和 PI 后，开始询问包装方式、纸箱尺寸、重量、唛头和标签要求。 Then, 客户已经确认包装和订单细节，现在询问用快递、空运还是海运，以及运费、运输时间和跟踪信息。"
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: 客户确认报价和 PI 后，开始询问包装方式、纸箱尺寸、重量、唛头和标签要求。 Then, 客户已经确认包装和订单细节，现在询问用快递、空运还是海运，以及运费、运输时间和跟踪信息。"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: Could you please confirm if you need standard packaging or customized packaging?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认包装. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: What packaging? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: What packaging do you need?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 确认包装、唛头和出货方式 and 确认物流方式和运费 is: Could you please confirm if you need standard packaging or customized packaging?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: For this item, our standard packaging is one piece in one inner box and 50 pieces in one carton."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明标准包装. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: We use normal box. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: We use standard packaging for this item."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 确认包装、唛头和出货方式 and 确认物流方式和运费 is: For this item, our standard packaging is one piece in one inner box and 50 pieces in one carton."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: Please send us your shipping mark before production so we can print it on the cartons correctly."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认唛头. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Send shipping mark. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please send us your shipping mark."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 确认包装、唛头和出货方式 and 确认物流方式和运费 is: Please send us your shipping mark before production so we can print it on the cartons correctly."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: Could you please confirm if you prefer courier, air freight, or sea freight?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 询问物流方式. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: How ship? That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Which shipping method do you prefer?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 确认包装、唛头和出货方式 and 确认物流方式和运费 is: Could you please confirm if you prefer courier, air freight, or sea freight?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: Please send us your delivery address so we can check the courier cost for you."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 确认快递地址. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Send address. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Please send us your delivery address."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 确认包装、唛头和出货方式 and 确认物流方式和运费 is: Please send us your delivery address so we can check the courier cost for you."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: Air freight is faster than sea freight, but the shipping cost will be higher."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Use this expression when you need to communicate about 说明空运. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "A shorter version is: Air is fast. That version may be understandable, but the full phrase gives more context and sounds more professional."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Air freight is faster, but the cost is higher."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for 确认包装、唛头和出货方式 and 确认物流方式和运费 is: Air freight is faster than sea freight, but the shipping cost will be higher."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, before we confirm the order, please tell me your standard packaging."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. Our standard packaging is one piece in one inner box and 50 pieces in one carton."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Can we use our own color box?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Yes, customized packaging is possible, but it may affect the price and lead time."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "What file do you need for the color box?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Please send us the artwork file in AI or PDF format if possible."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Hi, can you help us check the shipping cost?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Sure. Could you please confirm the shipping method you prefer?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "What options do we have?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "You can choose courier, air freight, or sea freight."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Which one is best for samples?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "For samples, courier is usually faster and easier."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: Could you please confirm if you need standard packaging or customized packaging? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: For this item, our standard packaging is one piece in one inner box and 50 pieces in one carton. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: Please send us your shipping mark before production so we can print it on the cartons correctly. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: Could you please confirm if you prefer courier, air freight, or sea freight? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: Please send us your delivery address so we can check the courier cost for you. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: Air freight is faster than sea freight, but the shipping cost will be higher. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could you please confirm if you need standard packaging or customized packaging?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could you please confirm if you need standard packaging or customized packaging?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: For this item, our standard packaging is one piece in one inner box and 50 pieces in one carton."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: For this item, our standard packaging is one piece in one inner box and 50 pieces in one carton."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Please send us your shipping mark before production so we can print it on the cartons correctly."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Please send us your shipping mark before production so we can print it on the cartons correctly."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Could you please confirm if you prefer courier, air freight, or sea freight?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Could you please confirm if you prefer courier, air freight, or sea freight?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Please send us your delivery address so we can check the courier cost for you."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Please send us your delivery address so we can check the courier cost for you."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Air freight is faster than sea freight, but the shipping cost will be higher."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Air freight is faster than sea freight, but the shipping cost will be higher."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you need to handle 确认包装 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you please confirm if you need standard packaging or customized packaging?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you need to handle 说明标准包装 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: For this item, our standard packaging is one piece in one inner box and 50 pieces in one carton."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you need to handle 确认唛头 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please send us your shipping mark before production so we can print it on the cartons correctly."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you need to handle 询问物流方式 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could you please confirm if you prefer courier, air freight, or sea freight?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you need to handle 确认快递地址 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Please send us your delivery address so we can check the courier cost for you."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you need to handle 说明空运 clearly and professionally"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Air freight is faster than sea freight, but the shipping cost will be higher."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for 确认包装、唛头和出货方式 and 确认物流方式和运费."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: Could you please confirm if you need standard packaging or customized packaging? Next: For this item, our standard packaging is one piece in one inner box and 50 pieces in one carton. Next: Please send us your shipping mark before production so we can print it on the cartons correctly. Next: Could you please confirm if you prefer courier, air freight, or sea freight? Next: Please send us your delivery address so we can check the courier cost for you. Next: Air freight is faster than sea freight, but the shipping cost will be higher."
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 2098,
+  "estimatedMinutes": 15,
+  "audioUrl": "/audio/podcasts/sales-03-packaging-shipping.mp3"
+}

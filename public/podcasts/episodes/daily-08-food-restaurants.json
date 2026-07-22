@@ -1,0 +1,513 @@
+{
+  "id": "daily-08-food-restaurants",
+  "title": "Restaurants, Coffee, and Food Preferences",
+  "situation": "You order food, ask about ingredients, handle dietary needs, and make polite requests in a restaurant.",
+  "phrases": [
+    {
+      "text": "Could we have a table for two?",
+      "use": "Ask for a table when you arrive.",
+      "example": "Could we have a table for two by the window?",
+      "prompt": "you want to ask for a table when you arrive"
+    },
+    {
+      "text": "What would you recommend?",
+      "use": "Ask the server for a suggestion.",
+      "example": "What would you recommend for someone who likes spicy food?",
+      "prompt": "you want to ask the server for a suggestion"
+    },
+    {
+      "text": "Does this contain any nuts?",
+      "use": "Check an ingredient because of a preference or allergy.",
+      "example": "Does this dessert contain any nuts?",
+      "prompt": "you want to check an ingredient because of a preference or allergy"
+    },
+    {
+      "text": "Could I have this without onions?",
+      "use": "Request a simple change to a dish.",
+      "example": "Could I have this without onions, please?",
+      "prompt": "you want to request a simple change to a dish"
+    },
+    {
+      "text": "We are still deciding.",
+      "use": "Ask for more time before ordering.",
+      "example": "We are still deciding. Could you give us another minute?",
+      "prompt": "you want to ask for more time before ordering"
+    },
+    {
+      "text": "Could we have the bill, please?",
+      "use": "Ask to pay at the end of the meal.",
+      "example": "When you have a moment, could we have the bill, please?",
+      "prompt": "you want to ask to pay at the end of the meal"
+    }
+  ],
+  "dialogue": [
+    [
+      "Guest",
+      "Good evening. Could we have a table for two?"
+    ],
+    [
+      "Host",
+      "Certainly. Would you prefer inside or outside?"
+    ],
+    [
+      "Guest",
+      "Inside, please."
+    ],
+    [
+      "Host",
+      "Here are the menus. Can I get you something to drink?"
+    ],
+    [
+      "Guest",
+      "Two sparkling waters, please. We are still deciding on the food."
+    ],
+    [
+      "Host",
+      "Take your time."
+    ],
+    [
+      "Guest",
+      "What would you recommend?"
+    ],
+    [
+      "Host",
+      "The grilled fish is very popular today."
+    ],
+    [
+      "Guest",
+      "Does the sauce contain any nuts?"
+    ],
+    [
+      "Host",
+      "No, it does not."
+    ],
+    [
+      "Guest",
+      "Great. Could I have it without onions?"
+    ],
+    [
+      "Host",
+      "Of course. I will note that for the kitchen."
+    ]
+  ],
+  "number": 23,
+  "category": "daily",
+  "categoryLabel": "Daily communication",
+  "shortContext": "restaurants, coffee, and food preferences",
+  "sourceDays": [],
+  "transcript": [
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Welcome to Sales English in Real Life. I am Mia, your English coach."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "And I am Daniel. In every episode, we turn common situations into English you can actually use."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "Today our topic is Restaurants, Coffee, and Food Preferences. You order food, ask about ingredients, handle dietary needs, and make polite requests in a restaurant."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "Stay with us until the end. We will learn six high-frequency expressions, hear a realistic conversation, slow down the most useful lines, and finish with a short speaking test."
+    },
+    {
+      "speaker": 0,
+      "section": "intro",
+      "text": "This episode is designed for active listening. The first time, focus on meaning. The second time, pause after each model sentence and repeat it aloud. Clear communication matters more than a perfect accent."
+    },
+    {
+      "speaker": 1,
+      "section": "intro",
+      "text": "All right. Imagine this situation: You order food, ask about ingredients, handle dietary needs, and make polite requests in a restaurant."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 1: Could we have a table for two?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Ask for a table when you arrive. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Could we have a table for two by the window?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for restaurants, coffee, and food preferences is: Could we have a table for two?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 2: What would you recommend?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Ask the server for a suggestion. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: What would you recommend for someone who likes spicy food?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for restaurants, coffee, and food preferences is: What would you recommend?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 3: Does this contain any nuts?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Check an ingredient because of a preference or allergy. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Does this dessert contain any nuts?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for restaurants, coffee, and food preferences is: Does this contain any nuts?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 4: Could I have this without onions?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Request a simple change to a dish. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: Could I have this without onions, please?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for restaurants, coffee, and food preferences is: Could I have this without onions?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 5: We are still deciding."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Ask for more time before ordering. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: We are still deciding. Could you give us another minute?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for restaurants, coffee, and food preferences is: We are still deciding."
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Phrase 6: Could we have the bill, please?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Ask to pay at the end of the meal. In this situation, the goal is to sound clear, calm, and easy to work with. Do not rush through the important words. Give the listener enough time to understand your request or update."
+    },
+    {
+      "speaker": 1,
+      "section": "phrases",
+      "text": "Here is an example: When you have a moment, could we have the bill, please?"
+    },
+    {
+      "speaker": 0,
+      "section": "phrases",
+      "text": "Now make it your own. Keep the sentence pattern, but replace the detail with something from your real life. You could change the product, date, quantity, place, or next action. The useful pattern for restaurants, coffee, and food preferences is: Could we have the bill, please?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "You now know the key language. Let us hear the complete conversation at a natural, comfortable speed."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Listen for the six phrases. Notice how each person gives enough information for the other person to respond."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Good evening. Could we have a table for two?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Certainly. Would you prefer inside or outside?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Inside, please."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Here are the menus. Can I get you something to drink?"
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Two sparkling waters, please. We are still deciding on the food."
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Take your time."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "What would you recommend?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "The grilled fish is very popular today."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Does the sauce contain any nuts?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "No, it does not."
+    },
+    {
+      "speaker": 0,
+      "section": "dialogue",
+      "text": "Great. Could I have it without onions?"
+    },
+    {
+      "speaker": 1,
+      "section": "dialogue",
+      "text": "Of course. I will note that for the kitchen."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Let us break down what made that conversation effective."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "First, the speakers did not rely on one-word answers. They confirmed the important detail, explained the next action, and made it easy for the other person to continue."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 1: Could we have a table for two? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 2: What would you recommend? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 3: Does this contain any nuts? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 4: Could I have this without onions? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "breakdown",
+      "text": "Useful pattern 5: We are still deciding. The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 1,
+      "section": "breakdown",
+      "text": "Useful pattern 6: Could we have the bill, please? The key information in this sentence can change, but the structure stays useful. Try it once with the example detail, and once with a detail from your own work or daily routine."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Now it is time for shadowing. You will hear each phrase twice. Repeat immediately after the speaker. Keep a steady rhythm and finish the whole sentence."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Could we have a table for two?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Could we have a table for two?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: What would you recommend?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: What would you recommend?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: Does this contain any nuts?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: Does this contain any nuts?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Could I have this without onions?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Could I have this without onions?"
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "Repeat: We are still deciding."
+    },
+    {
+      "speaker": 0,
+      "section": "shadowing",
+      "text": "One more time: We are still deciding."
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "Repeat: Could we have the bill, please?"
+    },
+    {
+      "speaker": 1,
+      "section": "shadowing",
+      "text": "One more time: Could we have the bill, please?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Let us finish with a quick speaking test. Answer before Mia gives the model response."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 1. In this situation, what could you say: you want to ask for a table when you arrive"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could we have a table for two?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 2. In this situation, what could you say: you want to ask the server for a suggestion"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: What would you recommend?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 3. In this situation, what could you say: you want to check an ingredient because of a preference or allergy"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Does this contain any nuts?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 4. In this situation, what could you say: you want to request a simple change to a dish"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could I have this without onions?"
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 5. In this situation, what could you say: you want to ask for more time before ordering"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: We are still deciding."
+    },
+    {
+      "speaker": 1,
+      "section": "quiz",
+      "text": "Question 6. In this situation, what could you say: you want to ask to pay at the end of the meal"
+    },
+    {
+      "speaker": 0,
+      "section": "quiz",
+      "text": "Model answer: Could we have the bill, please?"
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Excellent work. Today you practiced six expressions for restaurants, coffee, and food preferences."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Here they are one last time: Could we have a table for two? Next: What would you recommend? Next: Does this contain any nuts? Next: Could I have this without onions? Next: We are still deciding. Next: Could we have the bill, please?"
+    },
+    {
+      "speaker": 0,
+      "section": "recap",
+      "text": "Choose two phrases and use them in a real message today. Then listen to this episode again without reading the transcript. Repetition turns a sentence you understand into a sentence you can use automatically."
+    },
+    {
+      "speaker": 1,
+      "section": "recap",
+      "text": "Thanks for learning with us. We will meet you in the next episode of Sales English in Real Life."
+    }
+  ],
+  "wordCount": 1566,
+  "estimatedMinutes": 11,
+  "audioUrl": "/audio/podcasts/daily-08-food-restaurants.mp3"
+}
