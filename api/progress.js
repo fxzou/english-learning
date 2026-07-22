@@ -1,4 +1,9 @@
+import { mkdir } from "node:fs/promises";
+import path from "node:path";
+
 const keyPrefix = "sales-coach:progress:";
+const defaultSqlitePath = path.join(process.cwd(), "data", "english-learning.sqlite");
+let sqliteState = null;
 
 function createEmptyProgress() {
   return { completed: {} };
@@ -57,6 +62,26 @@ async function redisCommand(command, write = false) {
   return { configured: true, result: data.result };
 }
 
+async function getSqliteDatabase() {
+  const databasePath = path.resolve(process.env.SQLITE_PATH || defaultSqlitePath);
+  if (sqliteState?.path === databasePath) return sqliteState.database;
+
+  await mkdir(path.dirname(databasePath), { recursive: true });
+  const { DatabaseSync } = await import("node:sqlite");
+  const database = new DatabaseSync(databasePath);
+  database.exec(`
+    PRAGMA journal_mode = WAL;
+    PRAGMA busy_timeout = 5000;
+    CREATE TABLE IF NOT EXISTS user_progress (
+      user_id TEXT PRIMARY KEY,
+      progress_json TEXT NOT NULL,
+      updated_at TEXT NOT NULL
+    ) STRICT;
+  `);
+  sqliteState = { path: databasePath, database };
+  return database;
+}
+
 function parseProgress(value) {
   if (!value) return createEmptyProgress();
   if (typeof value === "object") return value;
@@ -74,13 +99,27 @@ function progressKey(userId) {
 
 async function loadProgress(userId) {
   const { configured, result } = await redisCommand(["GET", progressKey(userId)]);
-  return { configured, progress: parseProgress(result) };
+  if (configured) return { configured: true, backend: "upstash", progress: parseProgress(result) };
+
+  const database = await getSqliteDatabase();
+  const row = database.prepare("SELECT progress_json FROM user_progress WHERE user_id = ?").get(userId);
+  return { configured: true, backend: "sqlite", progress: parseProgress(row?.progress_json) };
 }
 
 async function saveProgress(userId, progress) {
   const value = progress && typeof progress === "object" ? progress : createEmptyProgress();
   const { configured } = await redisCommand(["SET", progressKey(userId), JSON.stringify(value)], true);
-  return { configured };
+  if (configured) return { configured: true, backend: "upstash" };
+
+  const database = await getSqliteDatabase();
+  database.prepare(`
+    INSERT INTO user_progress (user_id, progress_json, updated_at)
+    VALUES (?, ?, ?)
+    ON CONFLICT(user_id) DO UPDATE SET
+      progress_json = excluded.progress_json,
+      updated_at = excluded.updated_at
+  `).run(userId, JSON.stringify(value), new Date().toISOString());
+  return { configured: true, backend: "sqlite" };
 }
 
 export default async function handler(req, res) {
@@ -93,8 +132,8 @@ export default async function handler(req, res) {
     }
 
     try {
-      const { configured, progress } = await loadProgress(userId);
-      res.status(200).json({ ok: true, stored: configured, progress });
+      const { configured, backend, progress } = await loadProgress(userId);
+      res.status(200).json({ ok: true, stored: configured, backend, progress });
     } catch (error) {
       res.status(502).json({ error: error.message });
     }
@@ -111,8 +150,8 @@ export default async function handler(req, res) {
     }
 
     try {
-      const { configured } = await saveProgress(userId, body.progress);
-      res.status(200).json({ ok: true, stored: configured });
+      const { configured, backend } = await saveProgress(userId, body.progress);
+      res.status(200).json({ ok: true, stored: configured, backend });
     } catch (error) {
       res.status(502).json({ error: error.message });
     }

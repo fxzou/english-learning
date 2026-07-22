@@ -55,6 +55,16 @@ The app can be deployed as a static frontend with Vercel serverless API routes:
 
 Import this GitHub repo in Vercel and deploy with the default settings. No build command is required.
 
+## Local production deployment
+
+The application can run without Vercel or Upstash. When `KV_REST_API_URL` is not configured, progress is stored in SQLite at `SQLITE_PATH` (default: `data/english-learning.sqlite`). The production Compose file mounts that database from the host so container rebuilds and restarts preserve progress.
+
+```bash
+docker compose -f compose.production.yaml up -d --build
+```
+
+The container listens on port `3010`. Back up the local state by copying the `data/` directory while the container is stopped, or by using SQLite's online backup tooling. If Upstash environment variables are provided, the existing remote storage path remains active instead of SQLite.
+
 The frontend includes a TTS mode toggle in the voice settings area:
 
 - Direct mode: the browser calls the TTS service directly and keeps the original segmented playback.

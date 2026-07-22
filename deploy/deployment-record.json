@@ -1,0 +1,42 @@
+{
+  "service": "english-learning",
+  "deployedAt": "2026-07-22T14:30:33+08:00",
+  "hostname": "english.juhong-hardware.com",
+  "productionHost": "192.168.0.10",
+  "localPort": 3010,
+  "tunnelPort": 13010,
+  "releasePath": "/home/fxzou/english-learning-deploy/releases/20260722-1423-sqlite",
+  "currentPath": "/home/fxzou/english-learning-deploy/current",
+  "sqlitePath": "/home/fxzou/english-learning-deploy/shared/data/english-learning.sqlite",
+  "container": "juhong-english-learning",
+  "certificateExpiry": {
+    "lan": "2026-10-20T04:04:33Z",
+    "public": "2026-10-20T04:06:42Z"
+  },
+  "backups": {
+    "lanEdge": "/home/fxzou/production-backups/english-edge-before-20260722-142147.tar.gz",
+    "publicEdge": "/var/backups/proxy-manager/english-before-20260722-142119.tar.gz",
+    "internalDns": "/root/backups/english-dns-before-20260722-142119.tar.gz",
+    "migrationConfig": "/home/fxzou/backups/english-learning-deploy/20260722-142119"
+  },
+  "verification": {
+    "sqlitePersistsAcrossRestart": true,
+    "containerHealthy": true,
+    "lanHomeStatus": 200,
+    "lanPodcastsStatus": 200,
+    "lanAudioRangeStatus": 206,
+    "publicHomeStatus": 200,
+    "publicPodcastsStatus": 200,
+    "publicAudioRangeStatus": 206,
+    "httpRedirectStatus": 308,
+    "unknownHostnameStatus": 404,
+    "existingMoldsStatus": 307,
+    "internalDnsAddress": "192.168.0.10"
+  },
+  "rollback": {
+    "application": "Stop juhong-english-learning and repoint current to the previous release if one exists.",
+    "lanEdge": "Restore the LAN edge archive, then recreate FRPC and reload Caddy.",
+    "publicEdge": "Restore the public edge archive with the proxy restore script.",
+    "internalDns": "Restore the archived UCI config files and restart dnsmasq and PassWall2."
+  }
+}
