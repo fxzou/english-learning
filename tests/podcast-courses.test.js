@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { access, readFile, stat } from "node:fs/promises";
 import path from "node:path";
+import { selectPodcastVoices } from "../scripts/generate-fish-podcasts.mjs";
 
 const projectDir = process.cwd();
 
@@ -26,4 +27,18 @@ test("every podcast has a transcript and validated audio longer than five minute
     assert.ok(audioStats.size > 0, `${episode.id} audio is empty`);
     assert.ok(manifest.episodes[episode.id].durationSeconds >= 300, `${episode.id} is shorter than five minutes`);
   }
+});
+
+test("podcast voice selection always maps female coach and male partner pools", () => {
+  const voicePools = {
+    female: ["female-a", "female-b", "female-c"],
+    male: ["male-a", "male-b", "male-c"],
+  };
+  const selections = Array.from({ length: 9 }, (_, attempt) => (
+    selectPodcastVoices("sales-01-inquiry-details", voicePools, attempt)
+  ));
+
+  assert.ok(selections.every(({ Coach }) => voicePools.female.includes(Coach)));
+  assert.ok(selections.every(({ Partner }) => voicePools.male.includes(Partner)));
+  assert.equal(new Set(selections.map(({ Coach, Partner }) => `${Coach}:${Partner}`)).size, 9);
 });

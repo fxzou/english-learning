@@ -2,18 +2,22 @@
   "version": 1,
   "model": "s2.1-pro-free",
   "minimumDurationSeconds": 300,
-  "generatedAt": "2026-07-22T01:06:06.324Z",
+  "generatedAt": "2026-07-28T03:48:40.064Z",
   "episodes": {
     "daily-01-greetings-small-talk": {
       "title": "Greetings and Small Talk That Feel Natural",
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-01-greetings-small-talk.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-01-greetings-small-talk.json",
-      "durationSeconds": 770.1,
+      "durationSeconds": 591.6,
       "wordCount": 1694,
       "voices": {
-        "Coach": "d13f84b987ad4f22b56d2b47f4eb838e",
-        "Partner": "d8a1340984ee4b63ad1ffae27a6a4339"
+        "Coach": "e3cd384158934cc9a01029cd7d278634",
+        "Partner": "536d3a5e000945adb7038665781a4aca"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-01-inquiry-details": {
@@ -21,11 +25,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-01-inquiry-details.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-01-inquiry-details.json",
-      "durationSeconds": 868.4,
+      "durationSeconds": 784.3,
       "wordCount": 1888,
       "voices": {
-        "Coach": "dfa5b230c8054f429e434f4a6e9bbdec",
-        "Partner": "90e65eaaf50e4470b8e6d43ee6afd7d5"
+        "Coach": "e3cd384158934cc9a01029cd7d278634",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-02-moq-samples-quote": {
@@ -33,11 +41,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-02-moq-samples-quote.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-02-moq-samples-quote.json",
-      "durationSeconds": 891.2,
+      "durationSeconds": 991,
       "wordCount": 2182,
       "voices": {
-        "Coach": "5b67899dc9a34685ae09c94c890a606f",
-        "Partner": "0a690dbeb3984a9f88cd39353880775f"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-04-progress-stock": {
@@ -45,11 +57,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-04-progress-stock.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-04-progress-stock.json",
-      "durationSeconds": 822.5,
+      "durationSeconds": 956.8,
       "wordCount": 2146,
       "voices": {
-        "Coach": "d8a1340984ee4b63ad1ffae27a6a4339",
-        "Partner": "dfa5b230c8054f429e434f4a6e9bbdec"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-03-packaging-shipping": {
@@ -57,11 +73,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-03-packaging-shipping.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-03-packaging-shipping.json",
-      "durationSeconds": 1111.5,
+      "durationSeconds": 922.6,
       "wordCount": 2098,
       "voices": {
-        "Coach": "d13f84b987ad4f22b56d2b47f4eb838e",
-        "Partner": "0a690dbeb3984a9f88cd39353880775f"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "bf322df2096a46f18c579d0baa36f41d"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-05-order-changes-quality": {
@@ -69,11 +89,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-05-order-changes-quality.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-05-order-changes-quality.json",
-      "durationSeconds": 1172.5,
+      "durationSeconds": 890.4,
       "wordCount": 2169,
       "voices": {
-        "Coach": "d13f84b987ad4f22b56d2b47f4eb838e",
-        "Partner": "5b67899dc9a34685ae09c94c890a606f"
+        "Coach": "933563129e564b19a115bedd57b7406a",
+        "Partner": "536d3a5e000945adb7038665781a4aca"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-06-price-tooling": {
@@ -81,11 +105,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-06-price-tooling.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-06-price-tooling.json",
-      "durationSeconds": 913.8,
+      "durationSeconds": 993.3,
       "wordCount": 2144,
       "voices": {
-        "Coach": "2a1036d645634680b3cc69aeeb60375b",
-        "Partner": "5b67899dc9a34685ae09c94c890a606f"
+        "Coach": "933563129e564b19a115bedd57b7406a",
+        "Partner": "bf322df2096a46f18c579d0baa36f41d"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-07-samples-finishes": {
@@ -93,11 +121,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-07-samples-finishes.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-07-samples-finishes.json",
-      "durationSeconds": 876.6,
+      "durationSeconds": 950,
       "wordCount": 2151,
       "voices": {
-        "Coach": "d8a1340984ee4b63ad1ffae27a6a4339",
-        "Partner": "802e3bc2b27e49c2995d23ef70e6ac89"
+        "Coach": "e3cd384158934cc9a01029cd7d278634",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-08-trial-orders-confirmation": {
@@ -105,11 +137,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-08-trial-orders-confirmation.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-08-trial-orders-confirmation.json",
-      "durationSeconds": 926.7,
+      "durationSeconds": 996.3,
       "wordCount": 2258,
       "voices": {
-        "Coach": "5b67899dc9a34685ae09c94c890a606f",
-        "Partner": "d8a1340984ee4b63ad1ffae27a6a4339"
+        "Coach": "e3cd384158934cc9a01029cd7d278634",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-09-urgent-orders-delays": {
@@ -117,11 +153,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-09-urgent-orders-delays.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-09-urgent-orders-delays.json",
-      "durationSeconds": 877.9,
+      "durationSeconds": 1009.2,
       "wordCount": 2251,
       "voices": {
-        "Coach": "0a690dbeb3984a9f88cd39353880775f",
-        "Partner": "dfa5b230c8054f429e434f4a6e9bbdec"
+        "Coach": "933563129e564b19a115bedd57b7406a",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-10-rework-inspection": {
@@ -129,11 +169,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-10-rework-inspection.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-10-rework-inspection.json",
-      "durationSeconds": 850,
+      "durationSeconds": 966.5,
       "wordCount": 2159,
       "voices": {
-        "Coach": "52e0660e03fe4f9a8d2336f67cab5440",
-        "Partner": "802e3bc2b27e49c2995d23ef70e6ac89"
+        "Coach": "e3cd384158934cc9a01029cd7d278634",
+        "Partner": "bf322df2096a46f18c579d0baa36f41d"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-12-documents-refunds": {
@@ -141,11 +185,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-12-documents-refunds.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-12-documents-refunds.json",
-      "durationSeconds": 981.8,
+      "durationSeconds": 1073.4,
       "wordCount": 2334,
       "voices": {
-        "Coach": "d8a1340984ee4b63ad1ffae27a6a4339",
-        "Partner": "d13f84b987ad4f22b56d2b47f4eb838e"
+        "Coach": "933563129e564b19a115bedd57b7406a",
+        "Partner": "bf322df2096a46f18c579d0baa36f41d"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-11-payment-balance": {
@@ -153,11 +201,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-11-payment-balance.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-11-payment-balance.json",
-      "durationSeconds": 1145.3,
+      "durationSeconds": 1054.4,
       "wordCount": 2295,
       "voices": {
-        "Coach": "d13f84b987ad4f22b56d2b47f4eb838e",
-        "Partner": "0a690dbeb3984a9f88cd39353880775f"
+        "Coach": "933563129e564b19a115bedd57b7406a",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-13-forwarders-delays": {
@@ -165,11 +217,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-13-forwarders-delays.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-13-forwarders-delays.json",
-      "durationSeconds": 898.1,
+      "durationSeconds": 971.5,
       "wordCount": 2244,
       "voices": {
-        "Coach": "52e0660e03fe4f9a8d2336f67cab5440",
-        "Partner": "d8a1340984ee4b63ad1ffae27a6a4339"
+        "Coach": "e3cd384158934cc9a01029cd7d278634",
+        "Partner": "bf322df2096a46f18c579d0baa36f41d"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-14-after-sales-negotiation": {
@@ -177,11 +233,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-14-after-sales-negotiation.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-14-after-sales-negotiation.json",
-      "durationSeconds": 1118.1,
+      "durationSeconds": 1102.1,
       "wordCount": 2393,
       "voices": {
-        "Coach": "5b67899dc9a34685ae09c94c890a606f",
-        "Partner": "8d2c17a9b26d4d83888ea67a1ee565b2"
+        "Coach": "933563129e564b19a115bedd57b7406a",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "daily-02-schedules-appointments": {
@@ -189,11 +249,15 @@
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-02-schedules-appointments.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-02-schedules-appointments.json",
-      "durationSeconds": 775,
+      "durationSeconds": 655.5,
       "wordCount": 1677,
       "voices": {
-        "Coach": "2a1036d645634680b3cc69aeeb60375b",
-        "Partner": "d13f84b987ad4f22b56d2b47f4eb838e"
+        "Coach": "e3cd384158934cc9a01029cd7d278634",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "sales-15-follow-up-full-order": {
@@ -201,11 +265,15 @@
       "category": "sales",
       "audioUrl": "/audio/podcasts/sales-15-follow-up-full-order.mp3",
       "transcriptUrl": "/podcasts/episodes/sales-15-follow-up-full-order.json",
-      "durationSeconds": 1304.4,
+      "durationSeconds": 1198.9,
       "wordCount": 2417,
       "voices": {
-        "Coach": "2a1036d645634680b3cc69aeeb60375b",
-        "Partner": "90e65eaaf50e4470b8e6d43ee6afd7d5"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "f8dfe9c83081432386f143e2fe9767ef"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "daily-03-clarification-understanding": {
@@ -213,11 +281,15 @@
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-03-clarification-understanding.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-03-clarification-understanding.json",
-      "durationSeconds": 591.2,
+      "durationSeconds": 596,
       "wordCount": 1597,
       "voices": {
-        "Coach": "90e65eaaf50e4470b8e6d43ee6afd7d5",
-        "Partner": "dfa5b230c8054f429e434f4a6e9bbdec"
+        "Coach": "933563129e564b19a115bedd57b7406a",
+        "Partner": "536d3a5e000945adb7038665781a4aca"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "daily-04-calls-video-meetings": {
@@ -225,11 +297,15 @@
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-04-calls-video-meetings.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-04-calls-video-meetings.json",
-      "durationSeconds": 555.4,
+      "durationSeconds": 604.4,
       "wordCount": 1627,
       "voices": {
-        "Coach": "90e65eaaf50e4470b8e6d43ee6afd7d5",
-        "Partner": "52e0660e03fe4f9a8d2336f67cab5440"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "536d3a5e000945adb7038665781a4aca"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "daily-05-requests-help": {
@@ -237,11 +313,15 @@
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-05-requests-help.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-05-requests-help.json",
-      "durationSeconds": 559.9,
+      "durationSeconds": 635.6,
       "wordCount": 1647,
       "voices": {
-        "Coach": "802e3bc2b27e49c2995d23ef70e6ac89",
-        "Partner": "d8a1340984ee4b63ad1ffae27a6a4339"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "bf322df2096a46f18c579d0baa36f41d"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "daily-06-polite-disagreement": {
@@ -249,11 +329,15 @@
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-06-polite-disagreement.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-06-polite-disagreement.json",
-      "durationSeconds": 706.7,
+      "durationSeconds": 592.6,
       "wordCount": 1605,
       "voices": {
-        "Coach": "d13f84b987ad4f22b56d2b47f4eb838e",
-        "Partner": "802e3bc2b27e49c2995d23ef70e6ac89"
+        "Coach": "933563129e564b19a115bedd57b7406a",
+        "Partner": "536d3a5e000945adb7038665781a4aca"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "daily-07-travel-transport": {
@@ -261,11 +345,15 @@
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-07-travel-transport.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-07-travel-transport.json",
-      "durationSeconds": 572.7,
+      "durationSeconds": 621.5,
       "wordCount": 1687,
       "voices": {
-        "Coach": "5b67899dc9a34685ae09c94c890a606f",
-        "Partner": "52e0660e03fe4f9a8d2336f67cab5440"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "536d3a5e000945adb7038665781a4aca"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "daily-08-food-restaurants": {
@@ -273,11 +361,15 @@
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-08-food-restaurants.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-08-food-restaurants.json",
-      "durationSeconds": 626,
+      "durationSeconds": 622.3,
       "wordCount": 1566,
       "voices": {
-        "Coach": "52e0660e03fe4f9a8d2336f67cab5440",
-        "Partner": "d13f84b987ad4f22b56d2b47f4eb838e"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "bf322df2096a46f18c579d0baa36f41d"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     },
     "daily-09-shopping-directions": {
@@ -285,11 +377,15 @@
       "category": "daily",
       "audioUrl": "/audio/podcasts/daily-09-shopping-directions.mp3",
       "transcriptUrl": "/podcasts/episodes/daily-09-shopping-directions.json",
-      "durationSeconds": 669.2,
+      "durationSeconds": 611.1,
       "wordCount": 1624,
       "voices": {
-        "Coach": "dfa5b230c8054f429e434f4a6e9bbdec",
-        "Partner": "90e65eaaf50e4470b8e6d43ee6afd7d5"
+        "Coach": "c2623f0c075b4492ac367989aee1576f",
+        "Partner": "536d3a5e000945adb7038665781a4aca"
+      },
+      "voiceGenders": {
+        "Coach": "female",
+        "Partner": "male"
       }
     }
   }

@@ -1,23 +1,32 @@
 #!/usr/bin/env node
 
 import { execFile } from "node:child_process";
+import { createHash } from "node:crypto";
 import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
 import { fileURLToPath } from "node:url";
 import { buildPodcastCourses } from "./build-podcast-courses.mjs";
-import { selectChapterVoices } from "./generate-fish-dialogues.mjs";
 
 const execFileAsync = promisify(execFile);
 const projectDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outputDir = path.join(projectDir, "public", "audio", "podcasts");
 const manifestPath = path.join(projectDir, "public", "audio", "podcasts-manifest.json");
-const dialogueManifestPath = path.join(projectDir, "public", "audio", "dialogues-manifest.json");
 const apiUrl = process.env.FISH_API_URL || "https://api.fish.audio/v1/tts";
 const model = process.env.FISH_MODEL || "s2.1-pro-free";
 const voiceSeed = process.env.FISH_PODCAST_VOICE_SEED || "sales-english-podcasts";
 const concurrency = Math.max(1, Number(process.env.FISH_PODCAST_CONCURRENCY || 2));
 const minimumDurationSeconds = 300;
+const defaultFemaleVoiceIds = [
+  "c2623f0c075b4492ac367989aee1576f",
+  "e3cd384158934cc9a01029cd7d278634",
+  "933563129e564b19a115bedd57b7406a",
+];
+const defaultMaleVoiceIds = [
+  "bf322df2096a46f18c579d0baa36f41d",
+  "536d3a5e000945adb7038665781a4aca",
+  "f8dfe9c83081432386f143e2fe9767ef",
+];
 let manifestWritePromise = Promise.resolve();
 
 function parseArgs(argv) {
@@ -41,19 +50,32 @@ async function readJson(filePath, fallback) {
   }
 }
 
-async function getVoiceIds() {
-  const configured = (process.env.FISH_VOICE_IDS || "").split(",").map((id) => id.trim()).filter(Boolean);
-  if (configured.length >= 2) return configured;
-  const dialogueManifest = await readJson(dialogueManifestPath, { chapters: {} });
-  const ids = Object.values(dialogueManifest.chapters || {}).flatMap((chapter) => [
-    chapter.voices?.Customer,
-    chapter.voices?.Sales,
-  ]).filter(Boolean);
-  const uniqueIds = [...new Set(ids)];
-  if (uniqueIds.length < 2) {
-    throw new Error("At least two Fish voice IDs are required. Set FISH_VOICE_IDS or generate dialogue audio first.");
+function parseVoicePool(value, fallback) {
+  const configured = String(value || "").split(",").map((id) => id.trim()).filter(Boolean);
+  return [...new Set(configured.length > 0 ? configured : fallback)];
+}
+
+function getVoicePools() {
+  const female = parseVoicePool(process.env.FISH_PODCAST_FEMALE_VOICE_IDS, defaultFemaleVoiceIds);
+  const male = parseVoicePool(process.env.FISH_PODCAST_MALE_VOICE_IDS, defaultMaleVoiceIds);
+  if (female.length === 0 || male.length === 0) {
+    throw new Error("Podcast generation requires at least one female voice and one male voice.");
   }
-  return uniqueIds;
+  return { female, male };
+}
+
+function stableIndex(value, length) {
+  const digest = createHash("sha256").update(value).digest();
+  return digest.readUInt32BE(0) % length;
+}
+
+export function selectPodcastVoices(episodeId, voicePools, attempt = 0) {
+  const femaleStart = stableIndex(`${voiceSeed}:${episodeId}:female`, voicePools.female.length);
+  const maleStart = stableIndex(`${voiceSeed}:${episodeId}:male`, voicePools.male.length);
+  return {
+    Coach: voicePools.female[(femaleStart + attempt) % voicePools.female.length],
+    Partner: voicePools.male[(maleStart + Math.floor(attempt / voicePools.female.length)) % voicePools.male.length],
+  };
 }
 
 function buildTtsText(transcript) {
@@ -74,9 +96,12 @@ async function requestAudio(text, voices) {
       format: "mp3",
       mp3_bitrate: 128,
       latency: "normal",
+      temperature: 0.5,
+      top_p: 0.65,
+      repetition_penalty: 1.1,
       chunk_length: 250,
       min_chunk_length: 40,
-      prosody: { speed: 0.98, normalize_loudness: true },
+      prosody: { speed: 0.95, normalize_loudness: true },
       condition_on_previous_chunks: true,
     }),
   });
@@ -118,7 +143,7 @@ async function writeManifest(manifest) {
   return manifestWritePromise;
 }
 
-async function generateEpisode(episode, voiceIds, manifest, force) {
+async function generateEpisode(episode, voicePools, manifest, force) {
   const filePath = path.join(outputDir, `${episode.id}.mp3`);
   if (!force) {
     const duration = await getDuration(filePath).catch(() => 0);
@@ -128,15 +153,10 @@ async function generateEpisode(episode, voiceIds, manifest, force) {
     }
   }
 
-  const existingVoices = manifest.episodes[episode.id]?.voices;
-  const maxVoiceAttempts = Math.min(8, voiceIds.length);
+  const existingVoices = force ? null : manifest.episodes[episode.id]?.voices;
+  const maxVoiceAttempts = voicePools.female.length * voicePools.male.length;
   for (let attempt = 0; attempt < maxVoiceAttempts; attempt += 1) {
-    const pair = existingVoices || selectChapterVoices(
-      episode.id,
-      voiceIds,
-      attempt === 0 ? voiceSeed : `${voiceSeed}:retry-${attempt}`
-    );
-    const voices = { Coach: pair.Customer, Partner: pair.Sales };
+    const voices = existingVoices || selectPodcastVoices(episode.id, voicePools, attempt);
     const temporaryPath = `${filePath}.tmp-${process.pid}`;
     try {
       await writeFile(temporaryPath, await requestAudio(buildTtsText(episode.transcript), voices));
@@ -153,6 +173,7 @@ async function generateEpisode(episode, voiceIds, manifest, force) {
         durationSeconds: Math.round(duration * 10) / 10,
         wordCount: episode.wordCount,
         voices,
+        voiceGenders: { Coach: "female", Partner: "male" },
       };
       await writeManifest(manifest);
       console.log(`generated ${episode.id} (${Math.round(duration)}s)`);
@@ -186,7 +207,7 @@ async function runQueue(items, worker) {
 
 export async function generatePodcasts({ episode: episodeId = null, force = false } = {}) {
   if (!process.env.FISH_API_KEY) throw new Error("FISH_API_KEY is required.");
-  const [{ episodes }, voiceIds] = await Promise.all([buildPodcastCourses(), getVoiceIds()]);
+  const [{ episodes }, voicePools] = await Promise.all([buildPodcastCourses(), getVoicePools()]);
   const selectedEpisodes = episodeId ? episodes.filter((episode) => episode.id === episodeId) : episodes;
   if (selectedEpisodes.length === 0) throw new Error(`Podcast episode not found: ${episodeId}`);
   await mkdir(outputDir, { recursive: true });
@@ -197,7 +218,7 @@ export async function generatePodcasts({ episode: episodeId = null, force = fals
     generatedAt: null,
     episodes: {},
   });
-  await runQueue(selectedEpisodes, (episode) => generateEpisode(episode, voiceIds, manifest, force));
+  await runQueue(selectedEpisodes, (episode) => generateEpisode(episode, voicePools, manifest, force));
   return manifest;
 }
 

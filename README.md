@@ -102,7 +102,7 @@ Generate missing podcast audio with Fish Audio:
 FISH_API_KEY=... npm run audio:podcasts
 ```
 
-Use `--episode sales-01-inquiry-details` to generate one episode or `--force` to replace existing audio. The generator reuses the known-good voice IDs from `dialogues-manifest.json`, assigns a stable voice pair per episode, writes progress after every completed episode, and rejects generated files shorter than five minutes. `ffprobe` is required for duration validation.
+Use `--episode sales-01-inquiry-details` to generate one episode or `--force` to replace existing audio. The generator assigns each episode a stable female Coach voice and male Partner voice, writes progress after every completed episode, and rejects generated files shorter than five minutes. Override the built-in gender pools with comma-separated `FISH_PODCAST_FEMALE_VOICE_IDS` and `FISH_PODCAST_MALE_VOICE_IDS`. `ffprobe` is required for duration validation.
 
 ## Privacy
 
