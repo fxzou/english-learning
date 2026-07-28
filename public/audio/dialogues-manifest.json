@@ -1,7 +1,7 @@
 {
   "version": 1,
   "model": "s2.1-pro-free",
-  "generatedAt": "2026-07-18T08:45:22.274Z",
+  "generatedAt": "2026-07-28T07:21:14.605Z",
   "chapters": {
     "10": {
       "voices": {
@@ -35,7 +35,15 @@
           "title": "长对话实战：客户投诉质量问题并要求解决方案",
           "url": "/audio/dialogues/day-10/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "11": {
       "voices": {
@@ -69,7 +77,15 @@
           "title": "长对话实战：解释涨价、询问目标价并争取订单",
           "url": "/audio/dialogues/day-11/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "12": {
       "voices": {
@@ -103,7 +119,15 @@
           "title": "长对话实战：从模具费到开模、样品和模具归属",
           "url": "/audio/dialogues/day-12/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "f8dfe9c83081432386f143e2fe9767ef",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "13": {
       "voices": {
@@ -137,7 +161,15 @@
           "title": "长对话实战：从样品反馈到修改和大货批准",
           "url": "/audio/dialogues/day-13/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "14": {
       "voices": {
@@ -171,7 +203,15 @@
           "title": "长对话实战：确认表面处理、Logo 工艺和品牌色",
           "url": "/audio/dialogues/day-14/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "15": {
       "voices": {
@@ -205,7 +245,15 @@
           "title": "长对话实战：客户要求低数量试单并争取更低价格",
           "url": "/audio/dialogues/day-15/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "16": {
       "voices": {
@@ -239,7 +287,15 @@
           "title": "长对话实战：开产前逐项确认订单细节",
           "url": "/audio/dialogues/day-16/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "f8dfe9c83081432386f143e2fe9767ef",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "17": {
       "voices": {
@@ -273,7 +329,15 @@
           "title": "长对话实战：客户催单、要求提前并追问最快排期",
           "url": "/audio/dialogues/day-17/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "18": {
       "voices": {
@@ -307,7 +371,15 @@
           "title": "长对话实战：解释延误原因、影响和补救计划",
           "url": "/audio/dialogues/day-18/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "19": {
       "voices": {
@@ -341,7 +413,15 @@
           "title": "长对话实战：发现不合格品后的返工、筛选和复检沟通",
           "url": "/audio/dialogues/day-19/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "f8dfe9c83081432386f143e2fe9767ef",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "20": {
       "voices": {
@@ -375,7 +455,15 @@
           "title": "长对话实战：出货前照片、验货报告和客户放行",
           "url": "/audio/dialogues/day-20/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "f8dfe9c83081432386f143e2fe9767ef",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "21": {
       "voices": {
@@ -409,7 +497,15 @@
           "title": "长对话实战：客户付款后核对凭证、到账和手续费",
           "url": "/audio/dialogues/day-21/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "f8dfe9c83081432386f143e2fe9767ef",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "22": {
       "voices": {
@@ -443,7 +539,15 @@
           "title": "长对话实战：货物已好，客户拖尾款并要求先发货",
           "url": "/audio/dialogues/day-22/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "23": {
       "voices": {
@@ -477,7 +581,15 @@
           "title": "长对话实战：货代要求清关文件并修改单据",
           "url": "/audio/dialogues/day-23/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "24": {
       "voices": {
@@ -511,7 +623,15 @@
           "title": "长对话实战：付款前核对、错付和退款处理",
           "url": "/audio/dialogues/day-24/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "25": {
       "voices": {
@@ -545,7 +665,15 @@
           "title": "长对话实战：协调货代提货、送仓和截仓时间",
           "url": "/audio/dialogues/day-25/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "26": {
       "voices": {
@@ -579,7 +707,15 @@
           "title": "长对话实战：物流延误、清关卡住和跟踪更新",
           "url": "/audio/dialogues/day-26/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "f8dfe9c83081432386f143e2fe9767ef",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "27": {
       "voices": {
@@ -613,7 +749,15 @@
           "title": "长对话实战：到货后破损、缺件和售后补救",
           "url": "/audio/dialogues/day-27/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "f8dfe9c83081432386f143e2fe9767ef",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "28": {
       "voices": {
@@ -647,7 +791,15 @@
           "title": "长对话实战：客户压价、要求对标竞争对手和免费样品",
           "url": "/audio/dialogues/day-28/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "29": {
       "voices": {
@@ -681,7 +833,15 @@
           "title": "长对话实战：报价后、样品后和沉默客户的订单推进",
           "url": "/audio/dialogues/day-29/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "30": {
       "voices": {
@@ -715,7 +875,15 @@
           "title": "长对话实战：从询价到售后的一条完整订单",
           "url": "/audio/dialogues/day-30/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "01": {
       "voices": {
@@ -749,7 +917,15 @@
           "title": "长对话实战：客户催确认 PI、数量和发货安排",
           "url": "/audio/dialogues/day-01/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "f8dfe9c83081432386f143e2fe9767ef",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "02": {
       "voices": {
@@ -783,7 +959,15 @@
           "title": "长对话实战：客户询价但信息不完整",
           "url": "/audio/dialogues/day-02/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "03": {
       "voices": {
@@ -817,7 +1001,15 @@
           "title": "长对话实战：从 MOQ 到样品、交期和付款前确认",
           "url": "/audio/dialogues/day-03/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "04": {
       "voices": {
@@ -851,7 +1043,15 @@
           "title": "长对话实战：从正式报价到 PI 和付款安排",
           "url": "/audio/dialogues/day-04/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "c2623f0c075b4492ac367989aee1576f"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "05": {
       "voices": {
@@ -885,7 +1085,15 @@
           "title": "长对话实战：从包装确认到唛头、箱规和标签",
           "url": "/audio/dialogues/day-05/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "06": {
       "voices": {
@@ -919,7 +1127,15 @@
           "title": "长对话实战：从物流方式到运费、货代和跟踪单号",
           "url": "/audio/dialogues/day-06/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "07": {
       "voices": {
@@ -953,7 +1169,15 @@
           "title": "长对话实战：客户催生产进度、验货和出货时间",
           "url": "/audio/dialogues/day-07/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "bf322df2096a46f18c579d0baa36f41d",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "08": {
       "voices": {
@@ -987,7 +1211,15 @@
           "title": "长对话实战：缺货后推荐替代方案和补货安排",
           "url": "/audio/dialogues/day-08/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "e3cd384158934cc9a01029cd7d278634"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     },
     "09": {
       "voices": {
@@ -1021,7 +1253,15 @@
           "title": "长对话实战：客户连续修改数量、包装和 PI",
           "url": "/audio/dialogues/day-09/longDialogues-01.mp3"
         }
-      ]
+      ],
+      "longDialogueVoices": {
+        "Customer": "536d3a5e000945adb7038665781a4aca",
+        "Sales": "933563129e564b19a115bedd57b7406a"
+      },
+      "longDialogueVoiceGenders": {
+        "Customer": "male",
+        "Sales": "female"
+      }
     }
   }
 }

@@ -1052,6 +1052,29 @@ body {
   color: var(--muted);
 }
 
+.filing-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.filing-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.filing-footer a:hover,
+.filing-footer a:focus-visible {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 .speech-dock {
   position: fixed;
   right: max(18px, env(safe-area-inset-right));

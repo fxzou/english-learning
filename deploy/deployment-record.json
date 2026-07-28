@@ -1,11 +1,11 @@
 {
   "service": "english-learning",
-  "deployedAt": "2026-07-28T14:21:40+08:00",
+  "deployedAt": "2026-07-28T15:35:20+08:00",
   "hostname": "english.juhong-hardware.com",
   "productionHost": "192.168.0.10",
   "localPort": 3010,
   "tunnelPort": 13010,
-  "releasePath": "/home/fxzou/english-learning-deploy/releases/20260728-clear-gender-voices",
+  "releasePath": "/home/fxzou/english-learning-deploy/releases/20260728-long-dialogue-voices",
   "currentPath": "/home/fxzou/english-learning-deploy/current",
   "sqlitePath": "/home/fxzou/english-learning-deploy/shared/data/english-learning.sqlite",
   "container": "juhong-english-learning",
@@ -26,6 +26,27 @@
     ],
     "voicePairsUsed": 9
   },
+  "longDialogueAudio": {
+    "chapters": 30,
+    "totalHours": 0.937,
+    "minimumDurationSeconds": 79.6,
+    "maximumDurationSeconds": 240.4,
+    "speakerGenders": {
+      "Customer": "male",
+      "Sales": "female"
+    },
+    "femaleVoiceIds": [
+      "c2623f0c075b4492ac367989aee1576f",
+      "e3cd384158934cc9a01029cd7d278634",
+      "933563129e564b19a115bedd57b7406a"
+    ],
+    "maleVoiceIds": [
+      "bf322df2096a46f18c579d0baa36f41d",
+      "536d3a5e000945adb7038665781a4aca",
+      "f8dfe9c83081432386f143e2fe9767ef"
+    ],
+    "voicePairsUsed": 9
+  },
   "certificateExpiry": {
     "lan": "2026-10-20T04:04:33Z",
     "public": "2026-10-20T04:06:42Z"
@@ -34,11 +55,17 @@
     "lanEdge": "/home/fxzou/production-backups/english-edge-before-20260722-142147.tar.gz",
     "publicEdge": "/var/backups/proxy-manager/english-before-20260722-142119.tar.gz",
     "internalDns": "/root/backups/english-dns-before-20260722-142119.tar.gz",
-    "migrationConfig": "/home/fxzou/backups/english-learning-deploy/20260722-142119"
+    "migrationConfig": "/home/fxzou/backups/english-learning-deploy/20260722-142119",
+    "applicationBeforeLongDialogues": "/home/fxzou/production-backups/english-learning-before-20260728-long-dialogue-voices.tar.gz",
+    "sqliteBeforeLongDialogues": "/home/fxzou/production-backups/english-learning-before-20260728-long-dialogue-voices.tar.gz.sqlite"
   },
   "verification": {
     "sqlitePersistsAcrossRestart": true,
     "podcastGenderMappingValid": true,
+    "longDialogueGenderMappingValid": true,
+    "longDialogueFilesValidated": 30,
+    "filingLinksDesktopVisible": true,
+    "filingLinksMobileVisible": true,
     "productionAudioChecksumMatches": true,
     "containerHealthy": true,
     "lanHomeStatus": 200,
@@ -53,7 +80,7 @@
     "internalDnsAddress": "192.168.0.10"
   },
   "rollback": {
-    "application": "Stop juhong-english-learning, restore the stopped juhong-english-learning-pre-voices-container, and repoint current to the previous release.",
+    "application": "Stop juhong-english-learning, rename and start the stopped juhong-english-learning-pre-long-dialogues container, and repoint current to the 20260728-clear-gender-voices release.",
     "lanEdge": "Restore the LAN edge archive, then recreate FRPC and reload Caddy.",
     "publicEdge": "Restore the public edge archive with the proxy restore script.",
     "internalDns": "Restore the archived UCI config files and restart dnsmasq and PassWall2."

@@ -13,17 +13,28 @@ const modelApiUrl = process.env.FISH_MODEL_API_URL || `${new URL(apiUrl).origin}
 const model = process.env.FISH_MODEL || "s2.1-pro-free";
 const seed = process.env.FISH_VOICE_SEED || "sales-english";
 const concurrency = Math.max(1, Number(process.env.FISH_TTS_CONCURRENCY || 2));
+const defaultFemaleVoiceIds = [
+  "c2623f0c075b4492ac367989aee1576f",
+  "e3cd384158934cc9a01029cd7d278634",
+  "933563129e564b19a115bedd57b7406a",
+];
+const defaultMaleVoiceIds = [
+  "bf322df2096a46f18c579d0baa36f41d",
+  "536d3a5e000945adb7038665781a4aca",
+  "f8dfe9c83081432386f143e2fe9767ef",
+];
 
 function parseArgs(argv) {
-  const args = { day: null, force: false, output: defaultOutputDir, manifest: defaultManifestPath };
+  const args = { day: null, force: false, longOnly: false, outputDir: defaultOutputDir, manifestPath: defaultManifestPath };
   for (let index = 0; index < argv.length; index += 1) {
     const arg = argv[index];
     if (arg === "--day") args.day = String(argv[++index] || "").padStart(2, "0");
     else if (arg === "--force") args.force = true;
-    else if (arg === "--output") args.output = path.resolve(argv[++index] || defaultOutputDir);
-    else if (arg === "--manifest") args.manifest = path.resolve(argv[++index] || defaultManifestPath);
+    else if (arg === "--long-only") args.longOnly = true;
+    else if (arg === "--output") args.outputDir = path.resolve(argv[++index] || defaultOutputDir);
+    else if (arg === "--manifest") args.manifestPath = path.resolve(argv[++index] || defaultManifestPath);
     else if (arg === "--help" || arg === "-h") {
-      console.log("Usage: FISH_API_KEY=... FISH_VOICE_IDS=id1,id2 node scripts/generate-fish-dialogues.mjs [--day 1] [--force]");
+      console.log("Usage: FISH_API_KEY=... FISH_VOICE_IDS=id1,id2 node scripts/generate-fish-dialogues.mjs [--day 1] [--long-only] [--force]");
       process.exit(0);
     }
   }
@@ -51,6 +62,29 @@ export function selectChapterVoices(day, voiceIds, voiceSeed = seed) {
   let salesIndex = randomIndex(`${voiceSeed}:${day}:sales`, voiceIds.length - 1);
   if (salesIndex >= customerIndex) salesIndex += 1;
   return { Customer: voiceIds[customerIndex], Sales: voiceIds[salesIndex] };
+}
+
+function parseVoicePool(value, fallback) {
+  const configured = String(value || "").split(",").map((id) => id.trim()).filter(Boolean);
+  return [...new Set(configured.length > 0 ? configured : fallback)];
+}
+
+export function getLongDialogueVoicePools() {
+  const female = parseVoicePool(process.env.FISH_DIALOGUE_FEMALE_VOICE_IDS, defaultFemaleVoiceIds);
+  const male = parseVoicePool(process.env.FISH_DIALOGUE_MALE_VOICE_IDS, defaultMaleVoiceIds);
+  if (female.length === 0 || male.length === 0) {
+    throw new Error("Long dialogue generation requires at least one female voice and one male voice.");
+  }
+  return { female, male };
+}
+
+export function selectLongDialogueVoices(day, voicePools, voiceSeed = seed, attempt = 0) {
+  const femaleIndex = randomIndex(`${voiceSeed}:${day}:long-sales`, voicePools.female.length);
+  const maleIndex = randomIndex(`${voiceSeed}:${day}:long-customer`, voicePools.male.length);
+  return {
+    Customer: voicePools.male[(maleIndex + Math.floor(attempt / voicePools.female.length)) % voicePools.male.length],
+    Sales: voicePools.female[(femaleIndex + attempt) % voicePools.female.length],
+  };
 }
 
 function normalizeDay(value) {
@@ -98,7 +132,12 @@ async function requestAudio(item) {
       format: "mp3",
       mp3_bitrate: 128,
       latency: "normal",
-      prosody: { speed: 1, normalize_loudness: true },
+      temperature: 0.5,
+      top_p: 0.65,
+      repetition_penalty: 1.1,
+      chunk_length: 250,
+      min_chunk_length: 40,
+      prosody: { speed: 0.95, normalize_loudness: true },
       condition_on_previous_chunks: true,
     }),
   });
@@ -164,7 +203,14 @@ function isRetryableVoiceError(error) {
   return error?.status === 400 && /reference audio|reference voice/i.test(error.message);
 }
 
-export async function generateDialogues({ day, voiceIds, force = false, outputDir = defaultOutputDir, manifestPath = defaultManifestPath }) {
+export async function generateDialogues({
+  day,
+  voiceIds = [],
+  force = false,
+  longOnly = false,
+  outputDir = defaultOutputDir,
+  manifestPath = defaultManifestPath,
+}) {
   if (!process.env.FISH_API_KEY) throw new Error("FISH_API_KEY is required.");
   const days = day ? [normalizeDay(day)].filter(Boolean) : Array.from({ length: 30 }, (_, index) => String(index + 1).padStart(2, "0"));
   if (days.length === 0) throw new Error("Invalid --day value.");
@@ -173,24 +219,37 @@ export async function generateDialogues({ day, voiceIds, force = false, outputDi
 
   for (const currentDay of days) {
     const lesson = await loadLesson(currentDay);
-    let voices = manifest.chapters[currentDay]?.voices;
+    const existingChapter = manifest.chapters[currentDay] || {};
+    let voices = longOnly ? null : existingChapter.voices;
+    const longVoicePools = longOnly ? getLongDialogueVoicePools() : null;
     let items;
-    const maxVoiceAttempts = Math.min(8, voiceIds.length);
+    const maxVoiceAttempts = longOnly
+      ? longVoicePools.female.length * longVoicePools.male.length
+      : Math.min(8, voiceIds.length);
     for (let attempt = 0; attempt < maxVoiceAttempts; attempt += 1) {
-      voices ||= selectChapterVoices(currentDay, voiceIds, attempt === 0 ? seed : `${seed}:retry-${attempt}`);
-      items = makeItems(lesson, currentDay, voices, outputDir);
+      if (longOnly) {
+        voices = selectLongDialogueVoices(currentDay, longVoicePools, seed, attempt);
+      } else {
+        voices ||= selectChapterVoices(currentDay, voiceIds, attempt === 0 ? seed : `${seed}:retry-${attempt}`);
+      }
+      items = makeItems(lesson, currentDay, voices, outputDir)
+        .filter((item) => !longOnly || item.kind === "longDialogues");
       try {
         await runQueue(items, concurrency, async (item) => {
-          try {
-            if (!force) await readFile(item.filePath);
-            console.log(`skip ${currentDay} ${item.kind} ${item.index + 1}`);
-          } catch {
-            await mkdir(path.dirname(item.filePath), { recursive: true });
-            const temporaryPath = `${item.filePath}.tmp-${process.pid}`;
-            await writeFile(temporaryPath, await requestAudio(item));
-            await rename(temporaryPath, item.filePath);
-            console.log(`generated ${currentDay} ${item.kind} ${item.index + 1}`);
+          if (!force) {
+            try {
+              await readFile(item.filePath);
+              console.log(`skip ${currentDay} ${item.kind} ${item.index + 1}`);
+              return;
+            } catch {
+              // Generate missing files below.
+            }
           }
+          await mkdir(path.dirname(item.filePath), { recursive: true });
+          const temporaryPath = `${item.filePath}.tmp-${process.pid}`;
+          await writeFile(temporaryPath, await requestAudio(item));
+          await rename(temporaryPath, item.filePath);
+          console.log(`generated ${currentDay} ${item.kind} ${item.index + 1}`);
         });
         break;
       } catch (error) {
@@ -200,11 +259,20 @@ export async function generateDialogues({ day, voiceIds, force = false, outputDi
         console.log(`retry ${currentDay} with a different voice pair`);
       }
     }
-    manifest.chapters[currentDay] = {
-      voices,
-      dialogues: items.filter((item) => item.kind === "dialogues").map(({ kind, index, title, url }) => ({ kind, index, title, url })),
-      longDialogues: items.filter((item) => item.kind === "longDialogues").map(({ kind, index, title, url }) => ({ kind, index, title, url })),
-    };
+    const generatedEntries = items.map(({ kind, index, title, url }) => ({ kind, index, title, url }));
+    manifest.chapters[currentDay] = longOnly
+      ? {
+        ...existingChapter,
+        longDialogueVoices: voices,
+        longDialogueVoiceGenders: { Customer: "male", Sales: "female" },
+        longDialogues: generatedEntries,
+      }
+      : {
+        ...existingChapter,
+        voices,
+        dialogues: generatedEntries.filter((item) => item.kind === "dialogues"),
+        longDialogues: generatedEntries.filter((item) => item.kind === "longDialogues"),
+      };
     await writeManifest(manifestPath, manifest);
   }
   return manifest;
@@ -213,7 +281,9 @@ export async function generateDialogues({ day, voiceIds, force = false, outputDi
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const args = parseArgs(process.argv.slice(2));
   const configuredVoiceIds = (process.env.FISH_VOICE_IDS || "").split(",").map((id) => id.trim()).filter(Boolean);
-  const voiceIdsPromise = configuredVoiceIds.length >= 2 ? Promise.resolve(configuredVoiceIds) : discoverVoiceIds();
+  const voiceIdsPromise = args.longOnly || configuredVoiceIds.length >= 2
+    ? Promise.resolve(configuredVoiceIds)
+    : discoverVoiceIds();
   voiceIdsPromise.then((voiceIds) => generateDialogues({ ...args, voiceIds })).catch((error) => {
     console.error(error.message);
     process.exitCode = 1;
