@@ -1,27 +1,36 @@
 # 英语学习 —— 部署规则（CD 读取；不是 docker-compose，见 juhong-infra/docs/jh-deploy-spec.md）
-#
-# 这个文件声明「这个应用长什么样」：几个服务、什么镜像、要哪些数据、怎么探活。
-# 宿主侧细节（绑定地址、盘位根、镜像 tag、网络）由平台决定，这里不能写。
 apiVersion: jh/v1
 
 app: english
 project: english-prod
 
-# 运行期环境变量（值不入库，部署机上单独提供）
 env_file: .env
 
 services:
   english-learning:
-    # 逻辑名 → registry 仓库名。不要带 tag，tag 由 CD 按版本注入
     image: english-prod
+
+    # 打包：CD 在构建镜像前执行，产出发布所需文件
     build:
       context: .
-      dockerfile: Dockerfile
+      pack:
+        runtime: node:22-bookworm-slim     # 打包与运行的基础镜像（版本固定）
+        workdir: /app
+        commands:
+          - npm ci --omit=dev
+        keep: [".", "!node_modules/.cache"]
+
+    # 正式启动命令（非开发模式）
+    start:
+      command: ["node", "server.js"]
+      working_dir: /app
+
     environment:
       HOST: 0.0.0.0
       PORT: "3010"
       SQLITE_PATH: /data/english-learning.sqlite
-    # 只写 host:container，绑定地址由平台固定为 127.0.0.1
+      NODE_ENV: production
+
     ports:
       - "3010:3010"
     healthcheck:
@@ -33,7 +42,6 @@ data:
     disk: hd
     path: english-data
 
-# 英语学习用的是 SQLite，没有需要备份的数据库
 database: []
 
 health:
