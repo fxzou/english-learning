@@ -1,4 +1,8 @@
 # 英语学习 —— 部署规则（CD 读取；不是 docker-compose，见 juhong-infra/docs/jh-deploy-spec.md）
+#
+# dev / prod 用同一份镜像，只换启动参数：
+#   dev  → 调试友好（source map、详细日志），允许开发模式命令
+#   prod → 性能优先（无调试开销、只输出 warn 以上日志），禁止开发模式命令
 apiVersion: jh/v1
 
 app: english
@@ -20,7 +24,7 @@ services:
         commands: []
         keep: [".", "!node_modules/.cache"]
 
-    # 正式启动命令（非开发模式）
+    # 生产默认：正式启动命令、性能优先
     start:
       command: ["node", "server.js"]
       working_dir: /app
@@ -30,11 +34,23 @@ services:
       PORT: "3010"
       SQLITE_PATH: /data/english-learning.sqlite
       NODE_ENV: production
+      LOG_LEVEL: warn
 
     ports:
       - "3010:3010"
     healthcheck:
       url: http://127.0.0.1:3010/
+
+# 环境覆盖：只改运行时，不改镜像
+overrides:
+  dev:
+    english-learning:
+      start:
+        # dev 保留 source map 与详细日志，方便定位问题
+        command: ["node", "--enable-source-maps", "server.js"]
+      environment:
+        NODE_ENV: development
+        LOG_LEVEL: debug
 
 data:
   - service: english-learning
