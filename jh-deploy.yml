@@ -23,6 +23,21 @@ services:
         # 无第三方依赖：无需安装/构建，直接使用检出文件
         commands: []
         keep: [".", "!node_modules/.cache"]
+        # 运行镜像只装**运行时真需要的东西**（server.js 只读这四个目录）。
+        # 之前没有 copy 列表 → 渲染出的 Dockerfile 是 `COPY . .`，
+        # 把 exports/tests/scripts/deploy/vercel.json/*.md 和 .git 全烤进去了。
+        image:
+          from: node:22-bookworm-slim
+          workdir: /app
+          copy:
+            - {src: server.js, dest: ./server.js}
+            - {src: package.json, dest: ./package.json}
+            - {src: api, dest: ./api}
+            - {src: lessons, dest: ./lessons}
+            - {src: public, dest: ./public}
+            - {src: data, dest: ./data}
+          expose: 3010
+          cmd: ["node", "server.js"]
 
     # 生产默认：正式启动命令、性能优先
     start:
