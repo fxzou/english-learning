@@ -13,6 +13,10 @@ env_file: .env
 services:
   english-learning:
     image: english-prod
+    # 固定容器名：不写时 compose 会命名成 <project>-<service>-1，
+    # 与历史容器英文名不同 → 两者并存 → 抢同一个宿主端口 → 新容器 unhealthy。
+    # 也让反代/监控里引用的名字保持稳定。
+    container_name: english-prod-english-learning
 
     # 打包：CD 在构建镜像前执行，产出发布所需文件
     build:
