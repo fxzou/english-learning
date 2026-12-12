@@ -35,7 +35,6 @@ services:
             - {src: api, dest: ./api}
             - {src: lessons, dest: ./lessons}
             - {src: public, dest: ./public}
-            - {src: data, dest: ./data}
           expose: 3010
           cmd: ["node", "server.js"]
 
