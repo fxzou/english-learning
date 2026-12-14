@@ -65,6 +65,7 @@ curl -s -H "X-CD-Token: $T" http://192.168.0.2:8765/tasks/<task_id>
 | dev 与生产用**同一个** `jh-deploy.yml` | 两边不同 = "dev 验过"没有意义 |
 | 部署后**只问 CD**：`GET /tasks/<id>` = `succeeded` | 业务侧不要上主机自查。CD 是唯一权威：自己 `docker ps`/`curl` 会看到与 CD 不一致的状态（健康检查抖动时 CD 会回滚，你看到的是回滚后的） |
 | 宿主侧审计才用 `dev/verify-chain.sh` | 它核对「跑的是不是这次提交」（docker label vs GitHub tag）。**需要 docker 权限，只在 dev/生产宿主执行**，不是业务侧的确认手段 |
+| **禁止 SSH/shellrs 上机做部署或确认** | 业务系统/CI 不得持有主机凭据，只有 CD token。上机 `docker ps`/`docker logs` 会看到与 CD 不一致的状态（回滚后），且绕过版本记录。只有**调试查数据**（`SELECT`/`pg_dump`，只读）才上机 |
 
 版本号 `v<YYYYMMDD>.<n>`（例 `v20261213.1`）：一个 tag = 一次可追溯部署，镜像 tag = ref 去掉前导 `v`。
 
