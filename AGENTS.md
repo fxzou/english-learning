@@ -28,18 +28,27 @@
 本项目**只有一种部署方式**，不存在手工部署。
 
 ```
-git tag ──► dev/deploy-from-git.sh <app> ──► 构建+推送 dev registry ──► CD 渲染契约 ──► dev 部署 ──► verify-chain.sh
-                                                                                        │
-                                                                用户确认 ──► dev/promote.sh ──► CD 部署生产 ──► verify-chain.sh
+git tag ──► dev/deploy-from-git.sh <app> ──► 构建+推送 dev registry ──► CD 渲染契约 ──► 部署 + 健康检查
+                                                                                          │
+                                                       GET /tasks/<id> = succeeded ◄──────┘
+                                                       （业务侧到这一步就结束）
+                                                                  │
+                                            用户确认 ──► dev/promote.sh ──► CD 部署生产 ──► GET /tasks/<id>
 ```
+
+**部署成功与否只问 CD**，不要 SSH 上机 `docker ps` / `curl` 自查。
 
 ```bash
 # ① dev（在 dev 主机 /opt/juhong-infra 下执行）
 ./dev/deploy-from-git.sh english                         # 自动取远端最新 tag
 ./dev/deploy-from-git.sh english v20261213.1 --dry-run    # 只渲染，不部署
 
-# ② 核验（退出码非 0 就是失败，不许说"部署成功"）
-./dev/verify-chain.sh
+# ② 确认结果 —— 只问 CD（业务侧的唯一权威来源）
+T=$(cat ~/.config/juhong-cd/token)                       # dev 用 dev-token
+curl -s -H "X-CD-Token: $T" http://192.168.0.2:8765/tasks/<task_id>
+#   state=succeeded → 成功（该终态已包含部署后健康检查；抖动的会被自动回滚成 failed）
+#   state=refused   → 前置校验未过，未做任何变更
+#   state=failed    → 看 error；若写着「已回滚」服务已恢复原版本
 
 # ③ 生产（dev 验证通过、且用户明确要上生产后）
 ./dev/promote.sh english v20261213.1                     # dev registry → 生产 registry，digest 不变
@@ -54,7 +63,8 @@ git tag ──► dev/deploy-from-git.sh <app> ──► 构建+推送 dev regis
 | 禁止手工 `docker build` + `docker tag` 去部署 | 镜像 `org.opencontainers.image.revision` label 是唯一可信来源；retag 立刻被 `verify-chain.sh` 报不一致 |
 | 禁止 `latest` tag、禁止裸分支名部署生产 | 无法追溯、无法回滚 |
 | dev 与生产用**同一个** `jh-deploy.yml` | 两边不同 = "dev 验过"没有意义 |
-| 部署后必须 `verify-chain.sh` 通过 | 三段证据：镜像 label 的 commit = GitHub tag 的 commit = 容器实际在跑 |
+| 部署后**只问 CD**：`GET /tasks/<id>` = `succeeded` | 业务侧不要上主机自查。CD 是唯一权威：自己 `docker ps`/`curl` 会看到与 CD 不一致的状态（健康检查抖动时 CD 会回滚，你看到的是回滚后的） |
+| 宿主侧审计才用 `dev/verify-chain.sh` | 它核对「跑的是不是这次提交」（docker label vs GitHub tag）。**需要 docker 权限，只在 dev/生产宿主执行**，不是业务侧的确认手段 |
 
 版本号 `v<YYYYMMDD>.<n>`（例 `v20261213.1`）：一个 tag = 一次可追溯部署，镜像 tag = ref 去掉前导 `v`。
 
