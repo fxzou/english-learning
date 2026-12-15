@@ -24,33 +24,44 @@ services:
       pack:
         runtime: node:22-bookworm-slim     # 打包与运行的基础镜像（版本固定）
         workdir: /app
-        # 无第三方依赖：无需安装/构建，直接使用检出文件
-        commands: []
+        setup:
+          - "apt-get update && apt-get install -y --no-install-recommends openssl ca-certificates && rm -rf /var/lib/apt/lists/*"
+        commands:
+          - npm ci
+          - npx prisma generate
+          - npm prune --omit=dev
         keep: [".", "!node_modules/.cache"]
-        # 运行镜像只装**运行时真需要的东西**（server.js 只读这四个目录）。
-        # 之前没有 copy 列表 → 渲染出的 Dockerfile 是 `COPY . .`，
-        # 把 exports/tests/scripts/deploy/vercel.json/*.md 和 .git 全烤进去了。
+        # 运行镜像保留服务入口、Prisma 运行时、迁移文件和静态内容。
         image:
           from: node:22-bookworm-slim
           workdir: /app
+          setup:
+            - "apt-get update && apt-get install -y --no-install-recommends openssl ca-certificates curl && rm -rf /var/lib/apt/lists/*"
           copy:
             - {src: server.js, dest: ./server.js}
             - {src: package.json, dest: ./package.json}
+            - {src: package-lock.json, dest: ./package-lock.json}
+            - {src: node_modules, dest: ./node_modules}
+            - {src: prisma, dest: ./prisma}
+            - {src: scripts/import-sqlite-progress.js, dest: ./scripts/import-sqlite-progress.js}
             - {src: api, dest: ./api}
             - {src: lessons, dest: ./lessons}
             - {src: public, dest: ./public}
           expose: 3010
-          cmd: ["node", "server.js"]
+          cmd: ["npm", "start"]
 
     # 生产默认：正式启动命令、性能优先
     start:
-      command: ["node", "server.js"]
+      command: ["npm", "start"]
       working_dir: /app
 
     environment:
       HOST: 0.0.0.0
       PORT: "3010"
+      DATABASE_URL: ${DATABASE_URL:-}
       SQLITE_PATH: /data/english-learning.sqlite
+      SQLITE_IMPORT_ENABLED: ${SQLITE_IMPORT_ENABLED:-false}
+      SQLITE_IMPORT_REQUIRED: ${SQLITE_IMPORT_REQUIRED:-false}
       NODE_ENV: production
       LOG_LEVEL: warn
 
@@ -64,11 +75,11 @@ overrides:
   dev:
     english-learning:
       start:
-        # dev 保留 source map 与详细日志，方便定位问题
-        command: ["node", "--enable-source-maps", "server.js"]
+        command: ["npm", "start"]
       environment:
         NODE_ENV: development
         LOG_LEVEL: debug
+        NODE_OPTIONS: --enable-source-maps
 
 data:
   - service: english-learning
@@ -76,7 +87,8 @@ data:
     disk: hd
     path: english-data
 
-database: []
+database:
+  - english_learning
 
 health:
   service: english-learning

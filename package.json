@@ -4,11 +4,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node server.js",
+    "start": "prisma migrate deploy && node scripts/import-sqlite-progress.js && node server.js",
     "vocab:index": "node scripts/build-vocabulary-index.js",
     "podcasts:build": "node scripts/build-podcast-courses.mjs",
     "audio:fish": "node scripts/generate-fish-dialogues.mjs",
     "audio:podcasts": "node scripts/generate-fish-podcasts.mjs",
     "test": "node --test"
+  },
+  "dependencies": {
+    "@prisma/client": "5.22.0",
+    "prisma": "5.22.0"
   }
 }

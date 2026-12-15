@@ -1,9 +1,7 @@
-import { mkdir } from "node:fs/promises";
-import path from "node:path";
+import { PrismaClient } from "@prisma/client";
 
 const keyPrefix = "sales-coach:progress:";
-const defaultSqlitePath = path.join(process.cwd(), "data", "english-learning.sqlite");
-let sqliteState = null;
+let prismaState = null;
 
 function createEmptyProgress() {
   return { completed: {} };
@@ -62,25 +60,13 @@ async function redisCommand(command, write = false) {
   return { configured: true, result: data.result };
 }
 
-async function getSqliteDatabase() {
-  const databasePath = path.resolve(process.env.SQLITE_PATH || defaultSqlitePath);
-  if (sqliteState?.path === databasePath) return sqliteState.database;
-
-  await mkdir(path.dirname(databasePath), { recursive: true });
-  const { DatabaseSync } = await import("node:sqlite");
-  const database = new DatabaseSync(databasePath);
-  database.exec(`
-    PRAGMA journal_mode = WAL;
-    PRAGMA busy_timeout = 5000;
-    CREATE TABLE IF NOT EXISTS user_progress (
-      user_id TEXT PRIMARY KEY,
-      progress_json TEXT NOT NULL,
-      updated_at TEXT NOT NULL
-    ) STRICT;
-  `);
-  sqliteState = { path: databasePath, database };
-  return database;
+async function getPrisma() {
+  if (prismaState) return prismaState;
+  if (!process.env.DATABASE_URL) return null;
+  prismaState = new PrismaClient();
+  return prismaState;
 }
+
 
 function parseProgress(value) {
   if (!value) return createEmptyProgress();
@@ -98,28 +84,33 @@ function progressKey(userId) {
 }
 
 async function loadProgress(userId) {
+  const prisma = await getPrisma();
+  if (prisma) {
+    const row = await prisma.userProgress.findUnique({ where: { userId } });
+    return { configured: true, backend: "postgresql", progress: parseProgress(row?.progressJson) };
+  }
+
   const { configured, result } = await redisCommand(["GET", progressKey(userId)]);
   if (configured) return { configured: true, backend: "upstash", progress: parseProgress(result) };
-
-  const database = await getSqliteDatabase();
-  const row = database.prepare("SELECT progress_json FROM user_progress WHERE user_id = ?").get(userId);
-  return { configured: true, backend: "sqlite", progress: parseProgress(row?.progress_json) };
+  throw new Error("Progress storage is not configured");
 }
 
 async function saveProgress(userId, progress) {
   const value = progress && typeof progress === "object" ? progress : createEmptyProgress();
+  const prisma = await getPrisma();
+  if (prisma) {
+    const timestamp = new Date().toISOString();
+    await prisma.userProgress.upsert({
+      where: { userId },
+      create: { userId, progressJson: JSON.stringify(value), updatedAt: timestamp },
+      update: { progressJson: JSON.stringify(value), updatedAt: timestamp },
+    });
+    return { configured: true, backend: "postgresql" };
+  }
+
   const { configured } = await redisCommand(["SET", progressKey(userId), JSON.stringify(value)], true);
   if (configured) return { configured: true, backend: "upstash" };
-
-  const database = await getSqliteDatabase();
-  database.prepare(`
-    INSERT INTO user_progress (user_id, progress_json, updated_at)
-    VALUES (?, ?, ?)
-    ON CONFLICT(user_id) DO UPDATE SET
-      progress_json = excluded.progress_json,
-      updated_at = excluded.updated_at
-  `).run(userId, JSON.stringify(value), new Date().toISOString());
-  return { configured: true, backend: "sqlite" };
+  throw new Error("Progress storage is not configured");
 }
 
 export default async function handler(req, res) {

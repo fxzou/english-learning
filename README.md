@@ -57,13 +57,13 @@ Import this GitHub repo in Vercel and deploy with the default settings. No build
 
 ## Local production deployment
 
-The application can run without Vercel or Upstash. When `KV_REST_API_URL` is not configured, progress is stored in SQLite at `SQLITE_PATH` (default: `data/english-learning.sqlite`). The production Compose file mounts that database from the host so container rebuilds and restarts preserve progress.
+Progress storage uses PostgreSQL through `DATABASE_URL` when configured, with the schema managed by Prisma Migrate. If PostgreSQL is not configured, the app uses Upstash when its credentials are present; otherwise progress requests return a storage configuration error. SQLite is read only by the one-time importer during the first PostgreSQL startup when `SQLITE_IMPORT_ENABLED=true`. Container deployments use the shared PostgreSQL service and do not write to SQLite.
 
 ```bash
 docker compose -f compose.production.yaml up -d --build
 ```
 
-The container listens on port `3010`. Back up the local state by copying the `data/` directory while the container is stopped, or by using SQLite's online backup tooling. If Upstash environment variables are provided, the existing remote storage path remains active instead of SQLite.
+The application listens on port `3010`. Container deployments require a PostgreSQL `DATABASE_URL`; Prisma migrations run before the server starts. SQLite is read only by the one-time importer during migration. The application has no SQLite runtime fallback.
 
 The frontend includes a TTS mode toggle in the voice settings area:
 

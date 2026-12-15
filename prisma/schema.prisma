@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model UserProgress {
+  userId       String @id @map("user_id") @db.Text
+  progressJson String @map("progress_json") @db.Text
+  updatedAt    String @map("updated_at") @db.Text
+
+  @@map("user_progress")
+}
+
+model MigrationState {
+  key         String   @id @db.Text
+  completedAt DateTime @default(now()) @map("completed_at") @db.Timestamptz(3)
+
+  @@map("migration_state")
+}

@@ -1,8 +1,5 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mkdtemp } from "node:fs/promises";
-import os from "node:os";
-import path from "node:path";
 
 function createResponse() {
   return {
@@ -94,33 +91,20 @@ test("progress API rejects missing user identifiers", async () => {
   });
 });
 
-test("progress API persists locally with SQLite when Upstash is not configured", async () => {
+test("progress API reports missing PostgreSQL or Upstash storage", async () => {
   const originalEnv = { ...process.env };
-  const temporaryDirectory = await mkdtemp(path.join(os.tmpdir(), "english-learning-sqlite-"));
-  process.env.SQLITE_PATH = path.join(temporaryDirectory, "progress.sqlite");
+  delete process.env.DATABASE_URL;
   delete process.env.KV_REST_API_URL;
   delete process.env.KV_REST_API_TOKEN;
   delete process.env.KV_REST_API_READ_ONLY_TOKEN;
 
   try {
-    const firstModuleUrl = new URL(`../api/progress.js?sqlite-write=${Date.now()}`, import.meta.url);
-    const { default: firstHandler } = await import(firstModuleUrl);
-    const progress = { completed: { 3: { score: 5, total: 6 } }, "day-3-vocab-1": true };
-    const writeResponse = createResponse();
-    await firstHandler({ method: "POST", body: { userId: "local-user", progress } }, writeResponse);
-
-    assert.equal(writeResponse.statusCode, 200);
-    assert.equal(writeResponse.payload.backend, "sqlite");
-    assert.equal(writeResponse.payload.stored, true);
-
-    const secondModuleUrl = new URL(`../api/progress.js?sqlite-read=${Date.now()}`, import.meta.url);
-    const { default: secondHandler } = await import(secondModuleUrl);
-    const readResponse = createResponse();
-    await secondHandler({ method: "GET", query: { userId: "local-user" } }, readResponse);
-
-    assert.equal(readResponse.statusCode, 200);
-    assert.equal(readResponse.payload.backend, "sqlite");
-    assert.deepEqual(readResponse.payload.progress, progress);
+    const moduleUrl = new URL(`../api/progress.js?missing-storage=${Date.now()}`, import.meta.url);
+    const { default: handler } = await import(moduleUrl);
+    const response = createResponse();
+    await handler({ method: "GET", query: { userId: "local-user" } }, response);
+    assert.equal(response.statusCode, 502);
+    assert.equal(response.payload.error, "Progress storage is not configured");
   } finally {
     process.env = originalEnv;
   }
